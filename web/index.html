@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn thi PTIT</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="sidebarToggle" class="icon-btn mobile-only" aria-label="Mở danh sách" title="Mở/Đóng danh sách">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">PT</span>
+        <div class="brand-text">
+          <h1>Ôn thi PTIT</h1>
+          <p class="brand-sub" id="topbarSummary">Đang tải dữ liệu...</p>
+        </div>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button id="rightSidebarToggle" class="btn btn-ghost btn-icon-text tablet-only" aria-label="Mở mục lục câu" title="Mở/Đóng mục lục câu">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1" />
+          <rect x="14" y="3" width="7" height="7" rx="1" />
+          <rect x="3" y="14" width="7" height="7" rx="1" />
+          <rect x="14" y="14" width="7" height="7" rx="1" />
+        </svg>
+        <span>Mục lục</span>
+      </button>
+      <button id="themeToggle" class="btn btn-ghost btn-icon-text" title="Đổi giao diện Sáng/Tối">Tối</button>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <aside id="sidebar" class="sidebar sidebar-left">
+      <div class="sidebar-top">
+        <div class="sidebar-section">
+          <label class="sidebar-label" for="bankSelect">Bộ đề</label>
+          <select id="bankSelect" class="select-input"></select>
+          <div class="bank-progress-summary">
+            <span id="bankProgressText" class="bank-progress-text"></span>
+            <span class="bank-progress-track"><span id="bankProgressFill" class="bank-progress-fill"></span></span>
+          </div>
+        </div>
+
+        <div id="mcqControls" class="sidebar-section">
+          <div class="mode-tabs" id="modeTabs">
+            <button class="mode-tab active" data-mode="practice">Ôn tập</button>
+            <button class="mode-tab" data-mode="mock">Thi thử</button>
+            <button class="mode-tab" data-mode="review">Sai &amp; Lưu</button>
+          </div>
+        </div>
+
+        <div id="sectionFilterWrap" class="sidebar-section">
+          <select id="sectionFilter" class="select-input" aria-label="Lọc theo chương hoặc phần"></select>
+        </div>
+
+        <div class="sidebar-section">
+          <div class="search-wrap">
+            <input id="searchInput" type="search" class="text-input" placeholder="Tìm câu hỏi..." />
+            <button id="clearSearchBtn" class="clear-btn hidden" title="Xóa tìm kiếm" aria-label="Xóa tìm kiếm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="sidebarFooter" class="sidebar-footer">
+        <div class="quick-stats-grid">
+          <div class="stat-cell">
+            <span class="stat-val" id="statDone">0</span>
+            <span class="stat-lbl" id="statDoneLabel">Đã làm</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-val stat-ok" id="statCorrect">0</span>
+            <span class="stat-lbl" id="statCorrectLabel">Đúng</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-val stat-err" id="statWrong">0</span>
+            <span class="stat-lbl" id="statWrongLabel">Làm sai</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-val stat-mark" id="statStarred">0</span>
+            <span class="stat-lbl" id="statStarredLabel">Đã lưu</span>
+          </div>
+        </div>
+        <button id="resetProgressBtn" class="btn btn-secondary btn-sm-full" title="Xóa toàn bộ tiến độ bộ đề này">Đặt lại tiến độ bộ đề</button>
+      </div>
+    </aside>
+
+    <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+    <main class="main-content">
+      <!-- Practice / Review View -->
+      <section id="practiceView" class="view">
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <label class="toggle-chip">
+              <input type="checkbox" id="shuffleQToggle" />
+              <span>Trộn câu hỏi</span>
+            </label>
+            <label class="toggle-chip">
+              <input type="checkbox" id="shuffleOptToggle" />
+              <span>Trộn đáp án</span>
+            </label>
+            <select id="reviewSubFilter" class="select-input compact hidden">
+              <option value="all">Tất cả (Sai + Đã lưu)</option>
+              <option value="wrong">Chỉ câu làm sai</option>
+              <option value="starred">Chỉ câu đã lưu</option>
+            </select>
+          </div>
+          <div class="toolbar-stats" id="practiceStats"></div>
+        </div>
+
+        <div id="practiceEmpty" class="empty-card hidden">
+          <h3>Không có câu hỏi phù hợp</h3>
+          <p id="practiceEmptyDesc">Thử đổi bộ lọc chương/phần hoặc xóa từ khóa tìm kiếm.</p>
+        </div>
+
+        <article id="questionCard" class="question-card hidden">
+          <div class="q-header">
+            <div class="q-meta">
+              <span id="qBadgeNumber" class="q-num-tag">Câu 1</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <span id="qBadgeSection" class="q-section-tag"></span>
+              <span id="qBadgeAnswerState" class="tag hidden"></span>
+            </div>
+            <div class="q-actions">
+              <span id="qPosition" class="q-position">1 / 100</span>
+              <button id="bookmarkBtn" class="icon-btn star-btn" title="Đánh dấu câu này (phím S)" aria-label="Đánh dấu câu này"></button>
+            </div>
+          </div>
+
+          <div id="qSubsection" class="q-subsection hidden"></div>
+          <div id="qText" class="q-text"></div>
+          <div id="qImages" class="q-images hidden"></div>
+
+          <div id="optionsList" class="options-list"></div>
+
+          <div id="noAnswerBox" class="no-answer-box hidden">
+            <div class="no-answer-info">
+              <strong>Chưa có đáp án gốc trong PDF</strong>
+              <span>Chọn đáp án bên cạnh để tự lưu làm đáp án của bạn (trình duyệt tự ghi nhớ):</span>
+            </div>
+            <div class="user-key-picker" id="userKeyPicker"></div>
+          </div>
+
+          <div id="explanationBox" class="explanation-box hidden">
+            <div class="explanation-title">Giải thích</div>
+            <div id="explanationText" class="explanation-text"></div>
+          </div>
+
+          <div class="q-footer">
+            <button id="prevBtn" class="btn btn-secondary btn-icon-text">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+              <span>Câu trước</span>
+            </button>
+            <span class="shortcut-hint">Phím tắt: A–D / 1–4 chọn · ← / → chuyển câu · S đánh dấu</span>
+            <button id="nextBtn" class="btn btn-primary btn-icon-text">
+              <span>Câu tiếp</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Mock Exam View -->
+      <section id="mockView" class="view hidden">
+        <div id="mockSetup" class="card setup-card">
+          <h2>Cấu hình bài thi thử</h2>
+          <p class="muted" id="mockSetupSubtitle"></p>
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="mockCount">Số lượng câu hỏi</label>
+              <select id="mockCount" class="select-input">
+                <option value="20">20 câu</option>
+                <option value="40" selected>40 câu</option>
+                <option value="60">60 câu</option>
+                <option value="all">Tất cả câu trong phạm vi</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="mockTimer">Thời gian làm bài</label>
+              <select id="mockTimer" class="select-input">
+                <option value="15">15 phút</option>
+                <option value="30">30 phút</option>
+                <option value="45" selected>45 phút</option>
+                <option value="60">60 phút</option>
+                <option value="0">Không giới hạn</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-checks">
+            <label class="toggle-chip">
+              <input type="checkbox" id="mockShuffleQ" checked />
+              <span>Trộn ngẫu nhiên câu hỏi</span>
+            </label>
+            <label class="toggle-chip">
+              <input type="checkbox" id="mockShuffleOpt" checked />
+              <span>Trộn thứ tự đáp án</span>
+            </label>
+            <label class="toggle-chip">
+              <input type="checkbox" id="mockOnlyWithKey" checked />
+              <span>Chỉ lấy câu đã có đáp án</span>
+            </label>
+            <label class="toggle-chip">
+              <input type="checkbox" id="mockInstantFeedback" />
+              <span>Hiện đáp án ngay sau khi chọn</span>
+            </label>
+          </div>
+
+          <div id="mockPoolWarn" class="warn-banner hidden"></div>
+
+          <div class="setup-actions">
+            <button id="startMockBtn" class="btn btn-primary btn-lg">Bắt đầu làm bài</button>
+          </div>
+        </div>
+
+        <div id="mockRunning" class="hidden">
+          <div class="mock-topbar">
+            <div class="mock-progress-text">
+              Đã chọn: <strong id="mockAnsweredCount">0</strong> / <span id="mockTotalCount">0</span>
+            </div>
+            <div class="mock-timer" id="mockTimerDisplay">45:00</div>
+            <button id="submitMockBtn" class="btn btn-primary">Nộp bài</button>
+          </div>
+
+          <div id="mockQuestionHost"></div>
+        </div>
+
+        <div id="mockResult" class="hidden">
+          <div class="card result-summary">
+            <div class="result-score-box">
+              <div class="result-score" id="mockScoreText">0 / 0</div>
+              <div class="result-percent" id="mockPercentText">0%</div>
+            </div>
+            <div class="result-meta">
+              <h3>Kết quả bài thi</h3>
+              <p id="mockResultDetail"></p>
+              <div class="result-actions">
+                <button id="retakeMockBtn" class="btn btn-primary">Thi đề mới</button>
+                <button id="backToPracticeBtn" class="btn btn-secondary">Về chế độ Ôn tập</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="result-filters">
+            <button class="filter-pill active" data-rfilter="all">Tất cả</button>
+            <button class="filter-pill" data-rfilter="wrong">Câu sai</button>
+            <button class="filter-pill" data-rfilter="correct">Câu đúng</button>
+            <button class="filter-pill" data-rfilter="unanswered">Chưa làm / Chưa có key</button>
+          </div>
+
+          <div id="mockReviewList" class="review-list"></div>
+        </div>
+      </section>
+
+      <!-- Essay View -->
+      <section id="essayView" class="view hidden">
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <select id="essayStatusFilter" class="select-input compact">
+              <option value="all">Tất cả trạng thái</option>
+              <option value="todo">Chưa ôn</option>
+              <option value="review">Cần xem lại</option>
+              <option value="mastered">Đã thuộc</option>
+            </select>
+          </div>
+          <div class="toolbar-stats" id="essayStats"></div>
+        </div>
+        <div id="essayList" class="essay-list"></div>
+      </section>
+    </main>
+
+    <aside id="rightSidebar" class="sidebar sidebar-right">
+      <div id="navigatorSection" class="sidebar-nav-wrap">
+        <div class="nav-header">
+          <span class="sidebar-label" style="margin:0">Mục lục câu (<span id="navCount">0</span>)</span>
+        </div>
+        <div class="nav-legend">
+          <span><i class="dot dot-correct"></i>Đúng</span>
+          <span><i class="dot dot-wrong"></i>Sai</span>
+          <span><i class="dot dot-star"></i>Đã lưu</span>
+        </div>
+        <div id="questionGrid" class="question-grid"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Image Lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lightboxClose" class="lightbox-close" aria-label="Đóng ảnh">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <img id="lightboxImg" src="" alt="Hình minh họa câu hỏi" />
+  </div>
+
+  <script src="data/questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

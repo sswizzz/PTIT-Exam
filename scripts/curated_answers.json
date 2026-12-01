@@ -1,0 +1,2837 @@
+{
+  "dhtx-1": {
+    "answer": "A",
+    "explanation": "Trong truyền thông mạng máy tính, các thực thể phải tuân theo tập hợp các quy tắc, quy ước gọi là giao thức (Protocol) để trao đổi thông tin chính xác.",
+    "corrected": false
+  },
+  "dhtx-2": {
+    "answer": "A",
+    "explanation": "Mục đích cơ bản của việc kết nối các máy tính thành mạng là chia sẻ tài nguyên, chinh phục khoảng cách địa lý và nâng cao độ tin cậy của hệ thống.",
+    "corrected": false
+  },
+  "dhtx-3": {
+    "answer": "D",
+    "explanation": "Trong mạng hình sao (Star), mỗi máy tính kết nối độc lập tới thiết bị trung tâm nên khi một máy gặp sự cố thì chỉ máy tính đó ngừng hoạt động, không làm gián đoạn các máy khác.",
+    "corrected": false
+  },
+  "dhtx-4": {
+    "answer": "D",
+    "explanation": "Mạng kiểu điểm-điểm (Point-to-Point) còn gọi là mạng lưu và gửi tiếp (Store-and-Forward) vì các nút trung gian tiếp nhận, lưu trữ tạm thời rồi chuyển tiếp gói tin.",
+    "corrected": false
+  },
+  "dhtx-5": {
+    "answer": "A",
+    "explanation": "Cáp xoắn đôi không bọc chống nhiễu UTP (dùng phổ biến trong chuẩn 10BaseT, 100BaseTX) là loại cáp phổ biến nhất trong mạng LAN nhờ giá thành rẻ và dễ thi công.",
+    "corrected": false
+  },
+  "dhtx-6": {
+    "answer": "D",
+    "explanation": "Thông tin điều khiển (Header/Trailer) gắn vào gói tin bao gồm địa chỉ nguồn và đích, mã phát hiện lỗi và các trường thông tin điều khiển truyền dẫn khác.",
+    "corrected": false
+  },
+  "dhtx-7": {
+    "answer": "D",
+    "explanation": "Bộ lặp (Repeater) hoạt động ở tầng Vật lý dùng để khuếch đại và khôi phục tín hiệu bị suy hao khi truyền qua cáp nối có khoảng cách xa.",
+    "corrected": false
+  },
+  "dhtx-8": {
+    "answer": "A",
+    "explanation": "Theo định nghĩa chuẩn, mạng máy tính là tập hợp các máy tính kết nối với nhau bằng các đường truyền vật lý và hoạt động theo một kiến trúc mạng xác định.",
+    "corrected": false
+  },
+  "dhtx-9": {
+    "answer": "A",
+    "explanation": "Mục tiêu tổng quát của kết nối mạng là cung cấp dịch vụ mạng đa dạng, chia sẻ tài nguyên, nâng cao độ tin cậy, chinh phục khoảng cách và giảm chi phí đầu tư.",
+    "corrected": false
+  },
+  "dhtx-10": {
+    "answer": "D",
+    "explanation": "Xu hướng phát triển hiện đại của các dịch vụ mạng máy tính là hướng tới các dịch vụ đa phương tiện và giải trí trực tuyến (Online) hiện đại.",
+    "corrected": false
+  },
+  "dhtx-11": {
+    "answer": "C",
+    "explanation": "Quá trình chia dữ liệu kích thước lớn thành các gói nhỏ có kích thước quy định để truyền trên mạng được gọi là phân mảnh (Fragmentation/Segmentation).",
+    "corrected": false
+  },
+  "dhtx-12": {
+    "answer": "C",
+    "explanation": "Quá trình thêm thông tin điều khiển (header) vào đầu mỗi đơn vị dữ liệu ở mỗi tầng được gọi là đóng gói dữ liệu (Encapsulation).",
+    "corrected": false
+  },
+  "dhtx-13": {
+    "answer": "A",
+    "explanation": "Mạng hình tuyến (BUS) dùng cáp đồng trục sử dụng các đầu nối chữ T (T-Connector) để kết nối các trạm máy tính vào đường trục chính.",
+    "corrected": false
+  },
+  "dhtx-14": {
+    "answer": "A",
+    "explanation": "Các mạng máy tính được thiết kế và cài đặt theo quan điểm có cấu trúc đa tầng nhằm phân chia bài toán truyền thông phức tạp thành các tầng độc lập, dễ chuẩn hóa.",
+    "corrected": false
+  },
+  "dhtx-15": {
+    "answer": "B",
+    "explanation": "Trừ tầng Vật lý truyền trực tiếp chuỗi bit, dữ liệu giữa hai tầng đồng cấp thứ i ở hai hệ thống được truyền gián tiếp xuống các tầng dưới qua các giao diện tầng.",
+    "corrected": false
+  },
+  "dhtx-16": {
+    "answer": "C",
+    "explanation": "Trong mô hình phân tầng OSI, tầng kề dưới cung cấp dịch vụ cho tầng kề trên thông qua các điểm truy cập dịch vụ SAP (Service Access Points).",
+    "corrected": false
+  },
+  "dhtx-17": {
+    "answer": "C",
+    "explanation": "Tầng Trình bày (Presentation) đảm nhận việc chuyển đổi cú pháp, mã hóa và khuôn dạng từ ngôn ngữ người sử dụng/ứng dụng sang ngôn ngữ chung của mạng.",
+    "corrected": false
+  },
+  "dhtx-18": {
+    "answer": "B",
+    "explanation": "Chức năng chính của tầng Vận chuyển (Transport) là đảm bảo vận chuyển thông tin xuyên suốt từ đầu cuối đến đầu cuối (End-to-End) giữa các máy chủ.",
+    "corrected": false
+  },
+  "dhtx-19": {
+    "answer": "C",
+    "explanation": "Chức năng cốt lõi của tầng Mạng (Network) là đánh địa chỉ logic và thực hiện chọn đường (Routing) cho các gói tin đi qua liên mạng.",
+    "corrected": false
+  },
+  "dhtx-20": {
+    "answer": "D",
+    "explanation": "Tầng Liên kết dữ liệu (Data Link) có chức năng đóng gói dữ liệu từ tầng mạng thành các khung thông tin (Frame) để truyền trên liên kết vật lý.",
+    "corrected": false
+  },
+  "dhtx-21": {
+    "answer": "A",
+    "explanation": "Tầng Vật lý (Physical) đảm bảo các yêu cầu về cơ, điện, hàm và thủ tục để truyền/nhận các chuỗi bit qua môi trường truyền dẫn vật lý.",
+    "corrected": false
+  },
+  "dhtx-22": {
+    "answer": "A",
+    "explanation": "Trong mô hình OSI, bên cạnh việc tạo khung (Frame), tầng Liên kết dữ liệu thực hiện chức năng kiểm soát lỗi và kiểm soát luồng dữ liệu trên đường truyền.",
+    "corrected": false
+  },
+  "dhtx-23": {
+    "answer": "D",
+    "explanation": "Các giao thức phục vụ trực tiếp cho người dùng và phần mềm (như HTTP, FTP, SMTP, DNS) hoạt động tại tầng Ứng dụng (Application).",
+    "corrected": false
+  },
+  "dhtx-24": {
+    "answer": "A",
+    "explanation": "UDP là giao thức không liên kết, không đảm bảo độ tin cậy nên thường dùng cho các ứng dụng không đòi hỏi độ tin cậy cao nhưng cần tốc độ truyền nhanh.",
+    "corrected": false
+  },
+  "dhtx-25": {
+    "answer": "C",
+    "explanation": "Trong bộ giao thức TCP/IP, tầng Vận chuyển (Host-to-Host) hoạt động với hai giao thức chính là TCP và UDP; các giao thức IP, ICMP, ARP thuộc tầng Internet.",
+    "corrected": false
+  },
+  "dhtx-26": {
+    "answer": "C",
+    "explanation": "TCP (Transmission Control Protocol) là giao thức hướng liên kết (Connection-oriented), thiết lập kết nối trước khi truyền và đảm bảo truyền dữ liệu tin cậy.",
+    "corrected": false
+  },
+  "dhtx-27": {
+    "answer": "C",
+    "explanation": "Do không có cơ chế xác nhận, truyền lại hay kiểm soát luồng, giao thức UDP phù hợp với các ứng dụng không yêu cầu độ tin cậy cao.",
+    "corrected": false
+  },
+  "dhtx-28": {
+    "answer": "B",
+    "explanation": "Giao thức IP (Internet Protocol) là giao thức không liên kết (Connectionless), thực hiện định tuyến từng gói tin độc lập theo phương thức nỗ lực tối đa.",
+    "corrected": false
+  },
+  "dhtx-29": {
+    "answer": "C",
+    "explanation": "Địa chỉ IPv4 lớp A có bit đầu tiên (bit 1) cố định là 0, 7 bit tiếp theo (bit 2–8) là NetID và 24 bit cuối (bit 9–32) là HostID.",
+    "corrected": false
+  },
+  "dhtx-30": {
+    "answer": "A",
+    "explanation": "Địa chỉ IPv4 lớp B có 2 bit đầu (bit 1–2) là 10, 14 bit tiếp theo (bit 3–16) là NetID và 16 bit cuối (bit 17–32) là HostID (lưu ý phương án A và B trong đề trùng nội dung).",
+    "corrected": false
+  },
+  "dhtx-31": {
+    "answer": "B",
+    "explanation": "Địa chỉ IPv4 lớp C có 3 bit đầu (bit 1–3) là 110, 21 bit tiếp theo (bit 4–24) là NetID và 8 bit cuối (bit 25–32) là HostID.",
+    "corrected": false
+  },
+  "dhtx-32": {
+    "answer": "A",
+    "explanation": "ICMP (Internet Control Message Protocol) là giao thức hỗ trợ tầng IP dùng để thông báo lỗi và các thông tin trạng thái mạng (như lệnh ping, traceroute).",
+    "corrected": false
+  },
+  "dhtx-33": {
+    "answer": "C",
+    "explanation": "Giao thức ARP phân giải địa chỉ IP thành địa chỉ vật lý (MAC) của trạm đích để tầng Liên kết dữ liệu có thể đóng gói và xây dựng khung thông tin (Frame).",
+    "corrected": false
+  },
+  "dhtx-34": {
+    "answer": "B",
+    "explanation": "Internet là mạng máy tính toàn cầu kết nối hàng tỷ thiết bị và các mạng con trên thế giới dựa trên bộ giao thức chuẩn TCP/IP.",
+    "corrected": false
+  },
+  "dhtx-35": {
+    "answer": "D",
+    "explanation": "Trong mạng hình BUS, tất cả các trạm đều chia sẻ và truy nhập ngẫu nhiên vào một đường truyền vật lý chung (backbone).",
+    "corrected": false
+  },
+  "dhtx-36": {
+    "answer": "D",
+    "explanation": "CSMA/CD (đa truy nhập cảm biến sóng mang có phát hiện xung đột) là phương pháp truy nhập ngẫu nhiên đặc trưng sử dụng cho mạng cấu trúc hình BUS (chuẩn IEEE 802.3).",
+    "corrected": false
+  },
+  "dhtx-37": {
+    "answer": "C",
+    "explanation": "Thẻ bài (Token) là đơn vị dữ liệu đặc biệt lưu chuyển trên mạng, có kích thước và nội dung gồm các thông tin điều khiển được quy định riêng cho từng phương pháp truy nhập.",
+    "corrected": false
+  },
+  "dhtx-38": {
+    "answer": "A",
+    "explanation": "Trong kỹ thuật Token Ring, thẻ bài lưu chuyển tuần tự qua các trạm trên vòng vật lý để cấp phát quyền truy nhập đường truyền, tránh xung đột dữ liệu.",
+    "corrected": false
+  },
+  "dhtx-39": {
+    "answer": "C",
+    "explanation": "Chuẩn IEEE 802 chia tầng Liên kết dữ liệu (đề ghi nhầm là tầng ứng dụng) của mô hình OSI thành hai tầng con là LLC (Logical Link Control) và MAC (Media Access Control).",
+    "corrected": false
+  },
+  "dhtx-40": {
+    "answer": "B",
+    "explanation": "Fast Ethernet (tốc độ 100 Mbps) trên cáp xoắn đôi còn được gọi phổ biến là chuẩn 100BaseT.",
+    "corrected": false
+  },
+  "dhtx-41": {
+    "answer": "C",
+    "explanation": "Theo giáo trình Mạng máy tính PTIT, chuẩn FDDI hoạt động ở tốc độ 100 Mbps nhưng không được dùng cho mạng diện rộng WAN có bán kính lớn hơn 100 km.",
+    "corrected": false
+  },
+  "dhtx-42": {
+    "answer": "D",
+    "explanation": "Trong mạng Token Ring, mỗi trạm đóng vai trò như một bộ lặp (Repeater) nhận, khuếch đại lại tín hiệu bị suy hao và chuyển tiếp tới trạm kế tiếp trên vòng.",
+    "corrected": false
+  },
+  "dhtx-43": {
+    "answer": "A",
+    "explanation": "Do mọi kết nối trong mạng hình sao (Star) đều đi qua thiết bị trung tâm (Hub/Switch), khi thiết bị trung tâm gặp sự cố thì toàn bộ hệ thống sẽ ngừng hoạt động.",
+    "corrected": false
+  },
+  "dhtx-44": {
+    "answer": "B",
+    "explanation": "Chuẩn IEEE 802.5 (Token Ring) không quy định kích thước tối đa cố định cho Frame mà giới hạn phụ thuộc vào thời gian giữ thẻ bài (Token Holding Time).",
+    "corrected": false
+  },
+  "dhtx-45": {
+    "answer": "D",
+    "explanation": "Liên mạng (Internetwork) được hình thành thông qua các hình thức kết nối cơ bản gồm LAN to LAN, LAN to WAN và WAN to WAN.",
+    "corrected": false
+  },
+  "dhtx-46": {
+    "answer": "C",
+    "explanation": "Trong mạng ISDN, ba loại kênh cơ bản là kênh B (64 Kbps truyền dữ liệu/thoại), kênh D (16/64 Kbps truyền báo hiệu) và kênh H (tốc độ cao) được phân biệt về chức năng và tốc độ.",
+    "corrected": false
+  },
+  "dhtx-47": {
+    "answer": "D",
+    "explanation": "Mạng X.25 thực hiện kiểm soát lỗi và luồng chặt chẽ tại mọi nút trung gian nên tốc độ truyền thông tin tối đa theo chuẩn cơ bản bị giới hạn ở mức 64 Kbps.",
+    "corrected": false
+  },
+  "dhtx-48": {
+    "answer": "B",
+    "explanation": "X.25 là giao thức chuyển mạch gói chuẩn hóa của ITU-T đặc tả giao tiếp giữa thiết bị đầu cuối dữ liệu (DTE) và thiết bị kết cuối kênh dữ liệu (DCE).",
+    "corrected": false
+  },
+  "dhtx-49": {
+    "answer": "B",
+    "explanation": "Theo giáo trình Mạng máy tính, kích thước phần dữ liệu mặc định và tối đa phổ biến trong khung/gói tin X.25 chỉ đạt 128 bytes.",
+    "corrected": false
+  },
+  "dhtx-50": {
+    "answer": "A",
+    "explanation": "Frame Relay loại bỏ bớt các cơ chế kiểm soát lỗi và luồng ở các nút trung gian so với X.25 nên được gọi là mạng chuyển mạch gói tốc độ cao.",
+    "corrected": false
+  },
+  "dhtx-51": {
+    "answer": "D",
+    "explanation": "Dữ liệu trong mạng Frame Relay được truyền dưới dạng các khung (Frame) có độ dài không cố định (thay đổi tùy kích thước gói dữ liệu tầng trên).",
+    "corrected": false
+  },
+  "dhtx-52": {
+    "answer": "B",
+    "explanation": "SMDS (Switched Multimegabit Data Service) là một dịch vụ truyền số liệu chuyển mạch gói tốc độ cao không kết nối dùng cho mạng MAN/WAN.",
+    "corrected": false
+  },
+  "dhtx-53": {
+    "answer": "D",
+    "explanation": "Công nghệ truyền tải không đồng bộ ATM hỗ trợ tốc độ trao đổi thông tin cao trên đường trục chuẩn từ 155 Mbps (OC-3) đến 622 Mbps (OC-12).",
+    "corrected": false
+  },
+  "dhtx-54": {
+    "answer": "C",
+    "explanation": "Trong các công nghệ kể trên, ATM (Asynchronous Transfer Mode) sử dụng các tế bào (Cell) có độ dài cố định nhằm tối ưu hóa tốc độ chuyển mạch phần cứng.",
+    "corrected": false
+  },
+  "dhtx-55": {
+    "answer": "D",
+    "explanation": "Mỗi tế bào (Cell) của công nghệ ATM có độ dài cố định đúng 53 byte, bao gồm 5 byte tiêu đề (header) và 48 byte dữ liệu (payload).",
+    "corrected": false
+  },
+  "dhtx-56": {
+    "answer": "C",
+    "explanation": "Công nghệ đường dây thuê bao số DSL tận dụng dải tần số cao (trên dải tần thoại) để truyền dữ liệu tốc độ cao ngay trên đôi dây cáp đồng điện thoại thông thường.",
+    "corrected": false
+  },
+  "dhtx-57": {
+    "answer": "A",
+    "explanation": "ADSL (Asymmetric Digital Subscriber Line) là công nghệ đường dây thuê bao số bất đối xứng (không đối xứng), có tốc độ tải xuống lớn hơn tốc độ tải lên.",
+    "corrected": false
+  },
+  "dhtx-58": {
+    "answer": "C",
+    "explanation": "VoIP (trong đề ghi nhầm là VoPN) là công nghệ truyền tiếng nói thời gian thực sử dụng hệ thống mạng chuyển mạch gói thay cho chuyển mạch kênh truyền thống.",
+    "corrected": false
+  },
+  "dhtx-59": {
+    "answer": "D",
+    "explanation": "Để đảm bảo chất lượng dịch vụ thoại thời gian thực (VoIP) nghe rõ ràng, tỉ lệ mất gói cho phép phải rất thấp, yêu cầu nhỏ hơn 2%.",
+    "corrected": false
+  },
+  "dhtx-60": {
+    "answer": "A",
+    "explanation": "Dịch vụ VoIP (Voice over Internet Protocol) là công nghệ truyền thoại sử dụng giao thức mạng IP trên hạ tầng chuyển mạch gói.",
+    "corrected": false
+  },
+  "dhtx-61": {
+    "answer": "C",
+    "explanation": "Chuẩn ITU-T H.323 định nghĩa bộ giao thức và thủ tục cung cấp dịch vụ truyền thông đa phương tiện thời gian thực qua các mạng chuyển mạch gói.",
+    "corrected": false
+  },
+  "dhtx-62": {
+    "answer": "C",
+    "explanation": "MPLS kết hợp định tuyến tầng 3 với chuyển mạch nhãn tầng 2, cung cấp dịch vụ thống nhất dựa trên các thiết bị chuyển mạch tốc độ cao (LSR).",
+    "corrected": false
+  },
+  "dhtx-63": {
+    "answer": "A",
+    "explanation": "Gói tin MPLS thường đóng gói các gói IP/Frame có kích thước thay đổi lên tới hàng nghìn byte nên lớn hơn nhiều so với tế bào ATM cố định 53 byte.",
+    "corrected": false
+  },
+  "dhtx-64": {
+    "answer": "B",
+    "explanation": "Chuyển mạch mềm (Softswitch) được thiết kế theo cấu trúc phân tán (tách biệt điều khiển cuộc gọi và chuyển tải phương tiện) dựa trên các chuẩn giao diện mở.",
+    "corrected": false
+  },
+  "dhtx-65": {
+    "answer": "D",
+    "explanation": "Nhờ sử dụng các giao diện và API chuẩn mở ở lớp ứng dụng, chuyển mạch mềm cho phép tích hợp linh hoạt các ứng dụng của nhiều nhà cung cấp dịch vụ khác nhau.",
+    "corrected": false
+  },
+  "dhtx-66": {
+    "answer": "A",
+    "explanation": "Mạng hội tụ là mạng tích hợp cơ sở hạ tầng của các mạng truyền thông hiện có (thoại, dữ liệu, truyền hình) trên cùng một nền tảng truyền dẫn chung.",
+    "corrected": false
+  },
+  "dhtx-67": {
+    "answer": "D",
+    "explanation": "Mạng hội tụ (All-IP) sử dụng giao thức mạng IP làm giao thức thống nhất để liên kết và truyền tải lưu lượng giữa các mạng công nghệ khác nhau.",
+    "corrected": false
+  },
+  "dhtx-68": {
+    "answer": "A",
+    "explanation": "Mạng thế hệ sau NGN hội tụ những ưu điểm nổi bật của cả công nghệ chuyển mạch kênh (đảm bảo QoS, độ tin cậy) và chuyển mạch gói (hiệu suất cao, đa dịch vụ).",
+    "corrected": false
+  },
+  "dhtx-69": {
+    "answer": "B",
+    "explanation": "Việc bảo vệ tài nguyên thông tin trên mạng là cấp bách vì hệ thống mạng có đặc điểm nhiều người cùng sử dụng và các tài nguyên phân tán về mặt vật lý.",
+    "corrected": false
+  },
+  "dhtx-70": {
+    "answer": "A",
+    "explanation": "An toàn mạng theo nghĩa tổng quát là việc bảo vệ và đảm bảo an toàn cho toàn bộ tài nguyên của mạng (bao gồm phần cứng, phần mềm và dữ liệu).",
+    "corrected": false
+  },
+  "dhtx-71": {
+    "answer": "D",
+    "explanation": "Vi phạm an toàn thông tin được hiểu là khi nội dung thông tin và luồng thông tin truyền trên mạng bị truy cập trái phép, đánh cắp hoặc thay đổi.",
+    "corrected": false
+  },
+  "dhtx-72": {
+    "answer": "A",
+    "explanation": "Bảo mật là kỹ thuật che giấu hoặc mã hóa thông tin nhằm ngăn chặn không cho phép các thực thể không được quyền truy xuất đọc hiểu dữ liệu.",
+    "corrected": false
+  },
+  "dhtx-73": {
+    "answer": "B",
+    "explanation": "Mật mã hóa là quá trình chuyển đổi thông tin từ dạng bản rõ (Plaintext) sang dạng đã được mã hóa (Ciphertext/Encryption) để bảo vệ nội dung.",
+    "corrected": false
+  },
+  "dhtx-74": {
+    "answer": "A",
+    "explanation": "Tính không chối cãi (Non-repudiation) đảm bảo các thực thể tham gia trao đổi thông tin không thể phủ nhận các thao tác hoặc thông điệp mà mình đã thực hiện.",
+    "corrected": false
+  },
+  "dhtx-75": {
+    "answer": "B",
+    "explanation": "Tường lửa (Firewall) là hệ thống kiểm soát lưu lượng ra vào giữa mạng nội bộ và bên ngoài nhằm ngăn chặn các cuộc đột nhập bất hợp pháp vào hệ thống.",
+    "corrected": false
+  },
+  "dhtx-76": {
+    "answer": "A",
+    "explanation": "Câu hỏi bị thiếu từ 'không' (truyền dữ liệu theo phương thức không liên kết - Connectionless): phương thức này có độ tin cậy thấp và không có các cơ chế B, C, D.",
+    "corrected": false
+  },
+  "dhtx-77": {
+    "answer": "D",
+    "explanation": "Truyền dữ liệu theo phương thức hướng liên kết (Connection-oriented) thiết lập kết nối trước khi truyền nên có độ tin cậy cao, đảm bảo chất lượng dịch vụ và có xác nhận.",
+    "corrected": false
+  },
+  "dhtx-78": {
+    "answer": "B",
+    "explanation": "Cấu trúc vật lý mô tả cách bố trí và kết nối các thiết bị, đường truyền trong mạng được gọi là cấu hình mạng (Topology).",
+    "corrected": false
+  },
+  "dhtx-79": {
+    "answer": "A",
+    "explanation": "Mạng có cấu trúc điểm-điểm (Point-to-Point) kết nối từng cặp nút lại với nhau theo một cấu hình hình học xác định (cũng được gọi là mạng lưu và gửi tiếp).",
+    "corrected": false
+  },
+  "dhtx-80": {
+    "answer": "B",
+    "explanation": "Nhược điểm chính của mạng điểm-điểm là độ trễ truyền dẫn lớn do mất thời gian thiết lập đường truyền và xử lý lưu - chuyển tiếp tại từng nút trung gian.",
+    "corrected": false
+  },
+  "dhtx-81": {
+    "answer": "B",
+    "explanation": "Đặc trưng cơ bản của mạng quảng bá (Broadcast) là tất cả các nút mạng đều dùng chung và cùng truy nhập trên một đường truyền vật lý duy nhất.",
+    "corrected": false
+  },
+  "dhtx-82": {
+    "answer": "A",
+    "explanation": "Các chức năng tiêu biểu của giao thức mạng bao gồm điều khiển lưu lượng, điều khiển lỗi, đồng bộ hóa và địa chỉ hóa.",
+    "corrected": false
+  },
+  "dhtx-83": {
+    "answer": "C",
+    "explanation": "Mạng chuyển mạch kênh hoạt động qua 3 giai đoạn tuần tự: thiết lập liên kết vật lý dành riêng, truyền dữ liệu và giải phóng liên kết giữa hai thực thể.",
+    "corrected": false
+  },
+  "dhtx-84": {
+    "answer": "C",
+    "explanation": "Trong mạng chuyển mạch gói, các gói tin lưu chuyển trên các kết nối logic hướng đích và nhiều gói tin có thể chia sẻ cùng lưu chuyển trên một đường truyền vật lý.",
+    "corrected": false
+  },
+  "dhtx-85": {
+    "answer": "C",
+    "explanation": "Kỹ thuật datagram gửi từng gói tin độc lập dựa trên địa chỉ đích mà không cần thiết lập kênh ảo trước, nên được sử dụng trong các mạng không liên kết (Connectionless).",
+    "corrected": false
+  },
+  "dhtx-86": {
+    "answer": "D",
+    "explanation": "Kỹ thuật kênh ảo (Virtual Circuit - VC) thiết lập tuyến truyền logic cố định trước khi truyền dữ liệu nên được sử dụng trong các mạng hướng liên kết (như X.25, Frame Relay, ATM).",
+    "corrected": false
+  },
+  "dhtx-87": {
+    "answer": "B",
+    "explanation": "MTU (Maximum Transfer Unit) phụ thuộc vào công nghệ tầng liên kết dữ liệu của từng loại mạng (ví dụ Ethernet là 1500 byte), do đó ở các mạng khác nhau giá trị MTU là khác nhau.",
+    "corrected": false
+  },
+  "dhtx-88": {
+    "answer": "C",
+    "explanation": "Trong kỹ thuật chuyển mạch kênh (Circuit Switching), trước khi trao đổi thông tin hệ thống phải thiết lập một đường truyền vật lý dành riêng nối giữa hai thực thể.",
+    "corrected": false
+  },
+  "dhtx-89": {
+    "answer": "A",
+    "explanation": "Việc kết nối liên mạng giữa các mạng LAN, WAN, MAN độc lập được thực hiện thông qua các bộ định tuyến (Router) có chức năng định tuyến (Routing).",
+    "corrected": false
+  },
+  "dhtx-90": {
+    "answer": "D",
+    "explanation": "Trong kỹ thuật kênh ảo, đường đi đã được xác lập sẵn nên các node trung gian chỉ chuyển tiếp theo nhãn mà không cần định tuyến lại từng gói, nhưng kém linh hoạt khi tuyến bị nghẽn.",
+    "corrected": false
+  },
+  "dhtx-91": {
+    "answer": "D",
+    "explanation": "Trong kỹ thuật datagram, mỗi gói tin được định tuyến độc lập tại từng node nên khi xảy ra nghẽn, các gói tin có thể được chuyển hướng ra khỏi vùng nghẽn.",
+    "corrected": false
+  },
+  "dhtx-92": {
+    "answer": "A",
+    "explanation": "Thứ tự 7 tầng của mô hình OSI từ dưới lên trên (tầng 1 đến tầng 7) lần lượt là: Vật lý, Liên kết dữ liệu, Mạng, Vận tải, Phiên, Trình diễn và Ứng dụng.",
+    "corrected": false
+  },
+  "dhtx-93": {
+    "answer": "D",
+    "explanation": "Đơn vị dữ liệu giao thức (PDU) tại một tầng bất kỳ được hình thành bằng cách đóng gói dữ liệu nhận từ tầng kề trên (SDU) kèm theo phần thông tin điều khiển (Header).",
+    "corrected": false
+  },
+  "dhtx-94": {
+    "answer": "B",
+    "explanation": "Tại tầng Mạng (Network Layer), đơn vị dữ liệu giao thức chuẩn được gọi là Gói tin (Packet) (và Datagram trong trường hợp truyền không liên kết như IP).",
+    "corrected": false
+  },
+  "dhtx-95": {
+    "answer": "B",
+    "explanation": "Tầng con MAC (Medium Access Control) thuộc tầng Liên kết dữ liệu chịu trách nhiệm điều khiển truy nhập môi trường truyền, cho phép nhiều thiết bị chia sẻ cùng một đường truyền.",
+    "corrected": false
+  },
+  "dhtx-96": {
+    "answer": "A",
+    "explanation": "Tầng con LLC (Logical Link Control) nằm phía trên tầng con MAC có nhiệm vụ thiết lập, duy trì và giải phóng liên kết logic giữa các thiết bị truyền thông.",
+    "corrected": false
+  },
+  "dhtx-97": {
+    "answer": "D",
+    "explanation": "Điểm truy nhập dịch vụ SAP (Service Access Point) là giao diện logic nơi tầng dưới cung cấp các dịch vụ của mình cho các thực thể hoạt động ở tầng kề trên.",
+    "corrected": false
+  },
+  "dhtx-98": {
+    "answer": "A",
+    "explanation": "Tầng Ứng dụng (Application Layer) là tầng trên cùng của mô hình OSI, xác định giao diện tương tác trực tiếp giữa người sử dụng/ứng dụng và môi trường mạng OSI.",
+    "corrected": false
+  },
+  "dhtx-99": {
+    "answer": "B",
+    "explanation": "Tầng Phiên (Session Layer) đảm nhiệm việc thiết lập, duy trì, đồng bộ hóa và hủy bỏ các phiên giao dịch giữa các thực thể đầu cuối.",
+    "corrected": false
+  },
+  "dhtx-100": {
+    "answer": "B",
+    "explanation": "Tầng Vận chuyển (Transport Layer) quản lý các giao thức trao đổi dữ liệu đầu cuối-đầu cuối (như TCP, UDP) giữa các hệ thống truyền thông.",
+    "corrected": false
+  },
+  "dhtx-101": {
+    "answer": "A",
+    "explanation": "Mạch ảo (Virtual Circuit) là một trong hai phương thức hoạt động của chuyển mạch gói (Packet Switching), bên cạnh phương thức Datagram.",
+    "corrected": false
+  },
+  "dhtx-102": {
+    "answer": "D",
+    "explanation": "Tầng Vận chuyển (nằm trong phương án D do lỗi gộp dòng đề gốc) thực hiện việc chuyển giao dữ liệu/thông điệp giữa các tiến trình (process-to-process) trên các thiết bị đầu cuối.",
+    "corrected": false
+  },
+  "dhtx-103": {
+    "answer": "B",
+    "explanation": "Kỹ thuật chọn đường Dijkstra (Link-State) tìm đường đi ngắn nhất tối ưu, hội tụ nhanh và không phát định kỳ toàn bộ bảng định tuyến như Bellman-Ford nên giúp sử dụng băng thông hiệu quả cao.",
+    "corrected": false
+  },
+  "dhtx-104": {
+    "answer": "D",
+    "explanation": "Điều khiển, thiết lập và đồng bộ hóa các cuộc liên lạc (phiên làm việc) giữa các ứng dụng là chức năng của Tầng Phiên (Session Layer).",
+    "corrected": false
+  },
+  "dhtx-105": {
+    "answer": "A",
+    "explanation": "Trong các mạng quảng bá dùng chung kênh truyền, tầng con MAC (Medium Access Control) trực tiếp điều khiển cơ chế truy nhập đường truyền (như CSMA/CD hay Token Passing).",
+    "corrected": false
+  },
+  "dhtx-106": {
+    "answer": "D",
+    "explanation": "Cổng giao tiếp (Gateway) là thiết bị hoạt động ở nhiều tầng cho phép kết nối và chuyển đổi giao thức giữa các mạng sử dụng các bộ giao thức khác nhau.",
+    "corrected": false
+  },
+  "dhtx-107": {
+    "answer": "D",
+    "explanation": "Mô hình tham chiếu OSI (Open Systems Interconnection) chia hoạt động truyền thông mạng thành 7 tầng chức năng riêng biệt.",
+    "corrected": false
+  },
+  "dhtx-108": {
+    "answer": "D",
+    "explanation": "Truyền dữ liệu theo phương thức không liên kết (Connectionless) không thiết lập kết nối trước, không kiểm soát lỗi hay kiểm soát luồng nên có độ tin cậy thấp.",
+    "corrected": false
+  },
+  "dhtx-109": {
+    "answer": "A",
+    "explanation": "Quá trình phân mảnh và hợp nhất lại gói tin làm tăng tải xử lý tại các bộ định tuyến/máy đích và tăng tổng lượng header, từ đó ảnh hưởng đến tốc độ trao đổi dữ liệu trong mạng.",
+    "corrected": false
+  },
+  "dhtx-110": {
+    "answer": "C",
+    "explanation": "Các thông báo lỗi của ICMP chỉ nhằm báo cáo sự cố về cho trạm nguồn (không tự sửa lỗi) và không làm thay đổi cơ chế xử lý gói tin IP của các bộ định tuyến.",
+    "corrected": false
+  },
+  "dhtx-111": {
+    "answer": "D",
+    "explanation": "Trong mô hình TCP/IP, TCP (cùng với UDP) là giao thức cốt lõi hoạt động tại tầng Vận chuyển (Transport Layer).",
+    "corrected": false
+  },
+  "dhtx-112": {
+    "answer": "B",
+    "explanation": "Giao thức IP (Internet Protocol) là giao thức chính thuộc tầng Mạng (Internet Layer) trong mô hình TCP/IP, đảm nhiệm định địa chỉ logic và định tuyến gói tin.",
+    "corrected": false
+  },
+  "dhtx-113": {
+    "answer": "A",
+    "explanation": "Giao thức IP có chức năng chính là định địa chỉ logic và định tuyến các gói tin trên liên mạng (bên cạnh đóng gói và phân mảnh/hợp nhất gói dữ liệu, không kiểm soát luồng hay sửa lỗi).",
+    "corrected": false
+  },
+  "dhtx-114": {
+    "answer": "A",
+    "explanation": "Theo phân lớp địa chỉ IPv4 truyền thống trong giáo trình, các dải địa chỉ IP phổ biến được APNIC cấp cho Việt Nam (như dải 203.162.x.x) thuộc lớp C.",
+    "corrected": false
+  },
+  "dhtx-115": {
+    "answer": "C",
+    "explanation": "Giao thức TCP và UDP cùng hoạt động tại tầng Vận chuyển (Transport Layer) của bộ giao thức TCP/IP.",
+    "corrected": false
+  },
+  "dhtx-116": {
+    "answer": "A",
+    "explanation": "Địa chỉ IP 203.162.0.11 có octet đầu tiên là 203 (nằm trong khoảng từ 192 đến 223) nên thuộc địa chỉ IPv4 lớp C.",
+    "corrected": false
+  },
+  "dhtx-117": {
+    "answer": "B",
+    "explanation": "HTTP (HyperText Transfer Protocol) là giao thức tầng ứng dụng dùng để truyền tải dữ liệu siêu văn bản qua Web và hỗ trợ liên kết các trang Web với nhau.",
+    "corrected": false
+  },
+  "dhtx-118": {
+    "answer": "B",
+    "explanation": "TCP cung cấp dịch vụ vận chuyển hướng kết nối với cơ chế báo nhận (ACK), truyền lại gói mất và sắp xếp thứ tự nên có độ tin cậy cao.",
+    "corrected": false
+  },
+  "dhtx-119": {
+    "answer": "D",
+    "explanation": "HTML (HyperText Markup Language) là ngôn ngữ đánh dấu dùng làm công cụ xây dựng, soạn thảo cấu trúc và nội dung các trang thông tin Web.",
+    "corrected": false
+  },
+  "dhtx-120": {
+    "answer": "C",
+    "explanation": "Máy chủ chuyên cung cấp, lưu trữ và xử lý dịch vụ thư điện tử (email) được gọi là Mail Server.",
+    "corrected": false
+  },
+  "dhtx-121": {
+    "answer": "C",
+    "explanation": "Trong mô hình TCP/IP, đơn vị dữ liệu tại tầng Process/Application là Message (Thông điệp).",
+    "corrected": false
+  },
+  "dhtx-122": {
+    "answer": "D",
+    "explanation": "Kích thước lớn nhất của một gói dữ liệu có thể truyền đi trên một mạng vật lý mà không cần phân mảnh được gọi là Đơn vị truyền cực đại MTU (Maximum Transfer Unit).",
+    "corrected": false
+  },
+  "dhtx-123": {
+    "answer": "A",
+    "explanation": "Phương thức truyền dữ liệu không liên kết không thực hiện kiểm soát lỗi, kiểm soát luồng hay loại bỏ gói trùng lặp nên có độ tin cậy thấp.",
+    "corrected": false
+  },
+  "dhtx-124": {
+    "answer": "C",
+    "explanation": "Ưu điểm lớn nhất của phương pháp truy nhập dùng thẻ bài (Token Passing) là tránh được đụng độ và có khả năng điều hòa lưu lượng ổn định trong mạng ngay cả khi tải cao.",
+    "corrected": false
+  },
+  "dhtx-125": {
+    "answer": "C",
+    "explanation": "CRC (Cyclic Redundancy Check - kiểm tra dư vòng) là cơ chế kiểm soát/phát hiện lỗi truyền dẫn phổ biến tại tầng Liên kết dữ liệu.",
+    "corrected": false
+  },
+  "dhtx-126": {
+    "answer": "B",
+    "explanation": "Điều khiển luồng cửa sổ động (Dynamic Sliding Window) cho phép thay đổi linh hoạt kích thước cửa sổ gửi theo khả năng tiếp nhận và tình trạng mạng, giúp sử dụng băng thông hiệu quả.",
+    "corrected": false
+  },
+  "dhtx-127": {
+    "answer": "D",
+    "explanation": "Tính năng điều khiển luồng đầy đủ hoạt động theo cơ chế hướng liên kết và có báo nhận (ACK) giữa bên gửi và bên nhận để điều tiết tốc độ truyền.",
+    "corrected": false
+  },
+  "dhtx-128": {
+    "answer": "B",
+    "explanation": "Mạng Token Bus phải quản lý vòng logic trên đường truyền bus vật lý thông qua các chức năng như khởi tạo vòng logic, quản lý lỗi, khôi phục khi gãy vòng (cũng như bổ sung và loại bỏ trạm).",
+    "corrected": false
+  },
+  "dhtx-129": {
+    "answer": "B",
+    "explanation": "Hai nguyên nhân chính phá vỡ hoạt động trong mạng Token Ring là mất thẻ bài và hiện tượng thẻ bài “bận” lưu chuyển không dừng trên vòng (do trạm phát bị lỗi không thu hồi).",
+    "corrected": false
+  },
+  "dhtx-130": {
+    "answer": "C",
+    "explanation": "Phương pháp truy nhập CSMA/CA (dùng trong mạng không dây IEEE 802.11) sử dụng cơ chế xác nhận ACK từ phía nhận do không thể phát hiện đụng độ trực tiếp trên kênh vô tuyến.",
+    "corrected": false
+  },
+  "dhtx-131": {
+    "answer": "A",
+    "explanation": "Trong trường hợp tải nhẹ, CSMA/CD đạt hiệu quả cao và độ trễ thấp vì trạm có thể truyền ngay khi đường truyền rỗi mà không cần chờ luân chuyển thẻ bài.",
+    "corrected": false
+  },
+  "dhtx-132": {
+    "answer": "C",
+    "explanation": "Đặc điểm kỹ thuật cơ bản của Ethernet (IEEE 802.3) là sử dụng cấu hình vật lý/logic dạng Bus, Star hoặc lai ghép Bus-Star cùng phương pháp truy nhập CSMA/CD.",
+    "corrected": false
+  },
+  "dhtx-133": {
+    "answer": "D",
+    "explanation": "Bộ tiêu chuẩn mạng cục bộ/đô thị IEEE 802 định nghĩa đặc tả kỹ thuật cho hai tầng dưới cùng của mô hình OSI là tầng Vật lý (Physical) và tầng Liên kết dữ liệu (Datalink).",
+    "corrected": false
+  },
+  "dhtx-134": {
+    "answer": "B",
+    "explanation": "Theo kiến trúc IEEE 802, tầng Liên kết dữ liệu (Datalink) được chia thành hai tầng con là tầng con LLC và tầng con điều khiển truy nhập đường truyền MAC.",
+    "corrected": false
+  },
+  "dhtx-135": {
+    "answer": "A",
+    "explanation": "CSMA/CD (cũng như CSMA/CA) áp dụng nguyên lý cảm nhận sóng mang (Carrier Sense), tức lắng nghe lưu thông trên đường truyền trước khi truyền dữ liệu.",
+    "corrected": false
+  },
+  "dhtx-136": {
+    "answer": "B",
+    "explanation": "Chuẩn IEEE 802.3 đặc tả kiến trúc mạng cục bộ Ethernet, bao gồm các chuẩn tầng Vật lý và tầng con MAC sử dụng CSMA/CD.",
+    "corrected": false
+  },
+  "dhtx-137": {
+    "answer": "C",
+    "explanation": "Mạng số tích hợp đa dịch vụ ISDN quy định hai chuẩn giao diện truy nhập người dùng là giao diện tốc độ cơ bản BRI (Basic Rate Interface) và giao diện tốc độ sơ cấp PRI (Primary Rate Interface).",
+    "corrected": false
+  },
+  "dhtx-138": {
+    "answer": "B",
+    "explanation": "Ở tầng Liên kết dữ liệu (tầng 2) của chồng giao thức X.25, giao thức được sử dụng là LAP-B (Link Access Procedure, Balanced).",
+    "corrected": false
+  },
+  "dhtx-139": {
+    "answer": "D",
+    "explanation": "Tầng Liên kết dữ liệu của công nghệ WAN Frame Relay sử dụng giao thức LAP-F (Link Access Procedure for Frame Mode Bearer Services).",
+    "corrected": false
+  },
+  "dhtx-140": {
+    "answer": "D",
+    "explanation": "Cấu trúc khung của Frame Relay đơn giản hơn X.25 vì nó chỉ sử dụng một phần chức năng cốt lõi ở tầng 2 và loại bỏ hoàn toàn phần Header của tầng Mạng (tầng 3).",
+    "corrected": false
+  },
+  "dhtx-141": {
+    "answer": "C",
+    "explanation": "Theo chuẩn Frame Relay trong giáo trình, kích thước tối đa của trường dữ liệu người dùng (User Data) trong một khung là 4096 bytes.",
+    "corrected": false
+  },
+  "dhtx-142": {
+    "answer": "A",
+    "explanation": "SMDS (Switched Multimegabit Data Service) là dịch vụ chuyển mạch gói không liên kết tốc độ cao trên mạng MAN/WAN, hỗ trợ lọc địa chỉ tạo tính bảo mật cao.",
+    "corrected": false
+  },
+  "dhtx-143": {
+    "answer": "B",
+    "explanation": "Frame Relay (cùng với X.25 và SLIP) là các giao thức tiêu biểu của mạng diện rộng WAN, trong khi IEEE 802.6 là chuẩn của mạng đô thị MAN.",
+    "corrected": false
+  },
+  "dhtx-144": {
+    "answer": "D",
+    "explanation": "Đặc tính cơ bản phân biệt tế bào (Cell, ví dụ ATM Cell) với gói tin (Packet) là các tế bào luôn có độ dài cố định còn gói tin có độ dài thay đổi.",
+    "corrected": false
+  },
+  "dhtx-145": {
+    "answer": "C",
+    "explanation": "SONET (Synchronous Optical Network) là chuẩn truyền dẫn đồng bộ tốc độ cao trên cáp sợi quang (bên cạnh chuẩn mạng vòng quang FDDI).",
+    "corrected": false
+  },
+  "dhtx-146": {
+    "answer": "A",
+    "explanation": "ATM sử dụng các tế bào nhỏ có kích thước cố định (53 bytes) và chuyển mạch phần cứng với cơ chế đảm bảo QoS nên phù hợp nhất cho dữ liệu nhạy cảm về thời gian (thoại, video).",
+    "corrected": false
+  },
+  "dhtx-147": {
+    "answer": "C",
+    "explanation": "Mỗi tế bào ATM (ATM Cell) có kích thước cố định bằng 53 bytes, gồm 5 bytes tiêu đề (Header) và 48 bytes dữ liệu tải (Payload).",
+    "corrected": false
+  },
+  "dhtx-148": {
+    "answer": "A",
+    "explanation": "Họ công nghệ đường dây thuê bao số xDSL bao gồm các biến thể tiêu biểu như ADSL, VDSL (cùng với IDSL, HDSL, SDSL).",
+    "corrected": false
+  },
+  "dhtx-149": {
+    "answer": "C",
+    "explanation": "Công nghệ xDSL sử dụng phương pháp điều chế/mã hóa đường truyền đa âm tần rời rạc DMT (Discrete Multi-Tone) và điều chế biên độ pha triệt sóng mang CAP.",
+    "corrected": false
+  },
+  "dhtx-150": {
+    "answer": "A",
+    "explanation": "Kỹ thuật DSL sử dụng phương pháp triệt tiếng vọng (Echo Cancellation) và chống xuyên nhiễu để hạn chế nhiễu khi truyền dữ liệu song công tốc độ cao trên cáp đồng.",
+    "corrected": false
+  },
+  "dhtx-151": {
+    "answer": "A",
+    "explanation": "Ưu điểm nổi bật của truyền thoại qua mạng chuyển mạch gói là khả năng hội tụ kết hợp các dịch vụ thoại, số liệu và video trên một hạ tầng mạng duy nhất, tiết kiệm chi phí và băng thông.",
+    "corrected": false
+  },
+  "dhtx-152": {
+    "answer": "C",
+    "explanation": "Chất lượng dịch vụ QoS đối với lưu lượng thời gian thực (như thoại, video) được đánh giá chủ yếu qua các tham số: Trễ (Delay), Trượt/biến thiên trễ (Jitter) và Mất gói (Packet Loss).",
+    "corrected": false
+  },
+  "dhtx-153": {
+    "answer": "B",
+    "explanation": "Voice over Internet Protocol (VoIP) là mô hình truyền thoại qua mạng chuyển mạch gói phổ biến nhất hiện nay (bên cạnh VoATM và VoFR).",
+    "corrected": false
+  },
+  "dhtx-154": {
+    "answer": "A",
+    "explanation": "Hạn chế của MPLS là hoạt động như một công nghệ truyền tải ở mạng lõi nên không trực tiếp cung cấp dịch vụ đầu cuối (End-Point) tới thiết bị/ứng dụng người dùng.",
+    "corrected": false
+  },
+  "dhtx-155": {
+    "answer": "C",
+    "explanation": "Đặc trưng cốt lõi của công nghệ chuyển mạch mềm (Softswitch) là tách biệt chức năng điều khiển khỏi phần cứng chuyển mạch, giúp phần mềm không phụ thuộc vào phần cứng.",
+    "corrected": false
+  },
+  "dhtx-156": {
+    "answer": "C",
+    "explanation": "Nhờ giao diện lập trình mở và tách rời lớp điều khiển, chuyển mạch mềm cho phép dễ dàng tích hợp dịch vụ mới và giúp người sử dụng/nhà phát triển tự xây dựng ứng dụng, dịch vụ.",
+    "corrected": false
+  },
+  "dhtx-157": {
+    "answer": "B",
+    "explanation": "Kiến trúc phân lớp NGN tách biệt độc lập các lớp (truy nhập, truyền tải, điều khiển, ứng dụng) nên việc thay đổi hoặc nâng cấp công nghệ ở một lớp không làm ảnh hưởng đến các lớp khác.",
+    "corrected": false
+  },
+  "dhtx-158": {
+    "answer": "C",
+    "explanation": "Các phương thức tấn công/vi phạm an toàn thông tin trên mạng được phân thành hai nhóm cơ bản là tấn công thụ động (nghe lén) và tấn công chủ động (sửa đổi, giả mạo, phá hoại).",
+    "corrected": false
+  },
+  "dhtx-159": {
+    "answer": "D",
+    "explanation": "Các đặc trưng kỹ thuật cơ bản của an toàn mạng bao gồm: Xác thực (Authentication), Tính khả dụng (Availability), Tính bảo mật (Confidentiality) và Tính toàn vẹn (Integrity).",
+    "corrected": false
+  },
+  "dhtx-160": {
+    "answer": "C",
+    "explanation": "Để bảo đảm tính toàn vẹn thông tin trên mạng, hệ thống sử dụng kết hợp phương pháp phát hiện/sửa lỗi truyền dẫn và các biện pháp kiểm tra mật mã (hàm băm, MAC, chữ ký số).",
+    "corrected": false
+  },
+  "dhtx-161": {
+    "answer": "D",
+    "explanation": "Theo cách phân loại mức độ lỗ hổng bảo mật an toàn hệ thống trong giáo trình, các lỗ hổng được chia thành 3 nhóm là loại A, loại B và loại C.",
+    "corrected": false
+  },
+  "dhtx-162": {
+    "answer": "B",
+    "explanation": "Sniffer là phương thức/công cụ tấn công nghe lén phổ biến có khả năng \"đánh hơi\", tóm bắt các gói tin và thông tin nhạy cảm lưu chuyển trên mạng (bên cạnh Password Cracker, Trojans, Port Scanner).",
+    "corrected": false
+  },
+  "dhtx-163": {
+    "answer": "D",
+    "explanation": "Chức năng chính của tường lửa (Firewall) là lọc gói dữ liệu vào/ra dựa trên các quy tắc an ninh và kiểm soát, quản lý lưu lượng truy xuất đi vào/ra hệ thống mạng.",
+    "corrected": false
+  },
+  "dhtx-164": {
+    "answer": "D",
+    "explanation": "Mục tiêu của việc kết nối mạng máy tính là cung cấp các dịch vụ mạng đa dạng, chia sẻ tài nguyên chung và giảm chi phí đầu tư trang thiết bị.",
+    "corrected": false
+  },
+  "dhtx-165": {
+    "answer": "B",
+    "explanation": "Cáp xoắn đôi có vỏ bọc chống nhiễu (STP) có lớp bọc kim loại bảo vệ nên ít bị nhiễu điện từ hơn và truyền được tốc độ cao, khoảng cách xa hơn so với cáp UTP.",
+    "corrected": false
+  },
+  "dhtx-166": {
+    "answer": "A",
+    "explanation": "Cáp sợi quang truyền dẫn tín hiệu dữ liệu số (Digital) thông qua các xung ánh sáng lan truyền trong lõi sợi thủy tinh hoặc nhựa.",
+    "corrected": false
+  },
+  "dhtx-167": {
+    "answer": "B",
+    "explanation": "Do truyền dữ liệu bằng ánh sáng và không bức xạ tín hiệu điện từ ra môi trường ngoài, cáp sợi quang có tính bảo mật cao và không thể bị đặt máy nghe trộm cảm ứng như cáp đồng.",
+    "corrected": false
+  },
+  "dhtx-168": {
+    "answer": "D",
+    "explanation": "Cáp sợi quang có băng thông rất lớn và tốc độ truyền cao vượt trội hơn hẳn cả cáp xoắn đôi có vỏ bọc (STP), cáp xoắn đôi không vỏ bọc (UTP) và cáp đồng trục.",
+    "corrected": false
+  },
+  "dhtx-169": {
+    "answer": "C",
+    "explanation": "Nhược điểm của mạng điểm - điểm là chiếm dụng nhiều tài nguyên và tiêu tốn nhiều thời gian để thiết lập đường truyền, xử lý trung chuyển tại các node nên tốc độ trao đổi thấp.",
+    "corrected": false
+  },
+  "dhtx-170": {
+    "answer": "D",
+    "explanation": "Trong mạng kiểu quảng bá (Point-to-Multipoint / Broadcasting), tất cả các node cùng chia sẻ và truy nhập chung trên một đường truyền vật lý duy nhất.",
+    "corrected": false
+  },
+  "dhtx-171": {
+    "answer": "A",
+    "explanation": "Đóng gói (Encapsulation) là quá trình tại bên phát, khi dữ liệu đi xuống qua các tầng, mỗi tầng sẽ gắn thêm thông tin điều khiển (Header/Trailer) vào đơn vị dữ liệu nhận từ tầng trên.",
+    "corrected": false
+  },
+  "dhtx-172": {
+    "answer": "D",
+    "explanation": "Phân đoạn (Segmentation) là quá trình các giao thức tầng dưới tại bên phát chia dữ liệu lớn thành các gói/đoạn có kích thước phù hợp, sau đó bên thu sẽ hợp lại thành thông điệp hoàn chỉnh cho tầng ứng dụng.",
+    "corrected": false
+  },
+  "dhtx-173": {
+    "answer": "C",
+    "explanation": "Truyền dữ liệu theo phương thức không liên kết (Datagram) gửi từng gói độc lập mà không thiết lập kênh trước, không yêu cầu xác nhận hay đảm bảo QoS, trái ngược với phương thức kênh ảo (hướng liên kết).",
+    "corrected": false
+  },
+  "dhtx-174": {
+    "answer": "D",
+    "explanation": "Trong mạng chuyển mạch gói, các gói tin của cùng một thông điệp có thể đi theo nhiều đường khác nhau và các gói tin từ nhiều thông điệp khác nhau có thể chia sẻ truyền trên cùng một tuyến liên mạng (dồn kênh thống kê).",
+    "corrected": false
+  },
+  "dhtx-175": {
+    "answer": "B",
+    "explanation": "Truyền thông hướng liên kết gồm 3 giai đoạn: thiết lập liên kết, truyền dữ liệu và giải phóng liên kết; giải phóng liên kết nhằm thu hồi tài nguyên đã cấp phát cho quá trình thiết lập và truyền dữ liệu.",
+    "corrected": false
+  },
+  "dhtx-176": {
+    "answer": "B",
+    "explanation": "Tầng ứng dụng (Application Layer) bao gồm nhiều giao thức ứng dụng (như HTTP, FTP, SMTP, DNS...) cung cấp phương tiện cho người dùng truy cập môi trường mạng và sử dụng các dịch vụ phân tán.",
+    "corrected": false
+  },
+  "dhtx-177": {
+    "answer": "D",
+    "explanation": "Tầng phiên (Session Layer) chịu trách nhiệm thiết lập, duy trì, đồng bộ hóa và hủy bỏ các phiên truyền thông giữa các ứng dụng trên các máy tính khác nhau.",
+    "corrected": false
+  },
+  "dhtx-178": {
+    "answer": "C",
+    "explanation": "Trong kiến trúc phân tầng của mô hình OSI, mỗi tầng nhận dịch vụ do tầng kề dưới cung cấp và cung cấp dịch vụ lên cho tầng kề trên, đồng thời che giấu chi tiết cài đặt.",
+    "corrected": false
+  },
+  "dhtx-179": {
+    "answer": "A",
+    "explanation": "Khi dữ liệu đi qua mỗi tầng, thông tin điều khiển (PCI) của tầng đó được bổ sung vào phần đầu (Header) hoặc phần cuối (Trailer) của gói dữ liệu.",
+    "corrected": false
+  },
+  "dhtx-180": {
+    "answer": "D",
+    "explanation": "Mục đích của mỗi tầng trong mô hình phân tầng là cung cấp dịch vụ cho tầng kề trên thông qua giao diện dịch vụ và che giấu chi tiết thực hiện ở bên dưới.",
+    "corrected": false
+  },
+  "dhtx-181": {
+    "answer": "D",
+    "explanation": "Khi dữ liệu được chuyển từ tầng trên xuống tầng dưới kề nó, thông tin điều khiển của tầng hiện tại được thêm vào phần tiêu đề gói (Header).",
+    "corrected": false
+  },
+  "dhtx-182": {
+    "answer": "C",
+    "explanation": "Tầng mạng (Network Layer) đảm nhận chức năng định địa chỉ logic và chọn đường (Routing) để chuyển tiếp gói tin từ nút nguồn đến nút đích qua liên mạng.",
+    "corrected": false
+  },
+  "dhtx-183": {
+    "answer": "B",
+    "explanation": "Trong mô hình phân tầng, các thực thể ở tầng dưới thực hiện chức năng để cung cấp các dịch vụ và thủ tục cho các thực thể ở tầng kề trên hoạt động.",
+    "corrected": false
+  },
+  "dhtx-184": {
+    "answer": "B",
+    "explanation": "Mỗi lớp giao thức được xác định bởi hai đặc trưng là đặc trưng dịch vụ (các hàm nguyên thủy và tham số) và đặc trưng giao thức (khuôn dạng PDU và quy tắc hoạt động).",
+    "corrected": false
+  },
+  "dhtx-185": {
+    "answer": "C",
+    "explanation": "Tầng phiên (Session Layer) cho phép người sử dụng trên các máy khác nhau thiết lập, duy trì, hủy bỏ và đồng bộ các phiên truyền thông giữa họ.",
+    "corrected": false
+  },
+  "dhtx-186": {
+    "answer": "C",
+    "explanation": "Đơn vị dữ liệu của tầng mạng là gói tin (Packet), và tầng mạng thực hiện chọn đường cho các gói tin này đi từ nguồn tới đích.",
+    "corrected": false
+  },
+  "dhtx-187": {
+    "answer": "C",
+    "explanation": "Tầng 2 (Liên kết dữ liệu) đóng gói gói tin thành các khung dữ liệu (Frame), truyền tuần tự, xử lý xác nhận và chuyển xuống tầng vật lý dưới dạng chuỗi bit.",
+    "corrected": false
+  },
+  "dhtx-188": {
+    "answer": "D",
+    "explanation": "Ở bên thu, tầng 2 nhận chuỗi bit từ tầng vật lý (tầng 1) để tái tạo thành các khung thông tin, sau đó kiểm soát lỗi và kiểm soát luồng.",
+    "corrected": false
+  },
+  "dhtx-189": {
+    "answer": "A",
+    "explanation": "X.25 là bộ chuẩn giao thức mạng chuyển mạch gói diện rộng (WAN) hoạt động qua ba tầng thấp (vật lý, liên kết dữ liệu LAPB, tầng mạng PLP).",
+    "corrected": false
+  },
+  "dhtx-190": {
+    "answer": "D",
+    "explanation": "Trong mô hình OSI, đơn vị dữ liệu giao thức PDU được tạo thành bằng cách ghép thông tin điều khiển giao thức (PCI) vào đầu đơn vị dữ liệu dịch vụ (SDU).",
+    "corrected": false
+  },
+  "dhtx-191": {
+    "answer": "C",
+    "explanation": "Hàm nguyên thủy dịch vụ Indication được tầng cung cấp dịch vụ sử dụng để báo cho thực thể đích biết có yêu cầu cung cấp dịch vụ từ phía đối tác.",
+    "corrected": false
+  },
+  "dhtx-192": {
+    "answer": "C",
+    "explanation": "Trong 4 hàm nguyên thủy dịch vụ OSI, thực thể yêu cầu gọi Request và nhận lại hàm Confirm từ nhà cung cấp dịch vụ để xác nhận thủ tục đã hoàn tất.",
+    "corrected": false
+  },
+  "dhtx-193": {
+    "answer": "A",
+    "explanation": "Ba chức năng cốt lõi của tầng liên kết dữ liệu là tạo khung thông tin (Framing), kiểm soát luồng (Flow Control) và kiểm soát lỗi (Error Control).",
+    "corrected": false
+  },
+  "dhtx-194": {
+    "answer": "C",
+    "explanation": "Tầng vật lý (Physical Layer) chịu trách nhiệm truyền và nhận dòng bit thô không cấu trúc qua các phương tiện truyền dẫn vật lý.",
+    "corrected": false
+  },
+  "dhtx-195": {
+    "answer": "B",
+    "explanation": "Sau khi gói tin được gắn IP Header ở tầng mạng, nó được chuyển xuống để giao thức tầng liên kết dữ liệu đóng gói và truyền đi dưới dạng khung dữ liệu (Frame).",
+    "corrected": false
+  },
+  "dhtx-196": {
+    "answer": "D",
+    "explanation": "Giao thức IP truyền dữ liệu theo phương thức không liên kết (connectionless Datagram), không thiết lập kết nối trước khi truyền và chỉ thực hiện định địa chỉ cùng chọn đường.",
+    "corrected": false
+  },
+  "dhtx-197": {
+    "answer": "D",
+    "explanation": "Giao thức ARP gửi quảng bá gói ARP Request chứa địa chỉ IP đích để tìm địa chỉ vật lý (MAC), và máy đích sẽ phản hồi bằng gói ARP Reply chứa địa chỉ vật lý của nó.",
+    "corrected": false
+  },
+  "dhtx-198": {
+    "answer": "D",
+    "explanation": "Mục tiêu kết nối mạng máy tính là cung cấp các dịch vụ mạng đa dạng, chia sẻ tài nguyên chung và tiết kiệm chi phí đầu tư thiết bị.",
+    "corrected": false
+  },
+  "dhtx-199": {
+    "answer": "D",
+    "explanation": "TCP/IP là bộ/chồng giao thức (protocol suite) gồm nhiều giao thức phối hợp hoạt động để cung cấp khả năng truyền thông liên mạng.",
+    "corrected": false
+  },
+  "dhtx-200": {
+    "answer": "C",
+    "explanation": "Tầng vận chuyển (Transport / Host-to-Host) trong bộ giao thức TCP/IP sử dụng hai giao thức chính là TCP (hướng liên kết) và UDP (không liên kết).",
+    "corrected": false
+  },
+  "dhtx-201": {
+    "answer": "C",
+    "explanation": "TCP là giao thức hướng liên kết cung cấp dịch vụ truyền dữ liệu có độ tin cậy cao nhờ các cơ chế bắt tay, đánh số thứ tự, xác nhận ACK và truyền lại.",
+    "corrected": false
+  },
+  "dhtx-202": {
+    "answer": "C",
+    "explanation": "Giao thức IP là giao thức không liên kết cung cấp địa chỉ logic và thực hiện đóng gói dữ liệu thành các gói IP cũng như phân mảnh (fragmentation) khi vượt quá MTU.",
+    "corrected": false
+  },
+  "dhtx-203": {
+    "answer": "D",
+    "explanation": "ICMP (Internet Control Message Protocol) là giao thức đi kèm với IP để báo cáo lỗi và thông báo các tình huống bất thường trong quá trình truyền gói IP.",
+    "corrected": false
+  },
+  "dhtx-204": {
+    "answer": "A",
+    "explanation": "Theo chiều từ tầng ứng dụng xuống tầng vật lý trong mô hình TCP/IP, mỗi tầng sẽ gắn thêm phần Header (tiêu đề) vào trước phần dữ liệu nhận từ tầng trên.",
+    "corrected": false
+  },
+  "dhtx-205": {
+    "answer": "B",
+    "explanation": "Quá trình bổ sung Header vào đầu dữ liệu khi đi qua từng tầng ở bên gửi gọi là đóng gói (Encapsulation), còn quá trình tách bỏ Header ở bên nhận gọi là giải đóng gói.",
+    "corrected": false
+  },
+  "dhtx-206": {
+    "answer": "C",
+    "explanation": "Khi kích thước gói tin vượt quá giới hạn cho phép của mạng vật lý bên dưới, tầng mạng sẽ tự động phân mảnh thành nhiều gói nhỏ hơn và gắn Header cho mỗi mảnh.",
+    "corrected": false
+  },
+  "dhtx-207": {
+    "answer": "B",
+    "explanation": "MTU (Maximum Transmission Unit) là kích thước khung dữ liệu tối đa mà một mạng có thể truyền; gói tin lớn hơn MTU sẽ bị phân mảnh để chuyển tiếp.",
+    "corrected": false
+  },
+  "dhtx-208": {
+    "answer": "B",
+    "explanation": "UDP là giao thức không liên kết (connectionless), truyền dữ liệu trực tiếp mà không thiết lập kết nối, không có ACK và không đảm bảo thứ tự hay độ tin cậy.",
+    "corrected": false
+  },
+  "dhtx-209": {
+    "answer": "A",
+    "explanation": "Trước khi truyền dữ liệu, thực thể TCP phát và thực thể TCP thu thương lượng qua quy trình bắt tay 3 bước để thiết lập kết nối logic tạm thời.",
+    "corrected": false
+  },
+  "dhtx-210": {
+    "answer": "B",
+    "explanation": "Do kích thước gói IP thường lớn hơn tải trọng khung tầng liên kết dữ liệu (MTU), cần cơ chế phân mảnh (fragmentation) khi phát và hợp nhất (reassembly) lại tại bên nhận.",
+    "corrected": false
+  },
+  "dhtx-211": {
+    "answer": "C",
+    "explanation": "Kết nối các máy tính thành mạng nhằm cung cấp các dịch vụ mạng đa dạng, cho phép chia sẻ tài nguyên và giảm chi phí đầu tư trang thiết bị.",
+    "corrected": false
+  },
+  "dhtx-212": {
+    "answer": "C",
+    "explanation": "Giải thuật Non-Persistent CSMA giảm được xung đột vì trạm sẽ đợi ngẫu nhiên nếu thấy kênh bận, nhưng đánh đổi bằng việc tăng thời gian rỗi (chết) của đường truyền.",
+    "corrected": false
+  },
+  "dhtx-213": {
+    "answer": "D",
+    "explanation": "Trong 1-Persistent CSMA, trạm nghe kênh liên tục và phát ngay khi kênh rỗi nên giảm thiểu thời gian chết của đường truyền, nhưng dễ gây xung đột khi nhiều trạm cùng chờ.",
+    "corrected": false
+  },
+  "dhtx-214": {
+    "answer": "A",
+    "explanation": "Giải thuật p-Persistent CSMA dung hòa giữa 1-Persistent và Non-Persistent, giúp giảm đồng thời xác suất xung đột và thời gian chết của đường truyền.",
+    "corrected": false
+  },
+  "dhtx-215": {
+    "answer": "B",
+    "explanation": "Trong Token Bus (IEEE 802.4), dù cấu trúc cáp vật lý là dạng Bus nhưng thẻ bài được chuyển luân phiên giữa các trạm theo một vòng logic (Logical Ring).",
+    "corrected": false
+  },
+  "dhtx-216": {
+    "answer": "A",
+    "explanation": "Vòng logic trong Token Bus được xác định bởi chuỗi các trạm có thứ tự logic độc lập với thứ tự kết nối vật lý trên đường truyền Bus.",
+    "corrected": false
+  },
+  "dhtx-217": {
+    "answer": "B",
+    "explanation": "Trong Token Ring, khung dữ liệu đi hết vòng quay về trạm nguồn kèm các bit trạng thái do trạm đích thiết lập trong phần điều khiển, tạo nên cơ chế báo nhận tự nhiên.",
+    "corrected": false
+  },
+  "dhtx-218": {
+    "answer": "A",
+    "explanation": "Ở điều kiện tải nhẹ, phương pháp thẻ bài có hiệu suất thấp hơn CSMA/CD vì trạm phải đợi thẻ bài luân chuyển đến lượt mình dù đường truyền đang rỗi.",
+    "corrected": false
+  },
+  "dhtx-219": {
+    "answer": "A",
+    "explanation": "Mạng Ethernet (chuẩn IEEE 802.3) sử dụng phương thức truy nhập ngẫu nhiên có lắng nghe sóng mang và phát hiện xung đột CSMA/CD.",
+    "corrected": false
+  },
+  "dhtx-220": {
+    "answer": "B",
+    "explanation": "Chuẩn IEEE 802.5 đặc tả mạng cục bộ hình vòng Token Ring, bao gồm cả tầng vật lý và tầng con MAC.",
+    "corrected": false
+  },
+  "dhtx-221": {
+    "answer": "A",
+    "explanation": "10BASE-F là chuẩn Ethernet 10 Mbps chạy trên cáp sợi quang và được chia thành ba nhánh con là 10BASE-FL, 10BASE-FB và 10BASE-FP.",
+    "corrected": false
+  },
+  "dhtx-222": {
+    "answer": "A",
+    "explanation": "IEEE 802.9 (Isochronous Ethernet / IsoEnet) là chuẩn tích hợp thoại và dữ liệu với tổng băng thông 16 Mbps (bao gồm kênh Ethernet 10 Mbps và kênh đẳng thời 6 Mbps).",
+    "corrected": false
+  },
+  "dhtx-223": {
+    "answer": "C",
+    "explanation": "Khác với Ethernet truyền theo kiểu quảng bá trên môi trường chia sẻ, Ring LAN truyền dữ liệu điểm-nối-điểm qua từng nút kế tiếp nhau theo một vòng khép kín.",
+    "corrected": false
+  },
+  "dhtx-224": {
+    "answer": "C",
+    "explanation": "Khi làm mạng xương sống (Backbone), FDDI dùng để kết nối các thiết bị liên mạng như Router, Switch, Bridge nhằm liên kết các mạng LAN thành mạng MAN hoặc WAN.",
+    "corrected": false
+  },
+  "dhtx-225": {
+    "answer": "A",
+    "explanation": "Router (bộ định tuyến) hoạt động ở tầng mạng, có chức năng kết nối các mạng khác nhau và quyết định đường đi tối ưu cho gói tin tới đích.",
+    "corrected": false
+  },
+  "dhtx-226": {
+    "answer": "B",
+    "explanation": "ISDN chuẩn hóa giao diện đầu cuối để tích hợp thoại, hình ảnh và dữ liệu trên cùng một hạ tầng mạng số, qua đó sử dụng hiệu quả các tài nguyên của mạng.",
+    "corrected": false
+  },
+  "dhtx-227": {
+    "answer": "A",
+    "explanation": "LAP-D là giao thức tầng liên kết dữ liệu (tầng 2) trên kênh D của ISDN, cung cấp dịch vụ truyền khung đáng tin cậy cho các thực thể tầng mạng (tầng 3).",
+    "corrected": false
+  },
+  "dhtx-228": {
+    "answer": "A",
+    "explanation": "Công nghệ X.25 thực hiện kiểm soát lỗi và luồng chặt chẽ ở cả tầng 2 và tầng 3 tại mỗi chặng, nên rất thích hợp cho các đường truyền vật lý cũ có độ tin cậy thấp.",
+    "corrected": false
+  },
+  "dhtx-229": {
+    "answer": "D",
+    "explanation": "Do X.25 xử lý lỗi và điều khiển lưu lượng phức tạp tại từng nút trung gian nên trở nên cồng kềnh, làm giảm tốc độ trao đổi thông tin trên các mạng truyền dẫn quang tốc độ cao.",
+    "corrected": false
+  },
+  "dhtx-230": {
+    "answer": "C",
+    "explanation": "Trong X.25, gói tin tầng 3 đã gắn Network Header khi chuyển xuống tầng 2 sẽ được giao thức LAP-B bổ sung Layer 2 Header và cờ Flag để tạo thành khung LAP-B.",
+    "corrected": false
+  },
+  "dhtx-231": {
+    "answer": "D",
+    "explanation": "Frame Relay loại bỏ hoàn toàn các thủ tục phức tạp của tầng mạng (tầng 3) và chỉ giữ lại một số chức năng lõi ở tầng 2, giúp đạt tốc độ truyền cao hơn nhiều so với X.25.",
+    "corrected": false
+  },
+  "dhtx-232": {
+    "answer": "A",
+    "explanation": "Mạng Frame Relay hỗ trợ cấp phát băng thông linh hoạt theo yêu cầu (Bandwidth on demand), giúp thuê bao đáp ứng nhiều loại hình lưu lượng truyền thông khác nhau.",
+    "corrected": false
+  },
+  "dhtx-233": {
+    "answer": "D",
+    "explanation": "Vì SMDS là dịch vụ chuyển mạch tế bào không liên kết (connectionless), nó thiết lập một kênh logic giữa nguồn và đích nơi các tế bào mang địa chỉ đầy đủ đi độc lập và không theo thứ tự.",
+    "corrected": false
+  },
+  "dhtx-234": {
+    "answer": "A",
+    "explanation": "Trong mạng ATM, giao diện giữa thiết bị đầu cuối người dùng và chuyển mạch mạng là UNI, còn giao diện giữa các thiết bị chuyển mạch ATM với nhau là NNI (Network-Network Interface).",
+    "corrected": false
+  },
+  "dhtx-235": {
+    "answer": "A",
+    "explanation": "Trong ATM, giá trị VCI chỉ có ý nghĩa cục bộ trong một đường dẫn ảo (VPI), do đó một kênh ảo (Virtual Channel) được xác định duy nhất bằng cặp giá trị VPI và VCI.",
+    "corrected": false
+  },
+  "dhtx-236": {
+    "answer": "C",
+    "explanation": "ADSL truyền dữ liệu số trên miền tần số cao (khoảng 4.4 kHz – 1.1 MHz), tách biệt hoàn toàn với dải tần thoại cơ bản (0 – 4 kHz) nên có thể dùng đồng thời trên cùng đôi dây đồng.",
+    "corrected": false
+  },
+  "dhtx-237": {
+    "answer": "A",
+    "explanation": "Truyền thoại qua mạng chuyển mạch gói (VoIP) tận dụng hạ tầng Internet dùng chung nên tiết kiệm chi phí hơn nhiều so với cuộc gọi đường dài qua mạng điện thoại chuyển mạch kênh truyền thống.",
+    "corrected": false
+  },
+  "dhtx-238": {
+    "answer": "A",
+    "explanation": "Một trong các nguồn gây trễ khi truyền thoại qua mạng gói là độ trễ đóng gói do bộ mã hóa thoại phải chờ thu thập đủ mẫu dữ liệu để xử lý thành một khung mã hóa.",
+    "corrected": false
+  },
+  "dhtx-239": {
+    "answer": "D",
+    "explanation": "Bộ đệm chống trượt (Jitter Buffer) giúp khử biến thiên trễ, nhưng dung lượng quá lớn sẽ làm tăng độ trễ tổng thể và làm suy giảm chất lượng dịch vụ (QoS) của cuộc gọi.",
+    "corrected": false
+  },
+  "dhtx-240": {
+    "answer": "B",
+    "explanation": "Trong mạng IP truyền nỗ lực tối đa (Best Effort), gói tin có thể bị mất (Packet Loss) khi xảy ra quá tải, nghẽn mạng làm tràn bộ đệm tại các router hoặc do đường truyền lỗi.",
+    "corrected": false
+  },
+  "dhtx-241": {
+    "answer": "C",
+    "explanation": "VoFR (Voice over Frame Relay) truyền thoại trên mạng Frame Relay bằng cách thiết lập các kênh ảo kết nối tổng đài PBX và ưu tiên các gói dữ liệu thoại so với dữ liệu thường.",
+    "corrected": false
+  },
+  "dhtx-242": {
+    "answer": "B",
+    "explanation": "Trong bộ chuẩn H.323, việc báo hiệu dùng H.225/H.245, còn việc truyền tải luồng âm thanh và hình ảnh thời gian thực sử dụng cặp giao thức giao vận RTP/RTCP.",
+    "corrected": false
+  },
+  "dhtx-243": {
+    "answer": "B",
+    "explanation": "Bộ định tuyến biên LER (Label Edge Router) tiếp nhận gói tin chưa gắn nhãn đi vào mạng MPLS, phân loại vào lớp FEC và chèn nhãn MPLS trước khi chuyển tiếp.",
+    "corrected": false
+  },
+  "dhtx-244": {
+    "answer": "C",
+    "explanation": "Cơ chế phân phối nhãn (như LDP) giúp các bộ định tuyến chuyển mạch nhãn (LSR) liền kề trong mạng MPLS trao đổi và thống nhất ánh xạ nhãn với từng lớp FEC.",
+    "corrected": false
+  },
+  "dhtx-245": {
+    "answer": "A",
+    "explanation": "Công nghệ chuyển mạch mềm (Softswitch) tách biệt điều khiển và truyền tải với các giao diện mở, cho phép dễ dàng tích hợp các dịch vụ mới từ bên thứ ba.",
+    "corrected": false
+  },
+  "dhtx-246": {
+    "answer": "C",
+    "explanation": "Hội tụ mạng tích hợp đa công nghệ truy nhập, truyền dẫn, giao thức và ứng dụng trên một hạ tầng chung để tạo ra một mạng truyền thông mới (như NGN) cung cấp đồng thời nhiều dịch vụ.",
+    "corrected": false
+  },
+  "dhtx-247": {
+    "answer": "D",
+    "explanation": "Trong kiến trúc NGN SURPASS của Siemens, hệ thống quản lý mạng hoạt động dựa trên SNMP trên nền JAVA/CORBA và cung cấp giao diện người sử dụng dạng Web thông qua giao thức HTTP.",
+    "corrected": false
+  },
+  "dhtx-248": {
+    "answer": "D",
+    "explanation": "Trong an toàn mạng, thực thể (entity) cần được xác thực danh tính có thể là một người dùng, một chương trình/tiến trình phần mềm hoặc một thiết bị phần cứng.",
+    "corrected": false
+  },
+  "dhtx-249": {
+    "answer": "B",
+    "explanation": "Tính toàn vẹn dữ liệu (Data Integrity) đảm bảo thông tin lưu trữ hoặc đang truyền không bị sửa đổi một cách ngẫu nhiên hay cố ý bởi các tác nhân chưa được ủy quyền.",
+    "corrected": false
+  },
+  "dhtx-250": {
+    "answer": "B",
+    "explanation": "Theo phân loại mức độ nguy hiểm của tấn công/lỗ hổng trong giáo trình, tấn công từ chối dịch vụ (DoS) chỉ làm gián đoạn hoặc ngưng trệ hoạt động hệ thống mà không trực tiếp phá hỏng dữ liệu.",
+    "corrected": false
+  },
+  "dhtx-251": {
+    "answer": "A",
+    "explanation": "Lỗ hổng loại B có mức nguy hiểm trung bình, thường xuất hiện trong ứng dụng và cho phép người dùng tự thêm các quyền không hợp lệ (leo thang đặc quyền), dẫn đến nguy cơ lộ thông tin.",
+    "corrected": false
+  },
+  "dhtx-252": {
+    "answer": "D",
+    "explanation": "Lỗ hổng loại A thuộc mức rất nguy hiểm vì cho phép kẻ tấn công truy nhập từ xa bất hợp pháp vào hệ thống, từ đó có khả năng chiếm quyền điều khiển và phá hủy toàn bộ hệ thống.",
+    "corrected": false
+  },
+  "dhtx-253": {
+    "answer": "A",
+    "explanation": "Hệ mật mã đối xứng (dùng chung một khóa cho mã hóa và giải mã) đòi hỏi bên gửi và bên nhận phải trao đổi và giữ bí mật tuyệt đối khóa đó.",
+    "corrected": false
+  },
+  "dhtx-254": {
+    "answer": "C",
+    "explanation": "Trong mật mã khóa công khai (bất đối xứng), người gửi dùng khóa công khai của người nhận để mã hóa, và chỉ người nhận có khóa bí mật tương ứng mới giải mã được.",
+    "corrected": false
+  },
+  "dhtx-255": {
+    "answer": "C",
+    "explanation": "So khớp đúng: 1-B, 2-E, 3-A, 4-C.\n- 1-B: Máy Client có nhiệm vụ truy nhập tài nguyên dùng chung trên mạng.\n- 2-E: Máy chủ (Server) cung cấp tài nguyên dùng chung cho các máy khách.\n- 3-A: Trong mạng ngang hàng (Peer-to-Peer), các máy vừa đóng vai trò như một Client vừa như một Server.\n- 4-C: Phương tiện truyền (media) dùng để kết nối vật lý các máy tính với nhau.",
+    "corrected": false
+  },
+  "dhtx-256": {
+    "answer": "C",
+    "explanation": "So khớp đúng: 1-D, 2-A, 3-B, 4-C.\n- 1-D: Đầu kết thúc (Terminator) trong mạng Bus dùng để hấp thụ tín hiệu ở hai đầu cáp, ngăn chặn hiện tượng dội tín hiệu.\n- 2-A: Bộ lặp (Repeater) hoạt động ở tầng vật lý có chức năng khuếch đại/tái tạo tín hiệu để truyền đi xa hơn.\n- 3-B: Thẻ bài (Token) cấp quyền cho trạm được gửi tín hiệu lên phương tiện truyền.\n- 4-C: Thiết bị trung tâm (Hub/Switch) trong mạng hình sao (Star) có chức năng tập trung lưu lượng của toàn mạng.",
+    "corrected": false
+  },
+  "dhtx-257": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-B, 2-C, 3-A, 4-D.\n- 1-B: Truyền theo phương thức không liên kết (Connectionless) không yêu cầu chất lượng dịch vụ và không yêu cầu xác nhận.\n- 2-C: Phương thức hướng liên kết (Connection-Oriented) thực hiện đủ 3 giai đoạn: thiết lập liên kết, truyền dữ liệu và giải phóng liên kết.\n- 3-A: Truyền theo phương thức hướng liên kết yêu cầu độ tin cậy cao, đảm bảo chất lượng dịch vụ và có xác nhận.\n- 4-D: Phương thức không liên kết chỉ thực hiện giai đoạn truyền dữ liệu, không thiết lập và giải phóng liên kết.",
+    "corrected": false
+  },
+  "dhtx-258": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-C, 2-A, 3-D, 4-B.\n- 1-C: Liên mạng là mạng của các mạng con, kết nối bằng các thiết bị kết nối liên mạng (như Router, Bridge, Gateway).\n- 2-A: Kết nối liên mạng giúp phân đoạn mạng, qua đó làm giảm lưu thông (lưu lượng) trên từng mạng con.\n- 3-D: Liên mạng có chi phí và hiệu quả cao hơn so với mạng WAN có phạm vi hoạt động lớn.\n- 4-B: Chức năng chủ yếu của các thiết bị kết nối liên mạng là chọn đường (Routing) để chuyển gói tin giữa các mạng.",
+    "corrected": false
+  },
+  "dhtx-259": {
+    "answer": "A",
+    "explanation": "So khớp đúng theo đáp án: 1-A, 2-C, 3-B.\n- 3-B: Kết nối các mạng LAN các kiểu khác nhau tại tầng 3 (Network Layer) giúp tạo ra một mạng WAN đơn theo cấu trúc lưới, các node cung cấp dịch vụ cho tập thiết bị đầu cuối (DTE).\n- 2-C: Kết nối các mạng LAN thuần nhất tại tầng 2 (liên kết dữ liệu) tạo ra một liên mạng có các máy chủ tốc độ cao.\n- 1-A: Kết nối các mạng LAN tại tầng Vật lý tạo ra liên mạng rộng, tăng số lượng các node (lưu ý đề gốc ghi 'không thuần nhất' ở mục 1, chỉ có phương án A khớp đúng hai cặp 2-C và 3-B).",
+    "corrected": false
+  },
+  "dhtx-260": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-C, 2-B, 3-A, 4-D.\n- 1-C: Hai thực thể truyền dữ liệu trong mạng chuyển mạch kênh cần thực hiện 3 bước: thiết lập đường truyền vật lý, truyền dữ liệu và giải phóng đường truyền.\n- 2-B: Mạng chuyển mạch kênh là mạng hoạt động theo phương thức hướng liên kết.\n- 3-A: Mạng chuyển mạch kênh mất nhiều thời gian thiết lập đường truyền, xác suất kết nối không cao khi nghẽn và hiệu suất sử dụng đường truyền thấp.\n- 4-D: Giải phóng kết nối nghĩa là giải phóng các tài nguyên kênh truyền đã bị chiếm dụng để sẵn sàng phục vụ các yêu cầu kết nối khác.",
+    "corrected": false
+  },
+  "dhtx-261": {
+    "answer": "D",
+    "explanation": "So khớp đúng: 1-D, 2-C, 3-A, 4-B.\n- 1-D: Trong mạng chuyển mạch gói, thông điệp của người sử dụng được chia thành nhiều gói nhỏ (Packet) có độ dài quy định.\n- 2-C: Các gói tin của một thông điệp có thể truyền độc lập trên nhiều tuyến khác nhau.\n- 3-A: Tại các node, thời gian xử lý gói tin nhanh, vì vậy việc định tuyến các gói tin qua mạng nhanh hơn và hiệu quả hơn.\n- 4-B: Trên một tuyến đường, có thể có nhiều gói tin của các thông điệp khác nhau cùng lưu chuyển (ghép kênh thống kê).",
+    "corrected": false
+  },
+  "dhtx-262": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-D, 2-C, 3-B, 4-A.\n- 1-D: Trong mạng chuyển mạch gói, một đường truyền có thể chia sẻ cho nhiều gói tin lưu chuyển độc lập, vì vậy hiệu suất đường truyền cao hơn.\n- 2-C: Trong mạng chuyển mạch gói, các gói tin được xếp hàng (lưu trữ - chuyển tiếp) và truyền qua đường kết nối.\n- 3-B: Trong mạng chuyển mạch kênh, khi lưu lượng tăng quá khả năng phục vụ thì mạng từ chối thêm các yêu cầu kết nối mới (do nghẽn) cho đến khi lưu lượng giảm xuống.\n- 4-A: Trong mạng chuyển mạch gói, khi lưu lượng tăng, các gói tin vẫn được chấp nhận vào hàng đợi nhưng trễ phân phát gói tin có thể tăng lên.",
+    "corrected": false
+  },
+  "dhtx-263": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-C, 2-D, 3-A, 4-B.\n- 1-C: Kỹ thuật datagram được sử dụng trong các mạng chuyển mạch gói không liên kết (Connectionless).\n- 2-D: Kỹ thuật kênh ảo (Virtual Circuit) được sử dụng trong các mạng chuyển mạch gói hướng liên kết (Connection-Oriented).\n- 3-A: Mỗi gói tin được lưu chuyển và xử lý độc lập, không cần tham chiếu đến các gói tin đã gửi trước; gói tin được gọi là datagram.\n- 4-B: Phương thức datagram bỏ qua giai đoạn thiết lập và giải phóng kết nối, nên phù hợp với yêu cầu truyền khối lượng dữ liệu không lớn trong thời gian ngắn.",
+    "corrected": false
+  },
+  "dhtx-264": {
+    "answer": "D",
+    "explanation": "So khớp đúng: 1-B, 2-A, 3-D, 4-C.\n- 1-B: Trước khi trao đổi thông tin, một kênh ảo được thiết lập thông qua liên mạng và tồn tại cho đến khi các thực thể ngừng trao đổi với nhau.\n- 2-A: Tại một thời điểm, có thể có nhiều kênh ảo đi và đến từ nhiều hướng khác nhau.\n- 3-D: Mạng cung cấp các dịch vụ kênh ảo gồm điều khiển lỗi và thứ tự gói tin; điều khiển lỗi đảm bảo các gói đến đích đúng thứ tự và không bị lỗi.\n- 4-C: Nếu có node bị hỏng thì tất cả các kênh ảo qua node đó sẽ bị mất (trong khi với datagram việc phân phát càng khó khăn hơn, độ tin cậy không cao).",
+    "corrected": false
+  },
+  "dhtx-265": {
+    "answer": "C",
+    "explanation": "So khớp đúng: 1-D, 2-C, 3-B, 4-A.\n- 1-D: Các thực thể đồng tầng trước khi trao đổi thông tin với nhau phải bắt tay, hội thoại và thỏa thuận về các tham số, gọi là giao thức tầng.\n- 2-C: Các thực thể tầng N truyền thông với tầng trên và tầng dưới nó thông qua các điểm truy nhập dịch vụ trên giao diện SAP (Service Access Point).\n- 3-B: Các thực thể phải biết nó cung cấp những dịch vụ gì cho tầng trên kề nó và được sử dụng những dịch vụ gì từ tầng kề dưới thông qua SAP.\n- 4-A: Giữa các tầng kề nhau trong cùng một hệ thống tồn tại giao diện xác định các thao tác nguyên thủy và dịch vụ tầng dưới cung cấp cho tầng trên, gọi là giao diện tầng.",
+    "corrected": false
+  },
+  "dhtx-266": {
+    "answer": "C",
+    "explanation": "So khớp đúng: 1-D, 2-C, 3-B, 4-A.\n- 1-D: Trong truyền thông đồng tầng, gói tin khi chuyển xuống qua các tầng sẽ được bổ sung thêm ở phần đầu thông tin điều khiển của tầng (Header).\n- 2-C: Bên nhận thực hiện theo chiều ngược lại: khi đi qua các tầng, gói tin sẽ tách bỏ thông tin điều khiển thuộc nó trước khi chuyển dữ liệu lên tầng trên.\n- 3-B: Thông tin điều khiển giao thức PCI (Protocol Control Information) là thông tin được thêm vào đầu các gói tin trong quá trình truyền thông của các thực thể.\n- 4-A: Việc thêm Header vào đầu các gói tin khi đi qua mỗi tầng được gọi là quá trình đóng gói (Encapsulation).",
+    "corrected": false
+  },
+  "dhtx-267": {
+    "answer": "B",
+    "explanation": "So khớp đúng: 1-D, 2-C, 3-B, 4-A.\n- 1-D: Chức năng tầng ứng dụng (Application Layer) là xác định giao diện giữa người sử dụng và môi trường OSI, bao gồm nhiều giao thức ứng dụng.\n- 2-C: Tầng trình bày (Presentation Layer) giải quyết các vấn đề liên quan đến cú pháp và ngữ nghĩa của thông tin được truyền.\n- 3-B: Chức năng của tầng trình bày là chuyển đổi dữ liệu gửi đi trên mạng từ một loại biểu diễn này sang một loại khác.\n- 4-A: Các giao thức ứng dụng cung cấp các phương tiện cho người sử dụng truy cập vào môi trường mạng và cung cấp các dịch vụ phân tán.",
+    "corrected": false
+  },
+  "dhtx-268": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-D, 2-C, 3-B, 4-A.\n- 1-D: Tầng phiên cho phép các ứng dụng trên các máy khác nhau thiết lập, duy trì, hủy bỏ và đồng bộ phiên truyền thông giữa người sử dụng.\n- 2-C: Dịch vụ phiên cung cấp một liên kết giữa 2 đầu cuối sử dụng dịch vụ phiên.\n- 3-B: Tầng vận chuyển cung cấp cả dịch vụ vận chuyển hướng liên kết (TCP) và không liên kết (UDP).\n- 4-A: Chức năng của tầng vận chuyển (Transport Layer) là kiểm soát việc truyền dữ liệu từ mút tới mút (End-to-End).",
+    "corrected": false
+  },
+  "dhtx-269": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-D, 2-A, 3-B, 4-C (lưu ý phương án A và C trong đề gốc giống nhau).\n- 1-D: Tầng mạng (Network Layer) thực hiện việc chọn đường (Routing) cho các gói tin từ nguồn tới đích trong cùng mạng hoặc khác mạng.\n- 2-A: Nếu quá nhiều gói tin cùng lưu chuyển trên một đường thì có thể xảy ra tình trạng tắc nghẽn (cần điều khiển tắc nghẽn - Congestion Control).\n- 3-B: Đường đi có thể cố định (Static) và có thể là đường đi động (Dynamic), thay đổi với từng gói tin tùy trạng thái tải tức thời của mạng.\n- 4-C: Tầng mạng thực hiện chức năng giao tiếp giữa các mạng khi các gói tin đi từ mạng này sang mạng khác để tới đích.",
+    "corrected": false
+  },
+  "dhtx-270": {
+    "answer": "B",
+    "explanation": "So khớp đúng: 1-C, 2-D, 3-B, 4-A (lưu ý trong ảnh, thứ tự ký hiệu ở Phần 2 lần lượt từ trên xuống là B, A, C, D).\n- 1-C: Tầng 2 ngăn không để nút nguồn gây 'ngập lụt' dữ liệu cho bên thu có tốc độ thấp hơn (điều khiển luồng).\n- 2-D: Tầng liên kết dữ liệu tạo khung (Frame) và tháo gỡ khung thành chuỗi bit không cấu trúc chuyển xuống tầng vật lý; bên thu tái tạo chuỗi bit thành khung thông tin.\n- 3-B: Trong các mạng quảng bá, tầng con MAC (Medium Access Control) điều khiển việc truy nhập đường truyền.\n- 4-A: Tầng liên kết dữ liệu giải quyết các vấn đề kiểm soát lỗi, kiểm soát luồng và kiểm soát lưu lượng.",
+    "corrected": false
+  },
+  "dhtx-271": {
+    "answer": "D",
+    "explanation": "So khớp đúng: 1-D, 2-C, 3-B, 4-A.\n- 1-D: Tầng vật lý xác định các chức năng, thủ tục về điện, cơ, quang để kích hoạt, duy trì và giải phóng các kết nối vật lý giữa các hệ thống mạng.\n- 2-C: Tầng vật lý cung cấp các cơ chế về điện, cơ, hàm, thủ tục nhằm kết nối các phần tử của mạng thành một hệ thống bằng các phương tiện vật lý.\n- 3-B: Các chuẩn trong tầng vật lý xác định giao diện giữa người sử dụng/thiết bị và môi trường mạng, gồm truyền dị bộ (Asynchronous) và truyền đồng bộ (Synchronous).\n- 4-A: Các thực thể tầng vật lý giao tiếp với nhau qua một đường truyền vật lý.",
+    "corrected": false
+  },
+  "dhtx-272": {
+    "answer": "D",
+    "explanation": "So khớp đúng: 1-C, 2-D, 3-A, 4-B.\n- 1-C: Chức năng của tầng ứng dụng là cung cấp giao tiếp giữa người sử dụng và môi trường OSI.\n- 2-D: Chức năng của tầng trình diễn là chuyển đổi cú pháp dữ liệu để đáp ứng yêu cầu truyền thông của các ứng dụng.\n- 3-A: Chức năng của tầng phiên là thiết lập, duy trì, đồng bộ và hủy bỏ các phiên truyền thông giữa các ứng dụng.\n- 4-B: Chức năng của tầng mạng là thực hiện chọn đường và đảm bảo trao đổi thông tin trong liên mạng với công nghệ chuyển mạch thích hợp.",
+    "corrected": false
+  },
+  "dhtx-273": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-D, 2-C, 3-B, 4-A.\n- 1-D: Tầng vận chuyển (Host-to-Host) thực hiện kết nối giữa hai máy chủ bằng 2 giao thức là TCP và UDP.\n- 2-C: Giao thức TCP là giao thức hướng liên kết (Connection-Oriented), đảm bảo tính chính xác và độ tin cậy cao cho trao đổi dữ liệu.\n- 3-B: Giao thức UDP là giao thức không liên kết, được sử dụng cho những ứng dụng không đòi hỏi độ tin cậy cao.\n- 4-A: Tầng ứng dụng (Process/Application Layer) gồm các giao thức ứng dụng phổ biến như TELNET, FTP, SMTP,...",
+    "corrected": false
+  },
+  "dhtx-274": {
+    "answer": "D",
+    "explanation": "So khớp đúng: 1-D, 2-C, 3-B, 4-A.\n- 1-D: Tầng vận chuyển Host-to-Host thực hiện những kết nối giữa hai máy chủ trên mạng bằng 2 giao thức TCP và UDP.\n- 2-C: Các giao thức tầng mạng trong bộ TCP/IP gồm nhóm định tuyến (RIP, OSPF, BGP) và các giao thức ARP, RARP thực hiện chuyển đổi giữa địa chỉ logic và địa chỉ vật lý.\n- 3-B: Giao thức ICMP (Internet Control Message Protocol) thực hiện chẩn đoán lỗi và thông báo các tình huống bất thường liên quan đến hoạt động của giao thức IP.\n- 4-A: Tầng mạng (Internet Layer) cung cấp một địa chỉ logic (địa chỉ IP) cho giao diện vật lý mạng.",
+    "corrected": false
+  },
+  "dhtx-275": {
+    "answer": "A",
+    "explanation": "1-D (dữ liệu tầng Process/Application gọi là Thông điệp / Message); 2-C (dữ liệu tầng Internet gọi là Gói dữ liệu / Packet); 3-B (dữ liệu tầng truy nhập mạng / Network Access Layer gọi là Khung dữ liệu / Frame); 4-A (dữ liệu tầng Host-to-Host gọi là Đoạn/Bó dữ liệu / Segment/Datagram).",
+    "corrected": false
+  },
+  "dhtx-276": {
+    "answer": "C",
+    "explanation": "1-D (thêm Header vào đầu gói tin khi qua mỗi tầng gọi là đóng gói / Encapsulation); 2-C (quá trình nhận dữ liệu đi ngược lại, qua mỗi tầng sẽ tách thông tin điều khiển của tầng đó trước khi chuyển lên tầng trên); 3-B (kích thước lớn nhất của gói dữ liệu trong mạng là đơn vị truyền cực đại MTU); 4-A (khi đóng gói, nếu kích thước gói vượt mức cho phép sẽ tự động chia nhỏ và thêm thông tin điều khiển vào mỗi gói).",
+    "corrected": false
+  },
+  "dhtx-277": {
+    "answer": "B",
+    "explanation": "1-B (quá trình phân mảnh làm tăng thời gian xử lý, giảm hiệu năng mạng và ảnh hưởng tốc độ truyền); 2-C (gói dữ liệu lớn hơn MTU của mạng đích sẽ được phân mảnh thành các gói nhỏ hơn - Fragment); 3-D (IP không tin cậy nên khi một mảnh bị mất thì toàn bộ các mảnh của gói đó phải truyền lại); 4-A (phần lớn ứng dụng tránh phân mảnh bằng cách gửi gói kích thước lớn nhất không bị phân mảnh, gọi là Path MTU).",
+    "corrected": false
+  },
+  "dhtx-278": {
+    "answer": "A",
+    "explanation": "1-C (UDP phù hợp các ứng dụng cần xử lý nhanh như SNMP và VoIP); 2-D (các mạng IP dùng giao thức định tuyến vectơ khoảng cách và trạng thái liên kết); 3-B (hệ thống VoIP đảm bảo thời gian thực, tốc độ cao, không trễ quá mức); 4-A (UDP là giao thức không liên kết cho tiến trình không đòi hỏi độ tin cậy cao, không xác nhận và không đảm bảo thứ tự gói tin).",
+    "corrected": false
+  },
+  "dhtx-279": {
+    "answer": "D",
+    "explanation": "1-C (TCP nhận dữ liệu tầng trên, chia thành nhiều gói theo độ dài quy định rồi chuyển xuống tầng mạng để định tuyến); 2-D (TCP cung cấp khả năng đa kết nối giữa thực thể nguồn và đích thông qua số hiệu cổng); 3-A (TCP thiết lập, duy trì và giải phóng liên kết giữa hai thực thể TCP); 4-B (TCP xác nhận từng gói và bên nhận khôi phục lại dữ liệu ban đầu theo thứ tự gói để chuyển lên tầng trên).",
+    "corrected": false
+  },
+  "dhtx-280": {
+    "answer": "C",
+    "explanation": "1-D (RARP dùng để tìm địa chỉ IP khi đã biết địa chỉ vật lý MAC, thường dùng cho trạm không đĩa cứng); 2-C (máy gửi gói RARP Request chứa MAC tới tất cả các máy, Server trả lời RARP Reply chứa địa chỉ IP); 3-B (nguyên tắc RARP ngược với ARP: máy đã biết địa chỉ MAC đi tìm địa chỉ IP tương ứng của nó); 4-A (RARP phân giải ngược từ địa chỉ vật lý tìm địa chỉ IP tương ứng).",
+    "corrected": false
+  },
+  "dhtx-281": {
+    "answer": "B",
+    "explanation": "1-D (IPv4 dài 32 bit, IPv6 có độ dài địa chỉ 128 bit / 16 byte); 2-C (IPv4 cấu hình thủ công hoặc DHCP, còn IPv6 hỗ trợ cấu hình tự động không cần thủ công hay DHCP); 3-B (IPv4 có địa chỉ quảng bá trong mạng con, còn IPv6 bỏ quảng bá và thay bằng Multicast); 4-A (ARP Request quảng bá trong IPv4 được thay thế bằng thông báo Multicast Neighbor Solicitation trong IPv6).",
+    "corrected": false
+  },
+  "dhtx-282": {
+    "answer": "A",
+    "explanation": "1-C (IPv4 dùng mặt nạ mạng con, còn IPv6 chỉ dùng kí hiệu tiền tố để chỉ mạng con); 2-A (IPv4 biểu diễn dạng thập phân chấm, còn IPv6 dùng chuỗi Hexa cách nhau bởi dấu hai chấm và có thể rút gọn chuỗi số 0 liên tiếp bằng ::); 3-D (IPv4 dùng Broadcast, còn IPv6 không có Broadcast, thay bằng Anycast); 4-B (IPv4 chia các lớp A, B, C, D, còn IPv6 không phân lớp mà cấp phát theo tiền tố).",
+    "corrected": false
+  },
+  "dhtx-283": {
+    "answer": "B",
+    "explanation": "1-C (Non-persistent: khi đường truyền bận, trạm rút lui chờ một khoảng thời gian ngẫu nhiên rồi mới nghe lại); 2-D (1-persistent: trạm nghe liên tục, khi đường truyền rỗi thì truyền ngay với xác suất bằng 1); 3-B (CSMA/CD là cơ chế 'Nghe trước khi nói' và 'nghe trong khi nói' để phát hiện xung đột); 4-A (p-persistent: khi đường truyền rỗi thì truyền với xác suất 0 < p < 1 xác định trước).",
+    "corrected": false
+  },
+  "dhtx-284": {
+    "answer": "A",
+    "explanation": "1-D (Token Bus bổ sung định kỳ các trạm ngoài vòng logic nếu có nhu cầu truyền dữ liệu); 2-B (loại bỏ trạm không còn nhu cầu truyền dữ liệu ra khỏi vòng logic); 3-A (lỗi thường gặp của Token Bus là 'đứt vòng' hoặc trùng địa chỉ); 4-C (khi mới cài đặt mạng hoặc bị đứt vòng thì cần khởi tạo lại vòng).",
+    "corrected": false
+  },
+  "dhtx-285": {
+    "answer": "A",
+    "explanation": "1-C (trong Token Ring, trạm muốn truyền phải đợi nhận thẻ bài 'rỗi' rồi đổi bit trạng thái sang 'bận'); 2-A (sau khi đích sao dữ liệu, thẻ bài quay về nguồn và trạm nguồn xoá bỏ dữ liệu, đổi bit thẻ bài thành 'rỗi' cho lưu chuyển tiếp); 3-D (sự cố hệ thống có thể làm mất thẻ bài hoặc làm thẻ bài 'bận' lưu chuyển không dừng trên vòng); 4-B (việc thẻ bài quay về trạm nguồn giúp tạo ra cơ chế báo nhận tự nhiên).",
+    "corrected": false
+  },
+  "dhtx-286": {
+    "answer": "B",
+    "explanation": "1-D (DTE - thiết bị đầu cuối dữ liệu thường là PC, Workstation, File Server, Print Server...); 2-A (DCE - Data Communication Equipment là các thiết bị kết nối mạng cho phép nhận và chuyển khung trên mạng); 3-B (DCE có thể là thiết bị độc lập như Repeater, Switch, Router hoặc card mạng, Modem); 4-C (phương tiện truyền trong mạng Ethernet gồm cáp đồng trục mảnh/dày, cáp xoắn đôi, cáp quang...).",
+    "corrected": false
+  },
+  "dhtx-287": {
+    "answer": "C",
+    "explanation": "1-C (IEEE 802.4 mô tả mạng cục bộ dạng hình BUS với cơ chế điều khiển truy nhập Token BUS); 2-D (chuẩn 802.4 sử dụng cáp đồng trục 75 ohm với cả hai dạng Baseband và Broadband); 3-A (IEEE 802.4 đặc tả tầng vật lý và MAC dùng cáp đồng 75-ohm tốc độ 1/5/10 Mbps hoặc cáp quang tốc độ 5/10/20 Mbps); 4-B (được thiết kế ứng dụng trong văn phòng và môi trường công nghiệp, quân sự).",
+    "corrected": false
+  },
+  "dhtx-288": {
+    "answer": "B",
+    "explanation": "1-C (mạng Token Ring là một ứng dụng của chuẩn IEEE 802.5); 2-A (IEEE 802.6 mô tả mạng tốc độ cao kết nối nhiều LAN ở các khu vực khác nhau thành mạng đô thị MAN); 3-B (mạng IEEE 802.6 truyền tốc độ cao từ vài chục đến hàng trăm Mb/s, đáp ứng truyền dữ liệu đa phương tiện); 4-D (IEEE 802.10 là chuẩn đặc tả về an toàn và mã hoá thông tin trong mạng cục bộ).",
+    "corrected": false
+  },
+  "dhtx-289": {
+    "answer": "B",
+    "explanation": "1-D (FDDI mô tả mạng LAN hình vòng, Token Ring tốc độ cao 100Mbps dùng cáp sợi quang); 2-B (FDDI có thể làm mạng trục Backbone kết nối các LAN tốc độ thấp thành mạng MAN, WAN); 3-A (thông tin trên FDDI lưu chuyển trên 2 đường ngược chiều nhau trên 2 vòng ngược chiều nhau); 4-C (ưu điểm của cấu hình vòng FDDI là khả năng dự phòng cao).",
+    "corrected": false
+  },
+  "dhtx-290": {
+    "answer": "C",
+    "explanation": "1-A (mặc dù bị thay thế bởi các công nghệ LAN khác, FDDI vẫn có những ưu điểm nhất định); 2-D (FDDI có thể cấu hình như hai mạng Ring ngược nhau độc lập để tăng độ ổn định hệ thống); 3-C (FDDI có đặc tính tự phục hồi bằng kỹ thuật Autowraping); 4-B (lỗi ở Ring sơ cấp được khắc phục bằng cách nối vòng với Ring thứ cấp tạo thành một Ring đơn). Lưu ý: Trong đề gốc, đáp án C và D đều ghi giống nhau là '1- A; 2- D; 3- C; 4- B'.",
+    "corrected": false
+  },
+  "dhtx-291": {
+    "answer": "D",
+    "explanation": "1-B (FDDI-2 mở rộng của FDDI, hỗ trợ truyền dẫn tiếng nói, hình ảnh và dữ liệu); 2-C (FFDT dùng hạ tầng mạng như FDDI nhưng đạt tốc độ truyền số liệu lên đến 200 Mbps); 3-A (cấu trúc vòng kép truyền ngược chiều nhau gồm một Ring thứ cấp và một Ring sơ cấp); 4-D (mục đích sử dụng vòng Ring kép là để đảm bảo tính bền vững và ổn định hơn).",
+    "corrected": false
+  },
+  "dhtx-292": {
+    "answer": "C",
+    "explanation": "1-A (mạng FDDI dùng cáp quang tốc độ 100Mb/s); 2-C (FDDI sử dụng phương pháp mã hoá NRZI - 4B/5B); 3-B (FDDI quay vòng thẻ bài theo thời gian, tạo mới sau khi truyền và chiếm thẻ bài bằng cách thu lại); 4-D (kích thước FDDI Frame tối đa là 4500 Bytes).",
+    "corrected": false
+  },
+  "dhtx-293": {
+    "answer": "B",
+    "explanation": "1-B (liên mạng là tập các mạng riêng lẻ nối với nhau bởi các thiết bị mạng trung gian, hoạt động như một mạng đơn); 2-A (các mạng thành phần tạo nên liên mạng được gọi là mạng con / Subnetworks); 3-D (các thiết bị nối đến mạng con gọi là hệ thống đầu cuối / End nodes); 4-C (các thiết bị nối các mạng con lại với nhau gọi là thiết bị liên kết liên mạng / Intermediate nodes).",
+    "corrected": false
+  },
+  "dhtx-294": {
+    "answer": "D",
+    "explanation": "1-C (kết nối tại tầng vật lý: Repeater là thiết bị hoạt động tại tầng vật lý, dùng để mở rộng chiều dài LAN); 3-D (Cầu / Bridge và bộ chuyển mạch / Switch hoạt động tại tầng liên kết dữ liệu). Ảnh câu hỏi bị khuyết mục 4 ở Phần 1 và có sự lệch ghép chữ giữa mục 2 và 4, nhưng xét theo các phương án trắc nghiệm thì chỉ phương án D ('1- C; 2- A; 3- D; 4- B.') khớp đúng cả hai cặp chắc chắn là 1-C và 3-D.",
+    "corrected": false
+  },
+  "dhtx-295": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-D (ISDN là mạng đa dịch vụ cung cấp tất cả các dịch vụ hiện tại và các dịch vụ tương lai với một giao tiếp thuê bao duy nhất); 2-B (ISDN có hệ thống báo hiệu số 7 và các node chuyển mạch thông minh); 3-A (Kiến trúc ISDN tương thích với OSI, các giao thức đã phát triển có liên quan tới các ứng dụng của mô hình OSI có thể sử dụng được trong ISDN); 4-C (Các giao thức có thể sử dụng độc lập cho từng tầng khác nhau, cho các chức năng riêng của từng tầng mà không ảnh hưởng đến các tầng kề nhau).",
+    "corrected": false
+  },
+  "dhtx-296": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-B (TE1 là thiết bị đầu cuối có các thuộc tính ISDN như điện thoại số ISDN, đầu cuối thoại, số liệu, digital fax,...); 2-D (TE2 không có tính năng ISDN nên phải dùng bộ phối ghép đầu cuối TA để kết nối với ISDN); 3-A (NT1 thực hiện chức năng tầng vật lý: đặc tính về điện, giao tiếp ISDN và người sử dụng, kiểm soát chất lượng đường truyền); 4-C (NT2 thực hiện các chức năng đến tầng mạng như PBAX, bộ điều khiển đầu cuối hoặc mạng LAN). Lưu ý: phương án A và B trong đề có nội dung giống nhau.",
+    "corrected": false
+  },
+  "dhtx-297": {
+    "answer": "D",
+    "explanation": "So khớp đúng: 1-B (Kênh D dùng để truyền báo hiệu giữa người sử dụng và mạng; để sử dụng hết băng tần của kênh có thể dùng kênh D truyền dữ liệu); 2-C (Kênh D hoạt động với tốc độ 16 Kbps ở giao diện BRI hoặc 64 Kbps ở giao diện PRI, phụ thuộc vào giao diện người sử dụng); 3-D (Kênh B dùng để truyền tín hiệu tiếng nói, âm thanh Audio, số liệu và hình ảnh Video); 4-A (Kênh B luôn hoạt động ở tốc độ 64 Kbps).",
+    "corrected": false
+  },
+  "dhtx-298": {
+    "answer": "C",
+    "explanation": "So khớp đúng: 1-B (Giao diện BRI có cấu trúc kênh 2B+D, trong đó kênh D hoạt động với tốc độ 16 Kbps, tổng tốc độ cơ sở lên tới 192 Kbps); 2-C (BRI dành cho thuê bao nhỏ, cung cấp dịch vụ truy nhập mạng bằng các thiết bị đầu cuối đa năng hoặc riêng lẻ); 3-D (Giao diện PRI dùng cho thuê bao dung lượng lớn như tổng đài PBAX hoặc các mạng cục bộ LAN); 4-A (Có 2 loại tiêu chuẩn giao diện PRI: 23B+D cho Bắc Mỹ 1544 Kbps và 30B+D cho Châu Âu 2048 Kbps).",
+    "corrected": false
+  },
+  "dhtx-299": {
+    "answer": "D",
+    "explanation": "So khớp đúng: 1-C (X.25 định nghĩa chuẩn giao diện giữa thiết bị đầu cuối dữ liệu DTE với thiết bị kết cuối mạch dữ liệu DCE); 2-D (X.25 điều khiển giao diện DTE/DCE, thực hiện truyền dữ liệu giữa DTE với node của mạng chuyển mạch gói); 3-B (X.25 cung cấp dịch vụ tin cậy, điều khiển luồng dữ liệu từ node tới node - End to End); 4-A (Mạng X.25 tốc độ tối đa 64 Kbps, thích hợp cho truyền thông chuyển giao tệp và thiết bị đầu cuối có lưu lượng lớn).",
+    "corrected": false
+  },
+  "dhtx-300": {
+    "answer": "B",
+    "explanation": "So khớp đúng: 1-B (Giao thức X.25.1 thuộc tầng vật lý, xác định về điện, hàm, thủ tục và kiểu bộ đấu chuyển gồm RS-232, X.21, X.21 Bis, V.32...); 2-C (LAP-B là giao thức liên kết dữ liệu hướng bit hoạt động theo chế độ song công và đồng bộ); 3-A (X.25.2 cung cấp liên kết độ tin cậy cao giữa hai đầu cuối thông qua kiểm soát luồng và kiểm soát lỗi); 4-D (X.25 yêu cầu dịch vụ tin cậy và tính năng điều khiển luồng dữ liệu End to End).",
+    "corrected": false
+  },
+  "dhtx-301": {
+    "answer": "D",
+    "explanation": "So khớp chuẩn theo nội dung bảng: 1-B (Thiết bị truy nhập mạng FRAD là các Router, Bridge, ATM Switch...); 2-D (Thiết bị mạng FRND là các thiết bị chuyển mạch Frame Relay Switch); 3-A (Mạng trục của Frame Relay có thể là các mạng viễn thông IP, PSTN...); 4-C (Thiết bị liên kết hai node mạng Frame Relay thường dùng giao diện NNI). Tuy nhiên trong 4 phương án của đề không có '1-B; 2-D; 3-A; 4-C'; phương án D ('1-C; 2-D; 3-A; 4-B') khớp đúng nhiều cặp nhất (2-D, 3-A, chỉ bị đảo B và C ở mục 1 và 4 do lỗi soạn đề).",
+    "corrected": false
+  },
+  "dhtx-302": {
+    "answer": "B",
+    "explanation": "So khớp đúng: 1-A, C (SMDS là dịch vụ WAN được thiết kế dành cho các liên kết LAN-to-LAN); 2-E (Tế bào SMDS gồm 53 byte: 44 byte dữ liệu, 7 byte Header và 2 byte dấu vết); 3-D (SMDS là mạng MAN có đặc trưng Cell-based, không liên kết Connectionless, tốc độ cao, chuyển mạch gói băng thông rộng — lưu ý phương án B trong đề ghi nhầm thành 3-A); 4-B (SMDS là dịch vụ chuyển mạch gói cung cấp các liên kết và mở rộng chất lượng cao). Phương án B là phương án duy nhất chứa cặp 1-A,C, 2-E và 4-B.",
+    "corrected": false
+  },
+  "dhtx-303": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-B (Mô hình kiến trúc ATM gồm mặt bằng quản lý, mặt bằng điều khiển/kiểm tra và mặt bằng người sử dụng); 2-C (Thông lượng tối đa Frame Relay chỉ đạt 2 Mb/s, còn thông lượng ATM có thể đạt 155 Mb/s hoặc 622 Mb/s); 3-D (Tế bào ATM phân chia tốc độ ổn định và đảm bảo phân chia có thứ tự trong khung thời gian riêng biệt, bit dữ liệu đến theo thứ tự); 4-A (ATM có thể chèn các tế bào có độ trễ truyền dẫn nhạy cảm).",
+    "corrected": false
+  },
+  "dhtx-304": {
+    "answer": "C",
+    "explanation": "So khớp đúng (lưu ý thứ tự nhãn trong bảng Phần 2 từ trên xuống là A, B, D, C): 1-C (Công nghệ DSL tận dụng miền tần số cao để truyền tín hiệu tốc độ cao trên đôi dây cáp đồng thông thường); 2-A (Modem DSL biến đổi tín hiệu người dùng như thoại, video, dữ liệu... thành tín hiệu phù hợp với đường truyền); 3-B (Kỹ thuật DSL cho phép truyền chế độ song công đối xứng và bất đối xứng); 4-D (DSL có cấu trúc dữ liệu riêng, mã đường dây riêng và một số tín hiệu điều khiển nhất định của mạng).",
+    "corrected": false
+  },
+  "dhtx-305": {
+    "answer": "D",
+    "explanation": "So khớp đúng: 1-B (Số hóa và chuyển đổi tín hiệu tương tự thành các gói dữ liệu được thực hiện bởi bộ mã hóa-giải mã CODEC); 2-C (Bộ xử lý tín hiệu số DSP sẽ nén các gói dữ liệu này với tốc độ bit thích hợp để truyền qua mạng chuyển mạch gói); 3-D (Ở bên thu, DSP giải nén các gói tin rồi giải mã thành tín hiệu âm thanh tương tự); 4-A (Ở bên phát, tín hiệu thoại tương tự được số hóa và chuyển đổi thành các gói dữ liệu thích hợp để truyền qua mạng).",
+    "corrected": false
+  },
+  "dhtx-306": {
+    "answer": "B",
+    "explanation": "So khớp đúng: 1-D (Truyền thoại qua mạng chuyển mạch gói sử dụng hiệu quả băng thông với chất lượng dịch vụ QoS chấp nhận được); 2-A (Trong mạng chuyển mạch kênh, băng thông cho một cuộc đàm thoại là một kênh cố định 64 kbps); 3-B (Mạng chuyển mạch gói dùng hạ tầng mạng gói đa dịch vụ duy nhất để truyền các loại lưu lượng khác nhau); 4-C (Mạng chuyển mạch gói dùng cơ chế lưu và chuyển tiếp Store-and-Forward nên gây trễ tại các nút chuyển mạch).",
+    "corrected": false
+  },
+  "dhtx-307": {
+    "answer": "C",
+    "explanation": "So khớp đúng: 1-A (Trễ là một nhân tố ảnh hưởng đến chất lượng thoại); 2-D (Mỗi hệ thống truyền thông chỉ cho phép giới hạn trễ nhất định; thời gian trễ chấp nhận được khoảng 200ms đến 400ms); 3-B (Giảm trễ rất cần thiết trong hệ thống VoPN để nâng cao chất lượng dịch vụ); 4-C (Để giảm thiểu trễ phải nâng tốc độ mạng, năng lực của các bộ xử lý, mã hóa và dùng bộ triệt tiếng vọng Echo Canceller).",
+    "corrected": false
+  },
+  "dhtx-308": {
+    "answer": "D",
+    "explanation": "So khớp đúng: 1-B (Sử dụng mạng Frame Relay để truyền thoại giúp giảm giá thành cuộc gọi); 2-C (VoFR thường được dùng trong các mạng riêng hoặc mạng riêng ảo VPN kết hợp thoại và số liệu); 3-D (Kích thước Header của khung dữ liệu Frame Relay nhỏ hơn 2 byte); 4-A (Các chuẩn VoFR định nghĩa quá trình phân mảnh thành các gói tin nhỏ hơn để truyền dữ liệu thoại thời gian thực qua mạng).",
+    "corrected": false
+  },
+  "dhtx-309": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-C (Các phần tử H.323 gồm Gateway, bộ kiểm soát cổng Gatekeeper và các khối điều khiển đa điểm MCU); 2-A (Gateway liên kết mạng PSTN hoặc ISDN, cung cấp dịch vụ điều khiển tiếp nhận, thông dịch địa chỉ cho các đầu cuối hoặc Gateway); 3-B (MCU cho phép các thiết bị đầu cuối hay Gateway thiết lập hội nghị trên các phiên Audio, Video và Data); 4-D (Chuẩn H.323 bao gồm chức năng báo hiệu, điều khiển cuộc gọi, vận chuyển và điều khiển đa truyền thông).",
+    "corrected": false
+  },
+  "dhtx-310": {
+    "answer": "C",
+    "explanation": "So khớp đúng: 1-D (MPLS không cần đến các giao thức điều khiển báo hiệu hay chuyển mạch tế bào phức tạp như ATM); 2-C (Nhãn MPLS đơn giản, nhỏ gọn, có thể xếp nối tiếp để tạo thành chồng nhãn tiện lợi cho đánh địa chỉ và truy tìm); 3-A (MPLS kết hợp định tuyến IP và hoán đổi nhãn ATM, giảm thời gian xử lý gói tin mà không cần thay đổi các giao thức định tuyến IP); 4-B (MPLS đơn giản, dễ mở rộng mạng và có thể thay thế các công nghệ như Frame Relay, ATM).",
+    "corrected": false
+  },
+  "dhtx-311": {
+    "answer": "A",
+    "explanation": "So khớp đúng: 1-D (IP/MPLS có cấu trúc liên kết và cấu hình mạng đơn giản hơn IP/ATM); 2-A (MPLS được ứng dụng trong mạng lõi NGN, kỹ thuật lưu lượng và làm nền tảng cho dịch vụ VPN); 3-B (MPLS tách bạch rõ chức năng định tuyến với chức năng chuyển tiếp gói, vẫn có thể dùng lại định tuyến IP khi cần); 4-C (MPLS điều khiển lưu lượng và hỗ trợ QoS cao hơn IP DiffServ, thấp hơn ATM).",
+    "corrected": false
+  },
+  "dhtx-312": {
+    "answer": "D",
+    "explanation": "So khớp đúng: 1-C (Hệ thống chuyển mạch mềm thực hiện các chức năng định tuyến, báo hiệu, cung cấp dịch vụ trong mạng NGN); 2-A (Công nghệ chuyển mạch mềm dựa trên chuyển mạch gói và thiết kế phần mềm độc lập với phần cứng); 3-D (Chuyển mạch mềm gồm các module phần mềm và giao diện chương trình ứng dụng API chạy trên hệ thống Server dung lượng lớn); 4-B (Vị trí của chuyển mạch mềm thuộc lớp điều khiển trong mô hình phân lớp chức năng của NGN).",
+    "corrected": false
+  },
+  "dhtx-313": {
+    "answer": "C",
+    "explanation": "So khớp đúng: 1-C (Công nghệ chuyển mạch mềm có khả năng tích hợp và liên kết các giao thức khác nhau trong NGN và giữa NGN với mạng PSTN, ATM & IP...); 2-A (Chuyển mạch mềm ứng dụng lập trình hướng đối tượng, công nghệ Agent và xử lý phân tán); 3-D (Các chương trình ứng dụng API là tập hợp thủ tục, giao thức và công cụ phần mềm chuẩn hóa cho phép liên kết các ứng dụng với nhau); 4-B (API xây dựng theo khối chức năng nên dễ phát triển các ứng dụng và chia sẻ dữ liệu trên cùng nền tảng).",
+    "corrected": false
+  },
+  "dhtx-314": {
+    "answer": "B",
+    "explanation": "So khớp đúng theo mô hình phân lớp chức năng NGN: 1-D (Lớp truy nhập gồm các công nghệ POTS, VoIP, IP, FR, X.25, ATM, xDSL); 2-C (Lớp chuyển tải gồm IP/MPLS và thiết bị truyền dẫn quang dung lượng lớn DWDM/SONET/SDH); 3-A (Lớp điều khiển gồm chuyển mạch mềm SoftSwitch); 4-B (Lớp dịch vụ và ứng dụng gồm các thiết bị máy chủ ứng dụng); 5-E (Lớp quản lý gồm các thiết bị quản lý cước, giám sát sự cố, quản lý cấu hình, tài nguyên và chất lượng mạng).",
+    "corrected": false
+  },
+  "hdh-2": {
+    "answer": "B",
+    "explanation": "Các tính chất chung cơ bản của hệ điều hành gồm tính thuận tiện, tính hiệu quả và tính tin cậy (cùng khả năng tiến hóa). \"Tính ổn định\" không nằm trong nhóm các tính chất chung này theo giáo trình.",
+    "corrected": false
+  },
+  "hdh-6": {
+    "answer": "D",
+    "explanation": "Hệ điều hành chịu trách nhiệm quản lý toàn bộ các tài nguyên chính của hệ thống máy tính, bao gồm bộ xử lý (CPU), bộ nhớ chính, bộ nhớ ngoài và các thiết bị vào/ra.",
+    "corrected": false
+  },
+  "hdh-8": {
+    "answer": "C",
+    "explanation": "Nhiệm vụ chủ yếu của hệ điều hành là tạo ra môi trường thuận lợi để các chương trình người dùng có thể thực hiện dễ dàng và khai thác hiệu quả tài nguyên phần cứng.",
+    "corrected": false
+  },
+  "hdh-10": {
+    "answer": "D",
+    "explanation": "Cả ba phát biểu đều mô tả đúng các góc nhìn khác nhau về hệ điều hành: phần mềm trung gian giữa người dùng và phần cứng, hệ thống giám sát/điều khiển thực hiện chương trình và quản lý phân chia tài nguyên hiệu quả.",
+    "corrected": false
+  },
+  "hdh-30": {
+    "answer": "D",
+    "explanation": "Cả ba mệnh đề đều chính xác: MS-DOS là HĐH đơn nhiệm, một người dùng với giao diện dòng lệnh; Windows là HĐH đa nhiệm dùng giao diện đồ họa (GUI); còn Unix là HĐH đa nhiệm, nhiều người dùng và Linux phát triển theo chuẩn Unix với mã nguồn mở.",
+    "corrected": false
+  },
+  "hdh-33": {
+    "answer": "A",
+    "explanation": "File (tệp) là tập hợp các thông tin có liên quan với nhau, được đặt tên và lưu trữ lâu dài trên bộ nhớ ngoài (như đĩa cứng, SSD, USB).",
+    "corrected": false
+  },
+  "hdh-34": {
+    "answer": "C",
+    "explanation": "Trong hệ điều hành MS-DOS (quy ước tên 8.3), độ dài tối đa của phần tên file là 8 ký tự (và phần mở rộng tối đa 3 ký tự).",
+    "corrected": false
+  },
+  "hdh-36": {
+    "answer": "C",
+    "explanation": "Dữ liệu kiểu tệp được lưu trữ trên bộ nhớ ngoài (bộ nhớ không bay hơi) nên vẫn được bảo toàn, không bị mất khi tắt máy hoặc mất điện đột ngột.",
+    "corrected": false
+  },
+  "hdh-37": {
+    "answer": "C",
+    "explanation": "Khác với biến dữ liệu trong chương trình nằm ở RAM, dữ liệu kiểu tệp được lưu trữ bền vững trên bộ nhớ ngoài.",
+    "corrected": false
+  },
+  "hdh-38": {
+    "answer": "A",
+    "explanation": "Dữ liệu không có cấu trúc gồm các tệp được lưu dưới dạng dãy byte hoặc ký tự nối tiếp như hình ảnh, phim, âm thanh và tệp văn bản thuần, khác với tệp bảng tính Excel hay tệp cơ sở dữ liệu có cấu trúc bản ghi.",
+    "corrected": false
+  },
+  "hdh-40": {
+    "answer": "C",
+    "explanation": "Hệ điều hành Linux (hệ tệp EXT) phân biệt chữ hoa và chữ thường trong tên file; ngược lại MS-DOS và Windows FAT/NTFS không phân biệt hoa thường, còn NTFS vẫn cho phép dùng khoảng trắng.",
+    "corrected": false
+  },
+  "hdh-41": {
+    "answer": "D",
+    "explanation": "Dữ liệu kiểu tệp được lưu trữ trên bộ nhớ ngoài nói chung (bao gồm đĩa cứng, đĩa quang, ổ flash...), không phải trên RAM hay ROM.",
+    "corrected": false
+  },
+  "hdh-42": {
+    "answer": "B",
+    "explanation": "Mọi tệp (kể cả tệp văn bản chia theo dòng) đều có cách sắp xếp dữ liệu nhất định, nên chỉ nói \"dữ liệu được tổ chức 1 cách nhất định\" chưa đủ để kết luận là tệp có cấu trúc; tệp có cấu trúc phải tổ chức các thành phần theo một cấu trúc bản ghi/cây xác định.",
+    "corrected": false
+  },
+  "hdh-43": {
+    "answer": "C",
+    "explanation": "Trong hệ thống tệp FAT, để đọc một file, hệ điều hành tra thư mục gốc (Root) để lấy thông tin file và cluster đầu tiên, sau đó lần theo chuỗi liên kết trong bảng FAT, rồi đọc dữ liệu thực tế tại vùng Data.",
+    "corrected": false
+  },
+  "hdh-44": {
+    "answer": "A",
+    "explanation": "Hệ thống quản lý file gồm hai tầng chính là hệ thống truy nhập logic và hệ thống truy nhập vật lý; hệ thống điều khiển ổ đĩa (trình điều khiển thiết bị/I/O control) thuộc tầng giao tiếp phần cứng bên dưới chứ không nằm trong hệ thống quản lý file.",
+    "corrected": false
+  },
+  "hdh-45": {
+    "answer": "A",
+    "explanation": "Ba phương pháp truy cập file cơ bản trong hệ điều hành là truy cập tuần tự (sequential), truy cập trực tiếp (direct/random) và truy cập dựa trên chỉ số (indexed).",
+    "corrected": false
+  },
+  "hdh-47": {
+    "answer": "C",
+    "explanation": "Các thao tác cơ bản trực tiếp trên file gồm tạo, mở, đọc, ghi, định vị, cắt cụt và xóa file; thao tác \"di chuyển file\" không phải thao tác nguyên thủy trên file mà là thao tác quản lý thư mục/tệp kết hợp.",
+    "corrected": false
+  },
+  "hdh-61": {
+    "answer": "D",
+    "explanation": "Đáp án đúng là D vì \"tính từ thư mục hiện thời\" là đặc điểm của đường dẫn tương đối, không phải đường dẫn tuyệt đối. Đáp án B trong tài liệu gốc bị sai vì đường dẫn từ gốc của cây thư mục dẫn tới file chính là mô tả đúng của đường dẫn tuyệt đối.",
+    "corrected": true
+  },
+  "hdh-76": {
+    "answer": "C",
+    "explanation": "Đáp án đúng là C vì để cấp phát khối nhớ trên đĩa cho file, hệ điều hành bắt buộc phải biết những khối nào hiện đang trống (chưa cấp phát hoặc đã giải phóng), khớp với phần giải thích trong giáo trình. Đáp án B (\"hệ điều hành vận hành bình thường\") trong tài liệu gốc là sai.",
+    "corrected": true
+  },
+  "hdh-96": {
+    "answer": "B",
+    "explanation": "Khi xóa file, hệ thống file cần đọc địa chỉ các khối dữ liệu thuộc về file đó để đánh dấu chúng thành khối trống, sau đó mới giải phóng khoản mục thư mục tương ứng.",
+    "corrected": false
+  },
+  "hdh-97": {
+    "answer": "A",
+    "explanation": "Trong phương pháp phần mềm để loại trừ khối hỏng, hệ điều hành gom toàn bộ các khối hỏng vào một file duy nhất (thường là file ẩn) để đánh dấu chúng như đã được cấp phát và không dùng lại.",
+    "corrected": false
+  },
+  "hdh-103": {
+    "answer": "A",
+    "explanation": "Cấu trúc chuẩn của một đĩa logic FAT gồm: Boot sector và các khối dự phòng, bảng FAT1, bảng FAT2, thư mục gốc (trên FAT12/FAT16), và cuối cùng là vùng chứa các file và thư mục.",
+    "corrected": false
+  },
+  "hdh-106": {
+    "answer": "C",
+    "explanation": "Tại vị trí byte 0 (độ dài 3 byte) trong Boot sector là lệnh Jump, chỉ thị cho CPU nhảy qua vùng thông tin cấu trúc đĩa để thực thi đoạn mã mồi của hệ điều hành nếu đây là đĩa khởi động.",
+    "corrected": false
+  },
+  "hdh-110": {
+    "answer": "C",
+    "explanation": "Trong khoản mục thư mục gốc (ROOT) của FAT, trường thời gian tạo file dài 2 byte (16 bit), trong đó bit 4–0 (tức 5 bit) dùng để biểu diễn giá trị giây/2 (từ 0 đến 29).",
+    "corrected": false
+  },
+  "hdh-111": {
+    "answer": "D",
+    "explanation": "Các nhiệm vụ chính của quản lý bộ nhớ bao gồm: theo dõi vùng nhớ trống và bảo vệ chống truy cập trái phép, cấp phát/thu hồi bộ nhớ cho tiến trình, và ánh xạ giữa địa chỉ logic với địa chỉ vật lý.",
+    "corrected": false
+  },
+  "hdh-114": {
+    "answer": "B",
+    "explanation": "Đáp án đúng là B (đáp án A trong đề sai). Theo nguyên lý hệ điều hành, CPU phát sinh và làm việc với địa chỉ logic (địa chỉ ảo), còn địa chỉ thực tế mà đơn vị/trình quản lý bộ nhớ nhìn thấy và thao tác để truy xuất ô nhớ là địa chỉ vật lý; phần giải thích cũ trong đề cũng tự mâu thuẫn khi ghi CPU nhìn thấy địa chỉ logic.",
+    "corrected": true
+  },
+  "hdh-115": {
+    "answer": "B",
+    "explanation": "Không gian địa chỉ (address space) là tập hợp tất cả các địa chỉ logic (địa chỉ ảo) do một chương trình phát sinh, phân biệt với không gian vật lý là tập hợp các địa chỉ vật lý tương ứng.",
+    "corrected": false
+  },
+  "hdh-129": {
+    "answer": "A",
+    "explanation": "Đáp án đúng là A (đáp án C trong đề sai). Mỗi chương (partition) phải đủ lớn để nạp toàn bộ một tiến trình nên có kích thước lớn, trong khi mỗi trang (page) chỉ là khối nhỏ cố định (thường vài KB như 4 KB) nhằm giảm phân mảnh trong; vì vậy kích thước của phân chương lớn hơn rất nhiều so với phân trang.",
+    "corrected": true
+  },
+  "hdh-132": {
+    "answer": "D",
+    "explanation": "Không gian địa chỉ có 8 = 2^3 trang (cần 3 bit biểu diễn số hiệu trang) và mỗi trang kích thước 1K = 2^10 (cần 10 bit cho địa chỉ tương đối trong trang), nên địa chỉ logic cần 3 + 10 = 13 bit.",
+    "corrected": false
+  },
+  "hdh-133": {
+    "answer": "C",
+    "explanation": "Bộ nhớ vật lý có 32 = 2^5 khung trang (cần 5 bit biểu diễn số hiệu khung) và kích thước mỗi khung bằng kích thước trang là 1K = 2^10 (cần 10 bit cho offset), nên địa chỉ vật lý cần 5 + 10 = 15 bit.",
+    "corrected": false
+  },
+  "hdh-140": {
+    "answer": "B",
+    "explanation": "LRU (Least Recently Used) là thuật toán thay thế trang dựa trên thời điểm cuối cùng trang được truy xuất, chọn trang có lần truy cập gần nhất xa thời điểm hiện tại nhất để thay thế.",
+    "corrected": false
+  },
+  "hdh-141": {
+    "answer": "C",
+    "explanation": "Thuật toán tối ưu (OPT) sử dụng thông tin về thời điểm trang sẽ được dùng trong tương lai, chọn thay thế trang sẽ lâu được sử dụng lại nhất.",
+    "corrected": false
+  },
+  "hdh-146": {
+    "answer": "B",
+    "explanation": "Đáp án đúng là B (đáp án D trong đề sai). Theo bảng phân đoạn trong hình, đoạn 1 có Base = 1200 và Limit = 500; cả hai offset 0 và 200 đều nhỏ hơn Limit nên hợp lệ, cho địa chỉ vật lý lần lượt là 1200 + 0 = 1200 và 1200 + 200 = 1400.",
+    "corrected": true
+  },
+  "hdh-162": {
+    "answer": "C",
+    "explanation": "Các chiến lược đổi trang cơ bản gồm: FIFO (vào trước ra trước), LRU (ít sử dụng nhất trong thời gian cuối), OPT (đổi trang tối ưu), CLOCK (thuật toán đồng hồ) và CLOCK cải tiến.",
+    "corrected": false
+  },
+  "hdh-164": {
+    "answer": "A",
+    "explanation": "Câu này bị tách từ phần mô tả quy trình 5 bước đổi trang của câu trước; trong đó bước 3 bắt đầu bằng việc lựa chọn một khung trang để giải phóng theo một thuật toán hoặc chiến lược đổi trang.",
+    "corrected": false
+  },
+  "hdh-166": {
+    "answer": "B",
+    "explanation": "Với 3 khung nhớ trống ban đầu, 3 trang đầu tiên (1, 2, 3) được nạp trực tiếp không phải đổi trang. Với chuỗi truy cập tiếp theo (4, 5, 3, 4, 1, 6, 7, 8, 7, 4, 3), các trang 3, 4 (lần 2) và 7 (lần 2) đã có sẵn trong khung (hit), còn 8 lần truy cập (4, 5, 1, 6, 7, 8, 4, 3) phải thực hiện đổi trang theo FIFO.",
+    "corrected": false
+  },
+  "hdh-171": {
+    "answer": "A",
+    "explanation": "Kỹ thuật đệm trang (page buffering) duy trì một vùng các khung trống/đệm giúp hệ điều hành nạp ngay trang mới mà không phải chờ ghi trang cũ ra đĩa, từ đó cải thiện tốc độ đổi trang.",
+    "corrected": false
+  },
+  "hdh-177": {
+    "answer": "B",
+    "explanation": "Chiến lược cấp phát/thay thế toàn thể (global replacement) cho phép tiến trình chọn đổi trang mới vào bất kỳ khung nào trong bộ nhớ (không bị khóa), kể cả khung đang được cấp cho tiến trình khác.",
+    "corrected": false
+  },
+  "hdh-183": {
+    "answer": "C",
+    "explanation": "Trong vi xử lý Intel Pentium, quá trình ánh xạ địa chỉ logic thành địa chỉ vật lý diễn ra qua hai giai đoạn: giai đoạn thứ nhất do khối phân đoạn (Segmentation Unit) đảm nhiệm để chuyển địa chỉ logic thành địa chỉ tuyến tính.",
+    "corrected": false
+  },
+  "hdh-187": {
+    "answer": "A",
+    "explanation": "Chương trình là thực thể tĩnh lưu trên đĩa, còn tiến trình là thực thể động (chương trình đang trong quá trình thực hiện và được cấp phát tài nguyên), nên phát biểu \"Tiến trình là thực thể tĩnh\" là sai.",
+    "corrected": false
+  },
+  "hdh-190": {
+    "answer": "C",
+    "explanation": "Các thông tin chính trong khối quản lý tiến trình (PCB) bao gồm số định danh tiến trình (PID), trạng thái hiện tại của tiến trình và nội dung các thanh ghi CPU liên quan (con trỏ lệnh, con trỏ ngăn xếp, thanh ghi trạng thái và đa năng).",
+    "corrected": false
+  },
+  "hdh-194": {
+    "answer": "C",
+    "explanation": "Các tiến trình đang chờ hoàn thành thao tác nhập/xuất (I/O) hoặc chờ một sự kiện xảy ra sẽ được hệ điều hành đưa vào hàng đợi chờ (Waiting queue / Device queue).",
+    "corrected": false
+  },
+  "hdh-205": {
+    "answer": "A",
+    "explanation": "Để một tiến trình có thể thực hiện nhiều hơn một công việc cùng lúc, hệ điều hành sử dụng đơn vị thực thi nhỏ hơn bên trong tiến trình gọi là luồng/dòng thực hiện (Thread).",
+    "corrected": false
+  },
+  "hdh-206": {
+    "answer": "A",
+    "explanation": "Luồng (thread) là đơn vị thực thi cơ bản trong tiến trình, tương ứng với một chuỗi lệnh được cấp phát CPU để thực hiện độc lập.",
+    "corrected": false
+  },
+  "hdh-209": {
+    "answer": "C",
+    "explanation": "Đáp án A sai vì khối quản lý tiến trình (PCB) được sử dụng trong cả mô hình đơn dòng và mô hình đa dòng. Trong mô hình đa dòng, hệ điều hành vẫn dùng một PCB chung cho cả tiến trình (lưu PID, không gian địa chỉ, tài nguyên mở) kết hợp với khối quản lý dòng (TCB) riêng cho từng luồng (lưu con trỏ lệnh, thanh ghi, ngăn xếp).",
+    "corrected": true
+  },
+  "hdh-210": {
+    "answer": "B",
+    "explanation": "Trong mô hình đa dòng, tất cả các luồng thuộc cùng một tiến trình chia sẻ chung không gian địa chỉ nhớ và các tài nguyên do tiến trình đó sở hữu (như tệp đang mở, thiết bị vào/ra).",
+    "corrected": false
+  },
+  "hdh-218": {
+    "answer": "C",
+    "explanation": "Điều độ dài hạn (Long-term scheduler) hoạt động khi tiến trình ở trạng thái mới khởi tạo (New), quyết định có nạp tiến trình đó vào bộ nhớ và hàng đợi sẵn sàng để tham gia thực hiện hay không.",
+    "corrected": false
+  },
+  "hdh-226": {
+    "answer": "C",
+    "explanation": "Lượng tiến trình thực hiện xong trong một đơn vị thời gian (Throughput - thông lượng) là tiêu chí trực tiếp đo lường năng suất và tính hiệu quả hoạt động của hệ thống.",
+    "corrected": false
+  },
+  "hdh-227": {
+    "answer": "C",
+    "explanation": "Semaphore đưa tiến trình bị phong tỏa vào hàng đợi chờ (blocking) thay vì liên tục lặp kiểm tra biến khóa, nhờ đó tránh được tình trạng chờ đợi tích cực (busy waiting) như giải pháp khóa trong hay lệnh kiểm tra và xác lập (Test-and-Set).",
+    "corrected": false
+  },
+  "hdh-228": {
+    "answer": "C",
+    "explanation": "Trong giáo trình Hệ điều hành, các giải thuật điều độ cấp thấp (đồng bộ hóa truy cập tài nguyên găng) được chia thành 3 lớp chính: phương pháp khóa trong, phương pháp kiểm tra và xác lập (Test-and-Set), và kỹ thuật đèn báo (Semaphore).",
+    "corrected": false
+  },
+  "hdh-229": {
+    "answer": "A",
+    "explanation": "Đáp án B sai vì dữ liệu gốc bị ghép nhầm đáp án của câu kế tiếp; theo đề gốc (=>> A) và lý thuyết đồng bộ hóa đoạn găng, ba yêu cầu chuẩn là loại trừ tương hỗ (D), tiến triển khi tài nguyên được giải phóng (B) và chờ đợi hữu hạn không nằm vô hạn trong đoạn găng (C), còn A không nằm trong bộ yêu cầu của giải thuật đoạn găng.",
+    "corrected": true
+  },
+  "hdh-232": {
+    "answer": "B",
+    "explanation": "Round Robin (RR), Shortest Remaining Time First (SRTF) và điều độ nhiều hàng đợi đều thuộc nhóm thuật toán có phân phối lại (preemptive), cho phép hệ điều hành thu hồi CPU từ tiến trình đang chạy; trong khi FCFS và SJF/SPF là không phân phối lại.",
+    "corrected": false
+  },
+  "hdh-233": {
+    "answer": "A",
+    "explanation": "FCFS, SPF (SJF) và điều độ theo mức ưu tiên (phiên bản không chiếm dụng) là các thuật toán không có cơ chế phân phối lại (non-preemptive), tức tiến trình giữ CPU đến khi kết thúc hoặc tự chuyển sang chờ I/O.",
+    "corrected": false
+  },
+  "hdh-234": {
+    "answer": "A",
+    "explanation": "Trong điều độ nhiều hàng đợi (Multilevel Queue), việc điều phối giữa các hàng đợi thường dùng một trong hai cách: điều độ theo mức ưu tiên có phân phối lại, hoặc cấp cho mỗi hàng đợi một khoảng thời gian CPU nhất định (có thể phụ thuộc vào mức ưu tiên).",
+    "corrected": false
+  },
+  "hdh-235": {
+    "answer": "D",
+    "explanation": "Mức ưu tiên thường được biểu diễn bằng một số nguyên trong một khoảng giá trị xác định của từng hệ điều hành và không có quy ước chung bắt buộc (tùy hệ thống mà số nhỏ hơn có thể tương ứng với độ ưu tiên cao hơn hoặc thấp hơn).",
+    "corrected": false
+  },
+  "hdh-236": {
+    "answer": "B",
+    "explanation": "Đáp án A sai vì trong thuật toán Round Robin, nếu tiến trình kết thúc chu kỳ sử dụng CPU (hoàn thành hoặc chuyển sang chờ I/O) trước khi hết lượng tử thời gian, nó sẽ tự nguyện giải phóng CPU ngay lập tức để hệ điều hành cấp CPU cho tiến trình kế tiếp.",
+    "corrected": true
+  },
+  "hdh-237": {
+    "answer": "D",
+    "explanation": "Chức năng điều phối tác vụ (điều phối dài hạn - job scheduling) quản lý số lượng tiến trình hoạt động trong hệ thống nên được kích hoạt khi hệ thống tạo lập một tiến trình mới hoặc khi một tiến trình kết thúc xử lý.",
+    "corrected": false
+  },
+  "hdh-238": {
+    "answer": "C",
+    "explanation": "Nhược điểm lớn nhất của thuật toán SRTF (cũng như SJF) là hệ điều hành không thể biết trước chính xác thời gian sử dụng CPU tiếp theo (CPU burst) của tiến trình mà phải ước lượng.",
+    "corrected": false
+  },
+  "hdh-239": {
+    "answer": "B",
+    "explanation": "Theo phân loại quan hệ giữa các tiến trình đồng thời (cạnh tranh tài nguyên, hợp tác gián tiếp qua tài nguyên chung và hợp tác trực tiếp qua gửi thông điệp), phương án B không thuộc ba dạng tương tác/vấn đề chính này.",
+    "corrected": false
+  },
+  "hdh-240": {
+    "answer": "C",
+    "explanation": "Nguyên tắc loại trừ tương hỗ (mutual exclusion) nghiêm cấm hai tiến trình cùng thực hiện đồng thời trong đoạn nguy hiểm đối với cùng một tài nguyên găng, do đó phát biểu C là sai.",
+    "corrected": false
+  },
+  "hdh-241": {
+    "answer": "D",
+    "explanation": "Một giải pháp hợp lệ cho bài toán đoạn nguy hiểm (critical section) phải thỏa mãn đồng thời cả ba yêu cầu: loại trừ tương hỗ (mutual exclusion), tiến triển (progress) và chờ đợi có giới hạn (bounded waiting).",
+    "corrected": false
+  },
+  "hdh-243": {
+    "answer": "C",
+    "explanation": "Trong giải thuật Peterson, tiến trình P2 chờ bằng vòng lặp kiểm tra tích cực (busy waiting); số lần lặp thực tế phụ thuộc vào lịch điều phối CPU và tốc độ thực thi tương đối giữa các tiến trình nên không thể đoán trước được.",
+    "corrected": false
+  },
+  "hdh-244": {
+    "answer": "A",
+    "explanation": "Giải thuật Peterson chỉ sử dụng các biến chia sẻ trong bộ nhớ (flag, turn) và vòng lặp kiểm tra thông thường, không cần lệnh phần cứng đặc biệt hay lời gọi hệ điều hành nên thuộc nhóm giải pháp phần mềm.",
+    "corrected": false
+  },
+  "hdh-245": {
+    "answer": "B",
+    "explanation": "Bế tắc (Deadlock) phát sinh khi các tiến trình cạnh tranh một lượng tài nguyên hữu hạn không đủ đáp ứng đồng thời, dẫn đến tình trạng tiến trình này giữ tài nguyên và chờ tài nguyên đang bị tiến trình khác nắm giữ.",
+    "corrected": false
+  },
+  "hdh-246": {
+    "answer": "D",
+    "explanation": "Hai giải pháp thuộc nhóm phần cứng để đảm bảo loại trừ tương hỗ là cấm ngắt (trên hệ thống đơn xử lý) và sử dụng các lệnh máy nguyên tử đặc biệt (như Test-and-Set hoặc Swap).",
+    "corrected": false
+  },
+  "hdh-250": {
+    "answer": "B",
+    "explanation": "Đáp án A sai vì \"không có hai tiến trình nào ở trong miền găng cùng một lúc\" (loại trừ tương hỗ) là điều kiện bắt buộc hàng đầu. Theo Tanenbaum, 4 điều kiện giải quyết bài toán miền găng gồm: loại trừ tương hỗ (A), không đặt giả thiết về tốc độ tiến trình hay số lượng CPU (nên B là phát biểu sai/không cần thiết), tiến trình ngoài miền găng không cản trở tiến trình khác (C) và không phải chờ vô hạn (D).",
+    "corrected": true
+  },
+  "hdh-252": {
+    "answer": "E",
+    "explanation": "Cả Monitor (B) và Semaphore (C) đều giải quyết tốt bài toán truy xuất độc quyền trên hệ thống một hoặc nhiều bộ xử lý chia sẻ bộ nhớ chung (trong đề gốc phương án đúng là \"F. Câu b, c là đúng\" bị gộp vào cuối mục E).",
+    "corrected": false
+  },
+  "hdh-262": {
+    "answer": "E",
+    "explanation": "Bế tắc (Deadlock) chỉ xảy ra khi cả 4 điều kiện cần đồng thời thỏa mãn: loại trừ tương hỗ, giữ và chờ, không có phân phối lại (không chiếm đoạt) và chờ đợi vòng tròn.",
+    "corrected": false
+  },
+  "hdh-268": {
+    "answer": "C",
+    "explanation": "Cả hai nhóm giải pháp ngăn ngừa và phòng tránh bế tắc đều đảm bảo an toàn (không xảy ra bế tắc), nhưng việc đặt ra các ràng buộc khi cấp phát tài nguyên làm giảm hiệu quả sử dụng tài nguyên của hệ thống.",
+    "corrected": false
+  },
+  "int1336-mc-1.1": {
+    "answer": "A",
+    "explanation": "Các hệ thống mạng máy tính hiện đại (như mô hình OSI hay TCP/IP) được thiết kế và cài đặt theo cấu trúc phân tầng (đa tầng). Cách tiếp cận này giúp chia nhỏ bài toán truyền thông phức tạp thành các tầng độc lập tương đối, dễ chuẩn hóa và bảo trì.",
+    "corrected": false
+  },
+  "int1336-mc-1.3": {
+    "answer": "C",
+    "explanation": "Đơn vị cơ bản đo tốc độ truyền dữ liệu trên đường truyền mạng là bps (bits per second - số bit truyền được trong một giây), cùng các bội số như Kbps, Mbps, Gbps. Bit và Byte là đơn vị dung lượng dữ liệu, còn Hz là đơn vị tần số.",
+    "corrected": false
+  },
+  "int1336-mc-1.6": {
+    "answer": "C",
+    "explanation": "Trong cấu trúc mạng hình sao (Star), mỗi nút mạng đều phải nối trực tiếp một đường cáp riêng về thiết bị trung tâm (Hub/Switch). Do đó mạng hình sao tiêu tốn nhiều cáp hơn so với mạng hình Bus hay Ring.",
+    "corrected": false
+  },
+  "int1336-mc-1.7": {
+    "answer": "B",
+    "explanation": "Trong cấu trúc mạng dạng Bus, tất cả các trạm (nút mạng) cùng kết nối và chia sẻ chung trên một đường truyền vật lý duy nhất (cáp trục chính). Các nút lắng nghe và truy nhập ngẫu nhiên vào đường truyền chung này.",
+    "corrected": false
+  },
+  "int1336-mc-1.10": {
+    "answer": "C",
+    "explanation": "Cáp xoắn đôi không bọc chống nhiễu UTP Cat5e sử dụng chuẩn đầu nối RJ-45 (8 chân 8 tiếp điểm) cho kết nối mạng Ethernet. BNC và RJ-58 dùng cho cáp đồng trục, còn ST là đầu nối cáp quang.",
+    "corrected": false
+  },
+  "int1336-mc-1.11": {
+    "answer": "B",
+    "explanation": "Cáp UTP Cat5 gồm 4 đôi dây đồng xoắn vào nhau (tổng cộng 8 sợi dây). Việc xoắn từng đôi giúp giảm nhiễu xuyên âm (crosstalk) và nhiễu điện từ bên ngoài.",
+    "corrected": false
+  },
+  "int1336-mc-1.15": {
+    "answer": "A",
+    "explanation": "Mạng quảng bá (Broadcast network) có đặc trưng là mọi nút mạng cùng chia sẻ và truy nhập chung trên một kênh/đường truyền vật lý. Khi một nút phát dữ liệu, tất cả các nút khác trên đường truyền đều có thể nhận được gói tin đó.",
+    "corrected": false
+  },
+  "int1336-mc-1.16": {
+    "answer": "A",
+    "explanation": "Quá trình truyền thông trong mạng chuyển mạch kênh (Circuit Switching) gồm 3 giai đoạn tuần tự: thiết lập liên kết (kênh) vật lý dành riêng, truyền dữ liệu trên kênh đó và giải phóng liên kết sau khi kết thúc.",
+    "corrected": false
+  },
+  "int1336-mc-1.18": {
+    "answer": "D",
+    "explanation": "Trong mạng chuyển mạch gói, việc chia thông điệp lớn thành các gói tin nhỏ giúp các nút trung gian có thể truyền theo kiểu ống dẫn (pipelining) — chuyển tiếp gói đầu tiên ngay trong khi gói tiếp theo đang được gửi tới, từ đó làm tăng tốc độ trao đổi thông tin tổng thể trong mạng.",
+    "corrected": false
+  },
+  "int1336-mc-1.20": {
+    "answer": "B",
+    "explanation": "Hình trạng mạng (Topology) mô tả cách bố trí và kết nối vật lý giữa các nút mạng với nhau (như Bus, Star, Ring, Mesh). Giao thức, dịch vụ mạng thuộc về cấu trúc logic/phần mềm, còn phương tiện truyền chỉ là môi trường dẫn tín hiệu.",
+    "corrected": false
+  },
+  "int1336-mc-1.21": {
+    "answer": "A",
+    "explanation": "Internet là mạng máy tính toàn cầu kết nối hàng triệu mạng và thiết bị lại với nhau thông qua bộ giao thức chuẩn TCP/IP. Nhờ bộ giao thức thống nhất này, các mạng không đồng nhất có thể liên kết và trao đổi dữ liệu.",
+    "corrected": false
+  },
+  "int1336-mc-1.23": {
+    "answer": "C",
+    "explanation": "Trong mạng LAN hình sao (Star), mỗi trạm nối với thiết bị trung tâm bằng một nhánh cáp độc lập. Vì vậy khi một trạm hoặc cáp nhánh của trạm đó gặp sự cố, sự cố chỉ ảnh hưởng đến trạm đó mà không làm gián đoạn các trạm còn lại.",
+    "corrected": false
+  },
+  "int1336-mc-1.24": {
+    "answer": "A",
+    "explanation": "Do các trạm trong mạng hình sao kết nối độc lập tới nút trung tâm (Switch/Hub), việc một trạm ngừng hoạt động không làm đứt kênh truyền của các trạm khác nên phần mạng còn lại vẫn hoạt động bình thường.",
+    "corrected": false
+  },
+  "int1336-mc-1.26": {
+    "answer": "B",
+    "explanation": "Khi kết nối trực tiếp hai thiết bị cùng loại như hai máy tính (PC với PC) mà không qua Switch/Hub, về nguyên tắc cần dùng cáp UTP bấm chéo (Crossover) để chân phát (TX) của máy này nối vào chân thu (RX) của máy kia.",
+    "corrected": false
+  },
+  "int1336-mc-1.28": {
+    "answer": "D",
+    "explanation": "Mạng cục bộ LAN (Local Area Network) là mạng có phạm vi địa lý nhỏ, thường giới hạn trong một phòng máy, một tòa nhà cao ốc, một công sở hoặc một khuôn viên trường học.",
+    "corrected": false
+  },
+  "int1336-mc-1.29": {
+    "answer": "B",
+    "explanation": "Theo chuẩn Ethernet 100Base-TX sử dụng cáp xoắn đôi UTP (Cat5 trở lên), chiều dài tối đa của một đoạn cáp kết nối (segment) là 100 mét để đảm bảo tín hiệu không bị suy hao quá mức.",
+    "corrected": false
+  },
+  "int1336-mc-1.30": {
+    "answer": "B",
+    "explanation": "Mạng diện rộng WAN (Wide Area Network) truyền dữ liệu qua khoảng cách địa lý rất lớn và đi qua nhiều đường truyền, môi trường viễn thông khác nhau. Do đó, so với LAN và MAN, WAN thường có tỷ lệ lỗi bit trên đường truyền cao nhất.",
+    "corrected": false
+  },
+  "int1336-mc-1.31": {
+    "answer": "A",
+    "explanation": "Theo tiêu chuẩn Ethernet (như 10Base-T, 100Base-TX, 1000Base-T), độ dài tối đa cho phép đối với một đoạn cáp đồng xoắn đôi UTP là 100 mét (bao gồm cáp trục ngang và dây nhảy).",
+    "corrected": false
+  },
+  "int1336-mc-1.33": {
+    "answer": "D",
+    "explanation": "Theo chuẩn đấu dây truyền thống, để nối trực tiếp hai máy tính với nhau ta dùng cáp UTP bấm chéo (Crossover cable) nhằm hoán đổi cặp dây truyền và cặp dây nhận giữa hai card mạng.",
+    "corrected": false
+  },
+  "int1336-mc-1.35": {
+    "answer": "B",
+    "explanation": "Mô hình tham chiếu OSI được xây dựng làm chuẩn mở chung để các hệ thống máy tính khác nhau về phần cứng và hệ điều hành vẫn có thể giao tiếp được với nhau nếu tuân thủ cùng các chuẩn giao thức tương ứng ở mỗi tầng.",
+    "corrected": false
+  },
+  "int1336-mc-1.36": {
+    "answer": "D",
+    "explanation": "Hai máy tính có thể kết nối mạng với nhau thông qua thiết bị tập trung như Hub hoặc Switch (dùng cáp thẳng), hoặc nối trực tiếp giữa hai card mạng bằng cáp chéo. Vì vậy cả ba phương án đều đúng.",
+    "corrected": false
+  },
+  "int1336-mc-1.37": {
+    "answer": "A",
+    "explanation": "Đổi số thập phân 125 sang nhị phân 8 bit: 125 = 64 + 32 + 16 + 8 + 4 + 1 = 01111101 (tức 2^6 + 2^5 + 2^4 + 2^3 + 2^2 + 2^0).",
+    "corrected": false
+  },
+  "int1336-mc-1.38": {
+    "answer": "A",
+    "explanation": "Đổi số thập phân 164 sang nhị phân 8 bit: 164 = 128 + 32 + 4 = 2^7 + 2^5 + 2^2, tương ứng với chuỗi bit 10100100.",
+    "corrected": false
+  },
+  "int1336-mc-1.39": {
+    "answer": "C",
+    "explanation": "Hub và Repeater hoạt động ở tầng Vật lý (tầng 1 trong mô hình OSI), chỉ thực hiện khuếch đại, tái tạo và phát lại tín hiệu điện/bit ra các cổng mà không xử lý địa chỉ MAC hay IP.",
+    "corrected": false
+  },
+  "int1336-mc-1.40": {
+    "answer": "A",
+    "explanation": "Trong mạng máy tính, môi trường truyền dẫn thông thường và phổ biến nhất là các loại cáp hữu tuyến như cáp xoắn đôi (UTP, STP), cáp đồng trục, cáp điện thoại và cáp quang. Sóng hồng ngoại chỉ dùng cho cự ly rất ngắn theo đường ngắm thẳng.",
+    "corrected": false
+  },
+  "int1336-mc-1.41": {
+    "answer": "D",
+    "explanation": "Một hệ thống mạng máy tính hoàn chỉnh bao gồm các thiết bị đầu cuối và kết nối (máy tính, hub, switch), môi trường/giao tiếp vật lý (card mạng, cáp) và các quy tắc truyền thông (giao thức - protocol).",
+    "corrected": false
+  },
+  "int1336-mc-1.42": {
+    "answer": "C",
+    "explanation": "Đáp án PDF (D) sai vì gói tin (packet) và khung (frame) có độ dài thay đổi tùy theo lượng dữ liệu mang theo. Ngược lại, đặc tính phân biệt của tế bào (cell, như trong công nghệ ATM) là luôn có kích thước cố định (53 byte), nên đáp án đúng phải là C.",
+    "corrected": true
+  },
+  "int1336-mc-1.43": {
+    "answer": "D",
+    "explanation": "Giao thức (Protocol) là tập hợp các quy tắc quy định định dạng, thứ tự và cách thức trao đổi dữ liệu giữa các thực thể mạng. Thiếu giao thức, các máy tính không thể hiểu và giao tiếp được với nhau.",
+    "corrected": false
+  },
+  "int1336-mc-1.45": {
+    "answer": "D",
+    "explanation": "Một mạng LAN có thể triển khai theo các hình trạng (topology) cơ bản như RING, BUS, STAR riêng lẻ hoặc kết hợp nhiều dạng với nhau (mạng lai/phân cấp) tùy theo yêu cầu thiết kế thực tế.",
+    "corrected": false
+  },
+  "int1336-mc-1.46": {
+    "answer": "B",
+    "explanation": "Chia chuỗi 8 bit 11101101 thành hai nhóm 4 bit: 1110 (14) tương ứng chữ E và 1101 (13) tương ứng chữ D trong hệ thập lục phân (Hexa). Vậy giá trị cơ số 16 là ED.",
+    "corrected": false
+  },
+  "int1336-mc-1.47": {
+    "answer": "C",
+    "explanation": "Mạng hình sao (Star) có một thiết bị trung tâm (Hub hoặc Switch) và tất cả các nút mạng khác đều kết nối trực tiếp tới nút trung tâm này theo cấu trúc điểm-điểm.",
+    "corrected": false
+  },
+  "int1336-mc-1.48": {
+    "answer": "C",
+    "explanation": "Cáp xoắn đôi không bọc chống nhiễu UTP (như Cat5/Cat5e/Cat6) được sử dụng phổ biến nhất trong mạng LAN nhờ giá thành rẻ, nhẹ, dễ thi công lắp đặt và đáp ứng tốt tốc độ từ 100 Mbps đến hàng Gbps.",
+    "corrected": false
+  },
+  "int1336-mc-1.49": {
+    "answer": "D",
+    "explanation": "Trong mạng cục bộ LAN, ngoài bộ giao thức phổ biến hiện nay là TCP/IP, các hệ thống mạng trước đây và hiện nay còn có thể sử dụng NetBIOS (mạng Windows) hoặc IPX/SPX (mạng Novell NetWare). Vì vậy tất cả các đáp án trên đều đúng.",
+    "corrected": false
+  },
+  "int1336-mc-1.50": {
+    "answer": "D",
+    "explanation": "Đáp án PDF (A) sai vì Frame Relay là giao thức chuyển mạch gói tầng 2 trên mạng WAN, không phải chuẩn chuyên biệt cho cáp sợi quang. Cả FDDI (Fiber Distributed Data Interface) và SONET (Synchronous Optical Networking) đều là các giao thức/chuẩn hoạt động trên cáp sợi quang, nên đáp án đúng là D.",
+    "corrected": true
+  },
+  "int1336-mc-1.52": {
+    "answer": "B",
+    "explanation": "Xét về mặt vật lý tín hiệu, giải thông (bandwidth, đơn vị Hz) là độ rộng dải tần số mà đường truyền có thể truyền tải được mà không làm suy giảm quá mức tín hiệu.",
+    "corrected": false
+  },
+  "int1336-mc-1.54": {
+    "answer": "C",
+    "explanation": "Độ suy hao (attenuation) là hiện tượng biên độ/cường độ tín hiệu bị yếu dần đi khi lan truyền qua khoảng cách trên môi trường truyền dẫn vật lý.",
+    "corrected": false
+  },
+  "int1336-mc-1.55": {
+    "answer": "D",
+    "explanation": "Nhiễu điện từ (EMI - Electromagnetic Interference) là mức độ tác động của sóng điện từ hoặc nhiễu từ các nguồn bên ngoài làm biến dạng tín hiệu truyền trên dây dẫn.",
+    "corrected": false
+  },
+  "int1336-mc-1.56": {
+    "answer": "A",
+    "explanation": "Truyền dẫn theo dải cơ sở (baseband) truyền trực tiếp tín hiệu số trên đường truyền và dành toàn bộ băng thông đường truyền cho một kênh truyền thông duy nhất tại một thời điểm.",
+    "corrected": false
+  },
+  "int1336-mc-1.57": {
+    "answer": "D",
+    "explanation": "Truyền dẫn theo dải rộng (broadband) sử dụng kỹ thuật điều chế để chia giải thông đường truyền thành nhiều dải tần số khác nhau (FDM), cho phép nhiều kênh truyền thông đồng thời chia sẻ đường truyền.",
+    "corrected": false
+  },
+  "int1336-mc-1.58": {
+    "answer": "B",
+    "explanation": "Thứ tự 7 tầng của mô hình tham chiếu OSI từ tầng 1 đến tầng 7 (từ dưới lên trên) là: Physical, Data Link, Network, Transport, Session, Presentation và Application.",
+    "corrected": false
+  },
+  "int1336-mc-1.59": {
+    "answer": "C",
+    "explanation": "Mô hình TCP/IP chuẩn 4 tầng xếp theo thứ tự từ cao xuống thấp gồm: Application (Ứng dụng), Transport (Giao vận), Internet (Liên mạng) và Network Access (Truy nhập mạng).",
+    "corrected": false
+  },
+  "int1336-mc-1.61": {
+    "answer": "C",
+    "explanation": "Theo thứ tự từ trên xuống dưới (tầng 7 về tầng 1), 7 tầng của mô hình OSI lần lượt là: Ứng dụng (Application), Trình diễn (Presentation), Phiên (Session), Giao vận (Transport), Mạng (Network), Liên kết dữ liệu (Data Link) và Vật lý (Physical).",
+    "corrected": false
+  },
+  "int1336-mc-1.62": {
+    "answer": "A",
+    "explanation": "Tầng Trình diễn (Presentation) chịu trách nhiệm biểu diễn và chuyển đổi định dạng dữ liệu giữa ngôn ngữ/biểu diễn riêng của ứng dụng người dùng và định dạng chuẩn chung trên mạng (bao gồm mã hóa ký tự, nén và mật mã hóa).",
+    "corrected": false
+  },
+  "int1336-mc-1.63": {
+    "answer": "B",
+    "explanation": "Tầng Giao vận (Transport) đảm bảo việc truyền dữ liệu tin cậy giữa các tiến trình đầu cuối thông qua các cơ chế kiểm soát lỗi, phát lại gói hỏng/mất và điều khiển luồng dữ liệu (như trong giao thức TCP).",
+    "corrected": false
+  },
+  "int1336-mc-1.64": {
+    "answer": "A",
+    "explanation": "Chức năng cốt lõi của tầng Mạng (Network) là đánh địa chỉ logic (IP), thực hiện chọn đường (routing) tối ưu qua các mạng liên kết và chuyển tiếp gói tin từ nguồn tới đích.",
+    "corrected": false
+  },
+  "int1336-mc-1.65": {
+    "answer": "A",
+    "explanation": "Tầng Liên kết dữ liệu (Data Link) đóng gói gói tin từ tầng Mạng thành các khung dữ liệu (Frame), gán địa chỉ vật lý (MAC) và kiểm soát lỗi/truy nhập đường truyền giữa hai nút kề nhau.",
+    "corrected": false
+  },
+  "int1336-mc-1.66": {
+    "answer": "A",
+    "explanation": "Tầng Vật lý (Physical) quy định các đặc tính cơ, điện, quang và thủ tục để truyền/nhận chuỗi bit thô qua các phương tiện truyền dẫn vật lý.",
+    "corrected": false
+  },
+  "int1336-mc-1.67": {
+    "answer": "D",
+    "explanation": "Tín hiệu tương tự hoặc số truyền trên đường dây điện thoại vật lý (qua modem) thuộc phạm vi xử lý của tầng Vật lý (tầng 1 trong mô hình OSI).",
+    "corrected": false
+  },
+  "int1336-mc-1.69": {
+    "answer": "A",
+    "explanation": "Mô hình tham chiếu OSI (Open Systems Interconnection) do tổ chức ISO đề xuất chia quá trình truyền thông mạng thành 7 tầng chức năng riêng biệt.",
+    "corrected": false
+  },
+  "int1336-mc-1.70": {
+    "answer": "C",
+    "explanation": "Thứ tự chuẩn của 7 tầng mô hình OSI từ tầng 1 (dưới cùng) lên tầng 7 (trên cùng) là: Vật lý, Liên kết dữ liệu, Mạng, Giao vận, Phiên, Trình diễn và Ứng dụng.",
+    "corrected": false
+  },
+  "int1336-mc-1.71": {
+    "answer": "A",
+    "explanation": "Tầng Ứng dụng (Application - tầng 7) nằm ở lớp trên cùng của mô hình OSI, là nơi tương tác trực tiếp với phần mềm ứng dụng và xác định giao diện giữa người sử dụng với môi trường mạng OSI.",
+    "corrected": false
+  },
+  "int1336-mc-1.72": {
+    "answer": "C",
+    "explanation": "Đáp án PDF (A) sai vì tầng Mạng chỉ định địa chỉ logic và định tuyến gói tin chứ không quản lý phiên giao dịch. Trong mô hình OSI, tầng Phiên (Session) chịu trách nhiệm thiết lập, duy trì, đồng bộ và hủy bỏ các phiên làm việc (\"các giao dịch\") giữa các thực thể đầu cuối, nên đáp án đúng là C.",
+    "corrected": true
+  },
+  "int1336-mc-1.74": {
+    "answer": "C",
+    "explanation": "Đáp án PDF (B) sai vì tầng Mạng đảm nhiệm chọn đường và chuyển tiếp gói tin, không điều khiển hội thoại. Trong mô hình OSI, chức năng điều khiển các cuộc liên lạc/hội thoại (dialog control) và đồng bộ hóa phiên truyền thông thuộc về tầng Phiên (Session), nên đáp án đúng là C.",
+    "corrected": true
+  },
+  "int1336-mc-1.78": {
+    "answer": "A",
+    "explanation": "Trong mô hình mạng Internet (TCP/IP), không có tầng Trình diễn và tầng Phiên riêng biệt; chức năng biểu diễn và mã hóa ký tự (như chuẩn UNICODE) được gộp vào tầng Ứng dụng (Application).",
+    "corrected": false
+  },
+  "int1336-mc-1.79": {
+    "answer": "C",
+    "explanation": "Trong mô hình OSI, tầng Trình diễn (Presentation) quy định khuôn dạng dữ liệu, mã hóa và nén dữ liệu; do đó các định dạng tệp như ảnh JPG thuộc tầng Trình diễn.",
+    "corrected": false
+  },
+  "int1336-mc-1.80": {
+    "answer": "B",
+    "explanation": "Tại ba tầng trên của mô hình OSI (Application, Presentation, Session), đơn vị dữ liệu giao thức (PDU) được gọi chung là Data (dữ liệu), trước khi xuống tầng Transport được chia thành Segment.",
+    "corrected": false
+  },
+  "int1336-mc-1.82": {
+    "answer": "B",
+    "explanation": "Tầng Trình diễn (Presentation) trong mô hình OSI đảm nhiệm việc mã hóa/giải mã dữ liệu (cả mã hóa biểu diễn lẫn mã hóa bảo mật) và nén dữ liệu trước khi truyền đi.",
+    "corrected": false
+  },
+  "int1336-mc-1.83": {
+    "answer": "C",
+    "explanation": "Tầng Vật lý (Physical) là tầng thấp nhất của mô hình OSI, trực tiếp làm việc với các tín hiệu điện, tín hiệu quang hoặc sóng vô tuyến để truyền tải chuỗi bit.",
+    "corrected": false
+  },
+  "int1336-mc-1.84": {
+    "answer": "C",
+    "explanation": "Mô hình TCP/IP kinh điển chia hoạt động truyền thông thành 4 tầng: Truy nhập mạng (Network Access), Liên mạng (Internet), Giao vận (Transport) và Ứng dụng (Application).",
+    "corrected": false
+  },
+  "int1336-mc-1.85": {
+    "answer": "C",
+    "explanation": "Thứ tự 4 tầng của mô hình TCP/IP từ thấp lên cao là: Truy nhập mạng (Network Access), Mạng/Liên mạng (Internet), Giao vận (Transport) và Ứng dụng (Application).",
+    "corrected": false
+  },
+  "int1336-mc-1.86": {
+    "answer": "C",
+    "explanation": "Đơn vị dữ liệu (PDU) tại tầng Liên kết dữ liệu (Data Link) được gọi là Frame (khung dữ liệu), bao gồm phần tiêu đề MAC, dữ liệu tầng trên và phần kiểm tra lỗi (FCS).",
+    "corrected": false
+  },
+  "int1336-mc-1.87": {
+    "answer": "D",
+    "explanation": "Trong mô hình TCP/IP, đơn vị dữ liệu ở tầng Liên mạng (Internet - giao thức IP) thường được gọi là Datagram (hoặc Packet/gói tin IP).",
+    "corrected": false
+  },
+  "int1336-mc-1.88": {
+    "answer": "C",
+    "explanation": "Tầng Ứng dụng là tầng trên cùng giao tiếp trực tiếp với người dùng và phần mềm ứng dụng, cung cấp các giao thức và phương tiện dịch vụ để người dùng truy nhập và khai thác tài nguyên mạng.",
+    "corrected": false
+  },
+  "int1336-mc-1.89": {
+    "answer": "A",
+    "explanation": "FTP là viết tắt của File Transfer Protocol, giao thức tầng ứng dụng dùng để truyền tải tệp tin giữa máy khách và máy chủ qua mạng TCP/IP (thường dùng cổng TCP 20 và 21).",
+    "corrected": false
+  },
+  "int1336-mc-1.90": {
+    "answer": "C",
+    "explanation": "HTTP là viết tắt của HyperText Transfer Protocol (Giao thức truyền tải siêu văn bản), là giao thức nền tảng cho việc trao đổi dữ liệu trên World Wide Web (thường dùng cổng TCP 80).",
+    "corrected": false
+  },
+  "int1336-mc-1.93": {
+    "answer": "D",
+    "explanation": "Nếu hệ thống DNS chỉ đặt tập trung tại một máy chủ duy nhất sẽ dẫn đến điểm lỗi đơn (hỏng là tê liệt toàn mạng), quá tải lưu lượng truy vấn tại một điểm và chi phí bảo trì/cập nhật tập trung rất lớn. Do đó hệ thống DNS thực tế được thiết kế phân tán theo cấu trúc cây phân cấp.",
+    "corrected": false
+  },
+  "int1336-mc-1.100": {
+    "answer": "A",
+    "explanation": "Đơn vị dữ liệu ở tầng Ứng dụng (Application) được gọi là Message (Thông điệp); xuống tầng Giao vận là Segment/Datagram, tầng Mạng là Packet và tầng Liên kết dữ liệu là Frame.",
+    "corrected": false
+  },
+  "int1336-mc-1.101": {
+    "answer": "A",
+    "explanation": "HTTP (Hypertext Transfer Protocol) là giao thức tầng ứng dụng dùng để truyền tải siêu văn bản và giao tiếp giữa trình duyệt (client) và máy chủ Web (server).",
+    "corrected": false
+  },
+  "int1336-mc-1.103": {
+    "answer": "A",
+    "explanation": "HTTP là giao thức yêu cầu/phản hồi (request/response) ở tầng ứng dụng, cung cấp cơ chế để client gửi yêu cầu và nhận dữ liệu tài nguyên từ web server.",
+    "corrected": false
+  },
+  "int1336-mc-1.105": {
+    "answer": "A",
+    "explanation": "Trong bản ghi DNS dạng (Name, Value, Type) với Type = CNAME, Name (cnn.com) là tên bí danh/viết tắt (alias) trỏ tới tên máy chủ chính thức Value (r1.infor.cnn.com).",
+    "corrected": false
+  },
+  "int1336-mc-1.109": {
+    "answer": "B",
+    "explanation": "Web client chính là các trình duyệt web (Web browsers) dùng để gửi yêu cầu HTTP đến server và hiển thị trang web cho người dùng.",
+    "corrected": false
+  },
+  "int1336-mc-1.111": {
+    "answer": "C",
+    "explanation": "HTML (HyperText Markup Language) là ngôn ngữ đánh dấu tiêu chuẩn dùng để thiết kế cấu trúc và định dạng hiển thị các trang web.",
+    "corrected": false
+  },
+  "int1336-mc-1.112": {
+    "answer": "D",
+    "explanation": "Trong HTTP/1.x, phiên bản giao thức luôn được ghi trong dòng đầu thông điệp và các trường tiêu đề (header) đều ở dạng văn bản (ASCII text), còn phần thân (body) có thể là dữ liệu nhị phân nên C sai.",
+    "corrected": false
+  },
+  "int1336-mc-1.115": {
+    "answer": "B",
+    "explanation": "HTTP là giao thức hoạt động ở tầng ứng dụng (Application Layer), trong khi IP thuộc tầng mạng và TCP thuộc tầng giao vận.",
+    "corrected": false
+  },
+  "int1336-mc-1.116": {
+    "answer": "B",
+    "explanation": "World Wide Web (WWW) hoạt động theo mô hình Client/Server giữa trình duyệt và máy chủ Web, còn WinWord, Excel, Photoshop là phần mềm ứng dụng chạy cục bộ.",
+    "corrected": false
+  },
+  "int1336-mc-1.118": {
+    "answer": "C",
+    "explanation": "SMTP (Simple Mail Transfer Protocol) là giao thức chuẩn được sử dụng để truyền tải và chuyển tiếp thư điện tử giữa các mail server.",
+    "corrected": false
+  },
+  "int1336-mc-1.120": {
+    "answer": "D",
+    "explanation": "Theo giáo trình mạng máy tính (Kurose & Ross), Skype sử dụng kiến trúc mạng ngang hàng (P2P), còn Telnet, Email và Web sử dụng mô hình Client/Server.",
+    "corrected": false
+  },
+  "int1336-mc-1.122": {
+    "answer": "C",
+    "explanation": "Các ứng dụng thời gian thực như hội thảo từ xa, điện thoại Internet (VoIP) và streaming media ưu tiên độ trễ thấp nên thường sử dụng giao thức UDP.",
+    "corrected": false
+  },
+  "int1336-mc-1.123": {
+    "answer": "B",
+    "explanation": "Một tiến trình mạng được định danh bởi cặp địa chỉ IP của máy chủ (host) và số hiệu cổng (port number) liên kết với tiến trình đó.",
+    "corrected": false
+  },
+  "int1336-mc-1.127": {
+    "answer": "D",
+    "explanation": "Trong mô hình TCP/IP, tầng giao vận (Transport Layer) gồm hai giao thức chính là TCP và UDP; IP thuộc tầng mạng (Internet Layer).",
+    "corrected": false
+  },
+  "int1336-mc-1.128": {
+    "answer": "B",
+    "explanation": "TCP (Transmission Control Protocol) cung cấp dịch vụ truyền tải dữ liệu tin cậy nhờ cơ chế báo nhận (ACK), truyền lại gói mất, kiểm soát luồng và sắp xếp đúng thứ tự.",
+    "corrected": false
+  },
+  "int1336-mc-1.130": {
+    "answer": "C",
+    "explanation": "Gói tin đầu tiên yêu cầu thiết lập kết nối TCP trong bắt tay ba bước là phân đoạn SYN có cờ SYN = 1 và ACK = 0.",
+    "corrected": false
+  },
+  "int1336-mc-1.131": {
+    "answer": "B",
+    "explanation": "TCP và UDP là hai giao thức hoạt động ở tầng giao vận (Transport - tầng 4) trong mô hình OSI.",
+    "corrected": false
+  },
+  "int1336-mc-1.132": {
+    "answer": "C",
+    "explanation": "Kỹ thuật điều khiển luồng cửa sổ động (cửa sổ trượt) cho phép điều chỉnh kích thước cửa sổ linh hoạt theo khả năng nhận và tình trạng mạng, giúp sử dụng băng thông hiệu quả.",
+    "corrected": false
+  },
+  "int1336-mc-1.133": {
+    "answer": "B",
+    "explanation": "TCP và UDP cùng hoạt động ở tầng giao vận; IP, ARP, RARP thuộc tầng mạng/liên kết còn Telnet, FTP thuộc tầng ứng dụng.",
+    "corrected": false
+  },
+  "int1336-mc-1.134": {
+    "answer": "C",
+    "explanation": "Cả hai giao thức TCP và UDP đều hoạt động ở tầng giao vận (Transport Layer).",
+    "corrected": false
+  },
+  "int1336-mc-1.136": {
+    "answer": "A",
+    "explanation": "Trong mô hình TCP/IP, tầng giao vận (Host-to-Host) hoạt động với giao thức tiêu biểu là TCP (và UDP), còn IP, ICMP, ARP thuộc tầng Internet.",
+    "corrected": false
+  },
+  "int1336-mc-1.137": {
+    "answer": "D",
+    "explanation": "Phần header của UDP segment có độ dài cố định 8 byte (Source Port, Destination Port, Length, Checksum), nên vùng dữ liệu thực sự bắt đầu từ byte thứ 9.",
+    "corrected": false
+  },
+  "int1336-mc-1.140": {
+    "answer": "D",
+    "explanation": "Trong TCP, giá trị trường Acknowledgement Number = 100 cho biết bên gửi gói tin này kỳ vọng nhận được byte dữ liệu tiếp theo có số thứ tự là 100.",
+    "corrected": false
+  },
+  "int1336-mc-1.142": {
+    "answer": "D",
+    "explanation": "Nhờ Sequence Number, ACK, timer truyền lại và bộ đệm nhận, TCP xử lý được cả gói tin bị mất, gói tin trùng lặp và gói tin đến không theo thứ tự.",
+    "corrected": false
+  },
+  "int1336-mc-1.144": {
+    "answer": "D",
+    "explanation": "Header TCP gồm 20 byte cố định cộng thêm phần Options có độ dài thay đổi (0–40 byte), nên vị trí bắt đầu dữ liệu thực sự không cố định nếu không biết giá trị trường Data Offset.",
+    "corrected": false
+  },
+  "int1336-mc-1.147": {
+    "answer": "B",
+    "explanation": "Cờ SYN tiêu tốn 1 số thứ tự, nên sau khi nhận gói SYN với Sequence Number = 100, bên nhận phản hồi gói SYN-ACK có Acknowledgement Number = 100 + 1 = 101.",
+    "corrected": false
+  },
+  "int1336-mc-1.148": {
+    "answer": "C",
+    "explanation": "Khi không có Options, header TCP dài 20 byte và header IP dài 20 byte, nên tổng kích thước IP datagram là 60 + 20 + 20 = 100 byte; tỷ lệ dữ liệu thực sự là 60 / 100 = 60%.",
+    "corrected": false
+  },
+  "int1336-mc-1.149": {
+    "answer": "A",
+    "explanation": "FTP server sử dụng mặc định cổng TCP 21 cho kênh điều khiển (control) và cổng TCP 20 cho kênh truyền dữ liệu (data).",
+    "corrected": false
+  },
+  "int1336-mc-1.150": {
+    "answer": "B",
+    "explanation": "Đáp án A sai vì trong header UDP (8 byte), byte 1 và 2 chứa Source Port (xác định tiến trình gửi), còn byte 3 và 4 mới chứa Destination Port dùng để xác định tiến trình nhận.",
+    "corrected": true
+  },
+  "int1336-mc-1.151": {
+    "answer": "A",
+    "explanation": "Hai giao thức TCP và UDP hoạt động ở tầng giao vận (Transport Layer).",
+    "corrected": false
+  },
+  "int1336-mc-1.152": {
+    "answer": "B",
+    "explanation": "Trong mô hình OSI, giao thức TCP hoạt động ở tầng giao vận (tầng 4).",
+    "corrected": false
+  },
+  "int1336-mc-1.153": {
+    "answer": "C",
+    "explanation": "UDP truyền dữ liệu theo kiểu không kết nối và không tin cậy (best-effort), không có cơ chế xác nhận hay truyền lại để đảm bảo dữ liệu đến đích hoàn chỉnh.",
+    "corrected": false
+  },
+  "int1336-mc-1.155": {
+    "answer": "B",
+    "explanation": "Trường Length trong UDP bao gồm cả 8 byte header và phần dữ liệu, do đó kích thước dữ liệu thực sự là 150 - 8 = 142 byte.",
+    "corrected": false
+  },
+  "int1336-mc-1.156": {
+    "answer": "B",
+    "explanation": "Đáp án D sai vì cổng mặc định của HTTP Web server là 80 (hoặc 443 cho HTTPS); đường dẫn chỉ định :3000 cho thấy server web đang chạy trên cổng tùy chọn, không sử dụng cổng mặc định.",
+    "corrected": true
+  },
+  "int1336-mc-1.157": {
+    "answer": "C",
+    "explanation": "Đáp án A sai vì chỉ cặp IP nguồn - IP đích không đủ phân biệt tiến trình. Theo giáo trình mạng máy tính (Kurose & Ross), một UDP socket được xác định bởi bộ 2 giá trị gồm địa chỉ IP đích và số port đích.",
+    "corrected": true
+  },
+  "int1336-mc-1.158": {
+    "answer": "D",
+    "explanation": "Một kết nối/socket TCP được xác định duy nhất bởi bộ 4 thông số: địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích và số port đích.",
+    "corrected": false
+  },
+  "int1336-mc-1.160": {
+    "answer": "C",
+    "explanation": "Thiết kế và độ phức tạp của giao thức truyền tin cậy (rdt) phụ thuộc trực tiếp vào các đặc tính lỗi của kênh truyền bên dưới (lỗi bit, mất gói, trễ hoặc xáo trộn thứ tự).",
+    "corrected": false
+  },
+  "int1336-mc-1.165": {
+    "answer": "B",
+    "explanation": "Trong kết xuất lệnh route print, cột Interface và dòng host route có Netmask 255.255.255.255 (Gateway 127.0.0.1) cho biết địa chỉ IP của máy X là 172.16.9.12.",
+    "corrected": false
+  },
+  "int1336-mc-1.166": {
+    "answer": "A",
+    "explanation": "Đáp án C sai vì bỏ sót địa chỉ broadcast .63 trong khi vẫn giữ địa chỉ mạng .48. Với prefix /28 (bước nhảy 16), địa chỉ 131.107.2.56 nằm trong mạng con 131.107.2.48/28 gồm toàn bộ dải IP từ 131.107.2.48 đến 131.107.2.63.",
+    "corrected": true
+  },
+  "int1336-mc-1.168": {
+    "answer": "A",
+    "explanation": "Trong đánh địa chỉ IPv4 theo lớp (classful), lớp của địa chỉ IP (A, B, C, D, E) được xác định dựa vào các bit đầu hay giá trị thập phân của octet đầu tiên.",
+    "corrected": false
+  },
+  "int1336-mc-1.173": {
+    "answer": "C",
+    "explanation": "Địa chỉ IPv4 dài 32 bit nên không gian địa chỉ tối đa gồm 2^32 (khoảng 4,3 tỷ) địa chỉ IP.",
+    "corrected": false
+  },
+  "int1336-mc-1.178": {
+    "answer": "D",
+    "explanation": "Cả 192.168.1.2 (lớp C) và 10.20.30.40 (lớp A) đều là địa chỉ unicast hợp lệ (thuộc dải Private IP), còn 255.255.255.254 thuộc lớp E dành riêng không cấp cho host.",
+    "corrected": false
+  },
+  "int1336-mc-1.180": {
+    "answer": "B",
+    "explanation": "Trong mô hình TCP/IP, IP là giao thức chính thuộc tầng mạng (Internet Layer), FTP thuộc tầng ứng dụng, còn ARP thường được xếp vào tầng liên kết/truy cập mạng.",
+    "corrected": false
+  },
+  "int1336-mc-1.182": {
+    "answer": "C",
+    "explanation": "Octet đầu tiên là 203, nằm trong khoảng 192–223 (3 bit đầu là 110), nên 203.162.0.11 thuộc địa chỉ lớp C.",
+    "corrected": false
+  },
+  "int1336-mc-1.184": {
+    "answer": "B",
+    "explanation": "Đáp án A sai (và mâu thuẫn với phần giải thích gốc): giao thức IP là giao thức không liên kết (connectionless), chuyển gói tin độc lập theo cơ chế cố gắng hết sức (best-effort).",
+    "corrected": true
+  },
+  "int1336-mc-1.186": {
+    "answer": "D",
+    "explanation": "Địa chỉ IPv4 lớp B có 2 bit đầu cố định là 10, 14 bit tiếp theo (bit 3–16) làm NetID và 16 bit cuối (bit 17–32) làm HostID.",
+    "corrected": false
+  },
+  "int1336-mc-1.190": {
+    "answer": "B",
+    "explanation": "Đáp án C sai vì SMTP sử dụng giao thức TCP (cổng 25) để truyền email. Dịch vụ/công cụ Ping hoạt động dựa trên các bản tin Echo Request và Echo Reply của giao thức ICMP.",
+    "corrected": true
+  },
+  "int1336-mc-1.195": {
+    "answer": "A",
+    "explanation": "Router là thiết bị mạng hoạt động ở tầng mạng (Network Layer - tầng 3) của mô hình OSI, thực hiện định tuyến gói tin theo địa chỉ IP.",
+    "corrected": false
+  },
+  "int1336-mc-1.197": {
+    "answer": "B",
+    "explanation": "Router có khả năng duy trì bảng định tuyến và trao đổi thông tin về trạng thái kết nối của mạng với các router khác thông qua giao thức định tuyến (như RIP, OSPF).",
+    "corrected": false
+  },
+  "int1336-mc-1.199": {
+    "answer": "C",
+    "explanation": "Router dùng để kết nối nhiều mạng LAN, ngăn chặn gói tin broadcast đi qua (chia tách Broadcast Domain) và định tuyến cho các packet giữa các mạng.",
+    "corrected": false
+  },
+  "int1336-mc-1.201": {
+    "answer": "B",
+    "explanation": "Router hoạt động ở tầng mạng (Layer 3), sử dụng địa chỉ IP đích trong gói tin và bảng định tuyến để chọn đường đi tối ưu và chuyển tiếp gói tin sang mạng kế tiếp. Switch và Bridge hoạt động ở tầng liên kết dữ liệu dựa trên địa chỉ MAC, không định tuyến IP.",
+    "corrected": false
+  },
+  "int1336-mc-1.202": {
+    "answer": "C",
+    "explanation": "Theo cách phân lớp IPv4, địa chỉ lớp A có bit đầu tiên của octet thứ nhất là 0 (dải từ 0 đến 127). Chỉ có phương án C bắt đầu bằng bit 0 (01111010 = 122); A bắt đầu bằng 10 (lớp B), còn B và D bắt đầu bằng 110 (lớp C).",
+    "corrected": false
+  },
+  "int1336-mc-1.204": {
+    "answer": "B",
+    "explanation": "Địa chỉ IPv4 lớp A có octet đầu tiên nằm trong khoảng từ 1 đến 126 (hoặc 0–127), do đó 10.1.1.1 thuộc lớp A. Các địa chỉ 172.29.14.10 và 140.8.8.8 thuộc lớp B (128–191), còn 203.5.6.7 thuộc lớp C (192–223).",
+    "corrected": false
+  },
+  "int1336-mc-1.206": {
+    "answer": "C",
+    "explanation": "Đáp án gốc A chưa đầy đủ nên không chính xác. Router vừa có chức năng kết nối các mạng khác nhau (network với network) ở tầng 3, vừa chặn lưu lượng broadcast tầng 2 tại các cổng nên giúp chia nhỏ broadcast domain; do đó cả A và B đều đúng.",
+    "corrected": true
+  },
+  "int1336-mc-1.207": {
+    "answer": "C",
+    "explanation": "Với subnet mask 255.255.255.240 (/28), 3 octet đầu đều thuộc phần mạng (NetID). Các địa chỉ A, B, D cùng thuộc mạng 203.29.100.96/28 (dải host .97–.110), trong khi C có octet thứ ba là 103 (thuộc mạng 203.29.103.112/28) nên khác mạng.",
+    "corrected": false
+  },
+  "int1336-mc-1.208": {
+    "answer": "B",
+    "explanation": "Địa chỉ 149.x.x.x thuộc lớp B (octet đầu từ 128–191) với mặt nạ mặc định /16 (16 bit NetID, 16 bit HostID). Địa chỉ broadcast của mạng lớp B có toàn bộ 16 bit phần HostID bằng 1, tương ứng dạng x.y.255.255 như 149.6.255.255.",
+    "corrected": false
+  },
+  "int1336-mc-1.211": {
+    "answer": "C",
+    "explanation": "Theo mô hình mạng máy tính, Router thực hiện hai chức năng cốt lõi là chuyển tiếp gói tin (forwarding: đẩy gói tin từ cổng vào đến cổng ra) và định tuyến (routing: chạy các giao thức/giải thuật định tuyến để xây dựng bảng định tuyến).",
+    "corrected": false
+  },
+  "int1336-mc-1.212": {
+    "answer": "C",
+    "explanation": "MTU (Maximum Transmission Unit) quy định kích thước tối đa của gói dữ liệu tầng mạng (IP datagram) có thể đóng gói vào một frame để truyền qua liên kết mạng mà không cần phân mảnh. Do đó với MTU = 1500 bytes, gói dữ liệu lớn nhất truyền qua được là 1500 bytes.",
+    "corrected": false
+  },
+  "int1336-mc-1.214": {
+    "answer": "C",
+    "explanation": "Địa chỉ IPv6 có độ dài 128 bit (16 byte), được viết dưới dạng 8 nhóm số hệ thập lục phân phân cách bởi dấu hai chấm, lớn hơn nhiều so với 32 bit của IPv4.",
+    "corrected": false
+  },
+  "int1336-mc-1.216": {
+    "answer": "A",
+    "explanation": "Địa chỉ IPv6 chuẩn gồm 8 nhóm, mỗi nhóm 4 chữ số hex (16 bit, tổng 128 bit) và chỉ được dùng tối đa một cụm '::'. Phương án A có đúng 8 nhóm hợp lệ; B chỉ có 7 nhóm, C có 9 nhóm và D dùng '::' hai lần nên đều sai.",
+    "corrected": false
+  },
+  "int1336-mc-1.217": {
+    "answer": "C",
+    "explanation": "Quy tắc rút gọn IPv6 cho phép bỏ các số 0 đứng đầu mỗi nhóm (tạo ra dạng A) và thay thế một chuỗi các nhóm toàn 0 liên tiếp bằng ký hiệu '::' (tạo ra dạng B). Vì vậy cả hai biểu diễn A và B đều đúng.",
+    "corrected": false
+  },
+  "int1336-mc-1.218": {
+    "answer": "C",
+    "explanation": "Đơn vị dữ liệu (PDU) tại tầng Liên kết dữ liệu (Data Link) được gọi là Frame (khung dữ liệu). Tầng vật lý truyền bit, tầng mạng dùng packet/datagram và tầng giao vận dùng segment.",
+    "corrected": false
+  },
+  "int1336-mc-1.222": {
+    "answer": "B",
+    "explanation": "Đáp án gốc C (Vòng/RING) là sai vì mạng Ring sử dụng cơ chế truyền thẻ bài (Token Ring), không dùng CSMA/CD. CSMA/CD là phương pháp truy nhập ngẫu nhiên của Ethernet truyền thống dùng trên cấu trúc mạng hình tuyến (BUS) dùng chung đường truyền.",
+    "corrected": true
+  },
+  "int1336-mc-1.225": {
+    "answer": "C",
+    "explanation": "Router hoạt động ở tầng mạng (Layer 3) và mặc định không chuyển tiếp các gói tin broadcast tầng 2 ra các mạng khác, giúp kết nối các mạng và phân tách miền quảng bá (broadcast domain). Hub, Bridge và Switch truyền broadcast trong cùng một broadcast domain.",
+    "corrected": false
+  },
+  "int1336-mc-1.227": {
+    "answer": "B",
+    "explanation": "Theo phân loại các giao thức đa truy nhập đường truyền, CSMA/CD thuộc nhóm truy cập ngẫu nhiên (random access), trong đó các nút chủ động phát khi thấy kênh rảnh và xử lý khi xảy ra xung đột.",
+    "corrected": false
+  },
+  "int1336-mc-1.230": {
+    "answer": "C",
+    "explanation": "Địa chỉ MAC gồm 6 byte viết ở hệ thập lục phân (hex, chỉ dùng các ký tự 0–9 và A–F). Chuỗi 00-4G-43-26-36-0D chứa ký tự 'G' không hợp lệ trong hệ hex nên là địa chỉ sai.",
+    "corrected": false
+  },
+  "int1336-mc-1.232": {
+    "answer": "C",
+    "explanation": "Khi máy A và Z nằm trên hai subnet khác nhau và A gửi ARP request tìm MAC của Z, router đóng vai trò Proxy ARP (bật mặc định trên nhiều router như Cisco) sẽ trả lời bằng chính địa chỉ MAC của cổng router để nhận gói tin và định tuyến hộ sang mạng của Z.",
+    "corrected": false
+  },
+  "int1336-mc-1.233": {
+    "answer": "C",
+    "explanation": "ARP Request là gói tin broadcast tầng 2 nên mọi máy trong cùng mạng LAN đều nhận được, nhưng chỉ máy B có địa chỉ IP khớp với IP được hỏi mới gửi ARP Reply chứa địa chỉ MAC của mình về cho A.",
+    "corrected": false
+  },
+  "int1336-mc-1.235": {
+    "answer": "A",
+    "explanation": "Đáp án gốc D là sai vì 'Mã hoá các bit thành các tín hiệu vật lý' (B) là chức năng của tầng Vật lý (Physical), không phải tầng Liên kết dữ liệu. Tầng Liên kết dữ liệu thực hiện đóng gói gói tin tầng mạng vào các Frame (A).",
+    "corrected": true
+  },
+  "int1336-mc-1.236": {
+    "answer": "D",
+    "explanation": "Chuỗi nhận được 1000101010001 có tổng cộng 5 bit 1 (số lẻ), thỏa mãn điều kiện kiểm tra chẵn lẻ (odd parity) nên bộ kiểm tra không phát hiện thấy lỗi. Tuy nhiên, bit parity đơn không phát hiện được trường hợp có số chẵn bit bị lỗi (2, 4,... bit) và không thể sửa lỗi, nên không xác định được lỗi.",
+    "corrected": false
+  },
+  "int1336-mc-1.239": {
+    "answer": "C",
+    "explanation": "Switch (bộ chuyển mạch Layer 2) học và sử dụng bảng địa chỉ MAC (địa chỉ vật lý) để chuyển tiếp frame giữa các cổng, hoạt động tại tầng Data Link của mô hình OSI.",
+    "corrected": false
+  },
+  "int1336-mc-1.240": {
+    "answer": "B",
+    "explanation": "Khi hai trạm truyền đồng thời gây xung đột (collision) trên đường truyền dùng chung, tín hiệu điện bị chồng lấn làm dữ liệu trong frame bị phá hỏng và không thể giải mã đúng.",
+    "corrected": false
+  },
+  "int1336-mc-1.241": {
+    "answer": "B",
+    "explanation": "Công nghệ mạng cục bộ Ethernet (chuẩn IEEE 802.3) sử dụng phương pháp truy nhập đường truyền CSMA/CD, trong khi Token Ring và FDDI sử dụng cơ chế truyền thẻ bài (token passing).",
+    "corrected": false
+  },
+  "int1336-mc-1.243": {
+    "answer": "C",
+    "explanation": "Switch chia nhỏ mạng thành các miền xung đột (collision domain) riêng biệt trên từng cổng, nhờ đó cô lập lưu lượng và hạn chế tối đa sự đụng độ gói tin so với Hub hay Repeater.",
+    "corrected": false
+  },
+  "int1336-mc-1.244": {
+    "answer": "C",
+    "explanation": "Chuỗi '00-08-ac-41-5d-9f' gồm 6 cặp ký tự thập lục phân (48 bit) phân cách bằng dấu gạch nối, đúng định dạng chuẩn của một địa chỉ vật lý MAC.",
+    "corrected": false
+  },
+  "int1336-mc-1.246": {
+    "answer": "A",
+    "explanation": "Đặt gói tin tầng mạng vào các Frame (framing) là dịch vụ đặc trưng của tầng Liên kết dữ liệu; định tuyến thuộc tầng Mạng, mã hóa bit thành tín hiệu thuộc tầng Vật lý và truyền tin cậy đầu-cuối thuộc tầng Giao vận.",
+    "corrected": false
+  },
+  "int1336-mc-1.247": {
+    "answer": "B",
+    "explanation": "Để kết nối 2 phân đoạn LAN (2 mạng khác nhau) qua một máy tính đóng vai trò Router, máy tính đó cần tối thiểu 2 card mạng (NIC), mỗi card nối vào một LAN segment tương ứng.",
+    "corrected": false
+  },
+  "int1336-mc-1.251": {
+    "answer": "D",
+    "explanation": "Công nghệ chuyển mạch tế bào ATM hoạt động trên đường truyền tốc độ cao, phổ biến với các mức chuẩn từ OC-3 (155 Mbps) đến OC-12 (622 Mbps).",
+    "corrected": false
+  },
+  "int1336-mc-1.252": {
+    "answer": "A",
+    "explanation": "Kiến trúc IEEE 802 chia tầng Liên kết dữ liệu (Layer 2) thành hai tầng con là LLC (Logical Link Control - IEEE 802.2) ở phía trên và MAC (Media Access Control) ở phía dưới.",
+    "corrected": false
+  },
+  "int1336-mc-1.254": {
+    "answer": "C",
+    "explanation": "Trong quy ước đặt tên Ethernet, con số đứng đầu '1000' biểu thị tốc độ truyền dữ liệu là 1000 Mbps (tương đương 1 Gbps - Gigabit Ethernet).",
+    "corrected": false
+  },
+  "int1336-mc-1.255": {
+    "answer": "B",
+    "explanation": "Kỹ thuật mạng LAN Fast Ethernet (chuẩn IEEE 802.3u) có tốc độ truyền dữ liệu cơ bản là 100 Mbps, nhanh gấp 10 lần Ethernet truyền thống (10 Mbps).",
+    "corrected": false
+  },
+  "int1336-mc-1.257": {
+    "answer": "C",
+    "explanation": "Chuẩn mạng không dây WLAN IEEE 802.11g hoạt động ở băng tần 2,4 GHz với tốc độ tối đa 54 Mbps (tương thích ngược với 802.11b).",
+    "corrected": false
+  },
+  "int1336-mc-1.260": {
+    "answer": "B",
+    "explanation": "Trình điều khiển (device driver) là phần mềm hệ thống đóng vai trò cầu nối giúp hệ điều hành giao tiếp và điều khiển các thiết bị phần cứng như card mạng.",
+    "corrected": false
+  },
+  "int1336-mc-1.261": {
+    "answer": "A",
+    "explanation": "Đáp án gốc D là sai vì NetBEUI không hỗ trợ định tuyến (non-routable), chỉ dùng trong mạng LAN nhỏ, và DLC cũng là giao thức tầng liên kết không định tuyến được qua WAN. Chỉ có TCP/IP hỗ trợ định tuyến tầng mạng nên được sử dụng trong mô hình mạng WAN.",
+    "corrected": true
+  },
+  "int1336-mc-1.262": {
+    "answer": "D",
+    "explanation": "Cả ba bộ giao thức TCP/IP, IPX/SPX (của Novell NetWare) và NetBEUI (của Microsoft) đều là các giao thức được sử dụng trong mô hình mạng cục bộ (LAN).",
+    "corrected": false
+  },
+  "int1336-mc-1.263": {
+    "answer": "B",
+    "explanation": "Mạng máy tính cho phép nhiều người cùng sử dụng và các tài nguyên bị phân tán về mặt vật lý qua môi trường truyền dẫn chia sẻ, làm tăng nguy cơ truy cập trái phép hoặc nghe lén nên cần bảo vệ tài nguyên thông tin.",
+    "corrected": false
+  },
+  "int1336-mc-1.264": {
+    "answer": "B",
+    "explanation": "An toàn mạng bao hàm việc bảo vệ toàn diện mọi tài nguyên của mạng (gồm cả phần cứng, phần mềm, dữ liệu và dịch vụ) trước các truy cập hoặc phá hoại trái phép.",
+    "corrected": false
+  },
+  "int1336-mc-1.265": {
+    "answer": "C",
+    "explanation": "Vi phạm an toàn thông tin là các hành vi trái phép làm nội dung thông tin và luồng thông tin bị xâm phạm hoặc thay đổi (nghe trộm, sửa đổi, giả mạo hay chặn dòng thông tin).",
+    "corrected": false
+  },
+  "int1336-mc-1.266": {
+    "answer": "A",
+    "explanation": "Mã hóa (mật mã) là quá trình biến đổi thông tin từ bản rõ (plaintext) sang dạng mã hóa (ciphertext) nhằm ngăn người không có khóa đọc được nội dung.",
+    "corrected": false
+  },
+  "int1336-mc-1.267": {
+    "answer": "A",
+    "explanation": "Tường lửa (Firewall) là hệ thống kiểm soát lưu lượng mạng dựa trên các quy tắc bảo mật nhằm ngăn chặn các kết nối và đột nhập bất hợp pháp từ bên ngoài vào hệ thống.",
+    "corrected": false
+  },
+  "int1336-mc-1.268": {
+    "answer": "A",
+    "explanation": "Bộ lọc gói tin (packet filter) có thể kiểm tra cờ TCP (như chặn các gói SYN đến có cờ ACK=0) để chỉ cho phép các máy bên trong chủ động khởi tạo kết nối TCP ra bên ngoài và chặn kết nối khởi tạo từ ngoài vào; bộ lọc gói đơn thuần không đảm bảo ngăn mọi cuộc tấn công qua FTP.",
+    "corrected": false
+  },
+  "int1336-mc-1.269": {
+    "answer": "B",
+    "explanation": "Chứng thực (Authentication) là cơ chế giúp bên gửi và bên nhận xác minh và nhận ra đúng danh tính của nhau trước khi trao đổi thông tin.",
+    "corrected": false
+  },
+  "int1336-mc-1.270": {
+    "answer": "C",
+    "explanation": "Sự toàn vẹn thông điệp (Message Integrity) đảm bảo dữ liệu mà bên nhận thu được chính xác như dữ liệu bên gửi đã truyền đi, không bị sửa đổi hay giả mạo trên đường truyền.",
+    "corrected": false
+  },
+  "int1336-mc-1.271": {
+    "answer": "A",
+    "explanation": "DES (Data Encryption Standard) là thuật toán mã hóa khối sử dụng chung một khóa bí mật (khóa 56 bit thực dùng trong khối 64 bit) cho cả mã hóa và giải mã, thuộc loại mã hóa khóa đối xứng.",
+    "corrected": false
+  },
+  "int1336-mc-1.272": {
+    "answer": "B",
+    "explanation": "RSA là thuật toán mật mã hóa khóa công khai (bất đối xứng), sử dụng một cặp khóa gồm khóa công khai (public key) và khóa bí mật (private key) khác nhau để mã hóa/giải mã hoặc ký số.",
+    "corrected": false
+  },
+  "int1336-mc-1.273": {
+    "answer": "B",
+    "explanation": "Lệnh `ipconfig` trên Windows dùng để hiển thị trạng thái cấu hình giao thức TCP/IP hiện tại của các card mạng trên máy tính như địa chỉ IP, Subnet Mask và Default Gateway.",
+    "corrected": false
+  },
+  "int1336-mc-1.274": {
+    "answer": "A",
+    "explanation": "Lệnh `tracert` trên Windows dùng để dò và hiển thị đường đi (danh sách các router/hop trung gian) mà gói tin đi qua từ máy nguồn đến đích.",
+    "corrected": false
+  },
+  "int1336-mc-1.275": {
+    "answer": "D",
+    "explanation": "Lệnh `netstat` được dùng để liệt kê các kết nối mạng đang hoạt động (vào/ra), các cổng đang lắng nghe (LISTENING) và trạng thái kết nối TCP/UDP trên máy tính.",
+    "corrected": false
+  },
+  "int1336-mc-1.276": {
+    "answer": "B",
+    "explanation": "Khi kết nối từ xa bằng lệnh `telnet <ip/host> <port>`, tham số `ip` hoặc `host` chỉ định địa chỉ IP hoặc tên miền của thiết bị đích (đầu cuối cần kết nối tới) và `port` là cổng dịch vụ giao tiếp với thiết bị đó.",
+    "corrected": false
+  },
+  "int1336-mc-1.277": {
+    "answer": "C",
+    "explanation": "Wireshark là phần mềm bắt và phân tích gói tin mạng (packet sniffer/analyzer) ở mức chi tiết các tầng giao thức, phục vụ chẩn đoán và xử lý sự cố mạng.",
+    "corrected": false
+  },
+  "int1336-mc-1.278": {
+    "answer": "A",
+    "explanation": "Kết quả gồm các dòng 'Reply from ... bytes=32 time=...ms TTL=...' cùng thống kê Sent/Received/Lost và thời gian RTT là đầu ra đặc trưng của lệnh `ping` trên Windows.",
+    "corrected": false
+  },
+  "int1336-mc-1.279": {
+    "answer": "C",
+    "explanation": "Bảng hiển thị các cột Proto, Local Address, Foreign Address và State (như LISTENING) là kết quả đặc trưng khi thực thi lệnh `netstat`.",
+    "corrected": false
+  },
+  "int1336-mc-1.280": {
+    "answer": "D",
+    "explanation": "Hình ảnh hiển thị cây giải mã chi tiết từng tầng của gói tin (Frame, Ethernet II, Internet Protocol, UDP, NetBIOS Datagram Service) là giao diện đặc trưng của công cụ phân tích gói tin Wireshark.",
+    "corrected": false
+  },
+  "int1336-mc-1.281": {
+    "answer": "C",
+    "explanation": "Kết quả liệt kê từng chặng (hop 1, 2, 3) kèm 3 giá trị thời gian trễ (ms) và tên/IP của các router trung gian đến serverX là đầu ra đặc trưng của lệnh `tracert`.",
+    "corrected": false
+  },
+  "int1336-mc-1.282": {
+    "answer": "B",
+    "explanation": "Trên hệ điều hành Windows, lệnh `ipconfig` trong Command Prompt dùng để kiểm tra và hiển thị địa chỉ IP cùng thông số mạng của máy tính.",
+    "corrected": false
+  },
+  "int1336-mc-1.283": {
+    "answer": "B",
+    "explanation": "Lệnh `ping` gửi các gói tin ICMP Echo Request đến máy đích và chờ ICMP Echo Reply nhằm kiểm tra khả năng kết nối thông suốt (liên thông) và độ trễ giữa các máy trong mạng.",
+    "corrected": false
+  },
+  "int1336-mc-1.284": {
+    "answer": "D",
+    "explanation": "Đáp án gốc A (Nslookup) là sai vì `nslookup` dùng để tra cứu phân giải tên miền DNS, không dùng để dò đường đi gói tin. Trên Windows, lệnh dùng để xác định đường truyền (các chặng router đi qua) là `tracert` (D).",
+    "corrected": true
+  },
+  "int1336-mc-1.285": {
+    "answer": "C",
+    "explanation": "`ping` là tiện ích cơ bản trong bộ giao thức TCP/IP dùng giao thức ICMP để kiểm tra tình trạng kết nối mạng giữa máy nguồn và máy đích.",
+    "corrected": false
+  },
+  "int1336-mc-1.286": {
+    "answer": "D",
+    "explanation": "Các kết nối ADSL đều có thể triển khai theo các mô hình đóng gói chuẩn gồm PPPoA (PPP over ATM), PPPoE (PPP over Ethernet theo RFC 2516) và IP over ATM (RFC 1483R), nên tất cả đều đúng.",
+    "corrected": false
+  },
+  "int1336-mc-1.287": {
+    "answer": "A",
+    "explanation": "ADSL là viết tắt của Asymmetric Digital Subscriber Line (đường dây thuê bao số bất đối xứng/không đối xứng), với tốc độ tải xuống (downstream) lớn hơn tốc độ tải lên (upstream).",
+    "corrected": false
+  },
+  "int1336-mc-1.288": {
+    "answer": "B",
+    "explanation": "Đáp án gốc A là sai vì việc tra cứu tài liệu hướng dẫn không thể khôi phục lại mật khẩu nếu mật khẩu đã bị thay đổi trước đó. Để khôi phục về mật khẩu và cấu hình mặc định trên ADSL Router, cần cấp điện cho thiết bị và nhấn giữ nút Reset trong khoảng thời gian quy định.",
+    "corrected": true
+  },
+  "int1336-mc-1.289": {
+    "answer": "C",
+    "explanation": "Khi cấu hình ADSL Router kết nối Internet cho mạng nội bộ, cần thiết lập cả thông số kết nối WAN/LAN cơ bản (VCI/VPI, địa chỉ IP LAN, tài khoản user/password từ ISP) và cấu hình dịch vụ cấp phát IP động (DHCP Service) cho các máy trong LAN.",
+    "corrected": false
+  },
+  "int1336-mc-1.290": {
+    "answer": "A",
+    "explanation": "Trong mạng có cấu trúc hình sao (Star), tất cả các máy tính trạm đều kết nối về một thiết bị tập trung ở trung tâm là Switch hoặc Hub.",
+    "corrected": false
+  },
+  "int1336-mc-1.291": {
+    "answer": "B",
+    "explanation": "Chương trình Traceroute truyền thống gửi đi các gói tin UDP với giá trị TTL tăng dần và nhận về thông báo lỗi ICMP Time Exceeded (từ các router trung gian) hoặc ICMP Port Unreachable (từ máy đích).",
+    "corrected": false
+  },
+  "int1336-mc-1.292": {
+    "answer": "B",
+    "explanation": "Bridge hoạt động ở tầng Liên kết dữ liệu, kết nối hai phân đoạn LAN và học địa chỉ MAC để lọc lưu lượng: chỉ chuyển tiếp các frame có địa chỉ đích nằm ở phân đoạn LAN khác sang bên kia.",
+    "corrected": false
+  },
+  "int1336-mc-1.294": {
+    "answer": "B",
+    "explanation": "Trong trình khách dòng lệnh `ftp` của Windows, tiền tố dấu chấm than `!` cho phép thực thi lệnh cục bộ trên máy client mà không cần thoát khỏi phiên FTP; do đó `!md test` sẽ tạo thư mục Test trên máy cục bộ.",
+    "corrected": false
+  },
+  "int1336-mc-1.295": {
+    "answer": "B",
+    "explanation": "Đáp án gốc D là sai vì mã trạng thái 401 Authorization Required (A) dùng cho xác thực HTTP, không phải cơ chế Web cache. Cơ chế cài đặt Web cache dựa trên Conditional GET sử dụng các tiêu đề 'Last-Modified' và 'If-Modified-Since' (B) để kiểm tra dữ liệu lưu trữ còn mới hay không.",
+    "corrected": true
+  },
+  "int1336-mc-1.296": {
+    "answer": "A",
+    "explanation": "Để kết nối hai thiết bị khác loại (như card mạng máy tính với Hub hoặc Switch), ta dùng cáp thẳng (straight-through), tức là bấm thứ tự các sợi dây ở hai đầu cáp giống nhau theo cùng một chuẩn (cùng T568A hoặc cùng T568B).",
+    "corrected": false
+  }
+}
