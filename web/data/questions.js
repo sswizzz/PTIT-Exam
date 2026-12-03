@@ -1,5 +1,5 @@
 window.EXAM_DATA = {
-  "generatedAt": "2026-12-01T09:20:12.576457+00:00",
+  "generatedAt": "2026-12-03T06:15:43.362537+00:00",
   "banks": [
     {
       "id": "hdh",
@@ -437,7 +437,7 @@ window.EXAM_DATA = {
             "D": "Quản lý mạng"
           },
           "answer": "C",
-          "explanation": "Thành phần này được gọi bằng nhiều tên khác nhau như bộ dịch lệnh (command\nintepreter), vỏ (shell). Thực chất đây là giao diện giữa ngưòi dùng với hệ điều hành (cần phân\nbiệt với các lời gọi hệ thống - system calls - là giao diện giữa các chương trình và hệ điều\nhành).\nNHÂN CỦA HỆ ĐIỀU HÀNH",
+          "explanation": "Thành phần này được gọi bằng nhiều tên khác nhau như bộ dịch lệnh (command\nintepreter), vỏ (shell). Thực chất đây là giao diện giữa ngưòi dùng với hệ điều hành (cần phân\nbiệt với các lời gọi hệ thống - system calls - là giao diện giữa các chương trình và hệ điều\nhành).",
           "images": [],
           "page": 8,
           "answerSource": "official"
@@ -491,7 +491,7 @@ window.EXAM_DATA = {
             "D": "Không phải các đáp án trên"
           },
           "answer": "C",
-          "explanation": "* Module chương trình tải (Loader): Chức năng là đưa một chương trình vào bộ nhớ trong bắt\nđầu từ địa chỉ nào đó để sau đó cho phép chương trình đã được tải nhận điều khiển để chạy\nhoặc không.\n* Module chương trình dẫn dắt (Monitor): Chức năng là lựa chọn các bước làm việc cho hệ\nthống\n* Module chương trình lập dịch (Scheduler): Chức năng chọn chương trình tiếp theo để chạy.\nMột số kiểu cấu trúc hệ điều hành",
+          "explanation": "* Module chương trình tải (Loader): Chức năng là đưa một chương trình vào bộ nhớ trong bắt\nđầu từ địa chỉ nào đó để sau đó cho phép chương trình đã được tải nhận điều khiển để chạy\nhoặc không.\n* Module chương trình dẫn dắt (Monitor): Chức năng là lựa chọn các bước làm việc cho hệ\nthống\n* Module chương trình lập dịch (Scheduler): Chức năng chọn chương trình tiếp theo để chạy.",
           "images": [],
           "page": 8,
           "answerSource": "official"
@@ -527,7 +527,7 @@ window.EXAM_DATA = {
             "D": "Không có đáp án đúng"
           },
           "answer": "A",
-          "explanation": "B là của cấu trúc phân lớp, C là của cấu trúc vi phân\nMột số hệ điều hành cụ thể",
+          "explanation": "B là của cấu trúc phân lớp, C là của cấu trúc vi phân",
           "images": [],
           "page": 9,
           "answerSource": "official"
@@ -726,7 +726,9 @@ window.EXAM_DATA = {
           },
           "answer": "C",
           "explanation": "Hệ điều hành Linux (hệ tệp EXT) phân biệt chữ hoa và chữ thường trong tên file; ngược lại MS-DOS và Windows FAT/NTFS không phân biệt hoa thường, còn NTFS vẫn cho phép dùng khoảng trắng.",
-          "images": [],
+          "images": [
+            "assets/images/hdh_p12_1.jpg"
+          ],
           "page": 11,
           "answerSource": "official"
         },
@@ -797,9 +799,7 @@ window.EXAM_DATA = {
           },
           "answer": "A",
           "explanation": "Hệ thống quản lý file gồm hai tầng chính là hệ thống truy nhập logic và hệ thống truy nhập vật lý; hệ thống điều khiển ổ đĩa (trình điều khiển thiết bị/I/O control) thuộc tầng giao tiếp phần cứng bên dưới chứ không nằm trong hệ thống quản lý file.",
-          "images": [
-            "assets/images/hdh_p12_1.jpg"
-          ],
+          "images": [],
           "page": 12,
           "answerSource": "official"
         },
@@ -864,8 +864,8 @@ window.EXAM_DATA = {
           "subsection": "4.3. CÁC THAO TÁC VỚI FILE",
           "question": "Truy cập dựa trên chỉ số là:",
           "options": {
-            "A": "Phương pháp cho phép truy cập tới bản ghi trong file không theo số thứ tự hoặc vị trí của",
-            "B": "ản ghi trong file mà theo một khoá ứng với bản ghi đó B, Phương pháp trong đó thông tin chứa trong file được đọc hoặc ghi lần lượt từ đầu file",
+            "A": "Phương pháp cho phép truy cập tới bản ghi trong file không theo số thứ tự hoặc vị trí của bản ghi trong file mà theo một khoá ứng với bản ghi đó",
+            "B": "Phương pháp trong đó thông tin chứa trong file được đọc hoặc ghi lần lượt từ đầu file",
             "C": "Phương pháp mà file được xem như gồm các khối hay các bản ghi được đánh số (khối có thể chỉ gồm 1 byte). Việc đọc ghi các khối được tiến hành theo thứ tự tùy ý",
             "D": "Phương pháp truy cập rất quan trọng đối với những ứng dụng sử dụng file có kích thước lớn như ứng dụng cơ sở dữ liệu."
           },
@@ -1141,7 +1141,9 @@ window.EXAM_DATA = {
           },
           "answer": "A",
           "explanation": "Sector là đơn vị nhỏ nhất do trình điều khiển cho phép đọc hoặc ghi với kích cỡ\ntrung bình là 512B khác với Cluster được coi là đơn vị nhỏ nhất mà hệ điều hành cấp phát\ncho file với kích cỡ 2KB-32KB. Còn Track thì khác hoàn toàn rồi",
-          "images": [],
+          "images": [
+            "assets/images/hdh_p18_1.jpg"
+          ],
           "page": 17,
           "answerSource": "official"
         },
@@ -1177,9 +1179,7 @@ window.EXAM_DATA = {
           },
           "answer": "B",
           "explanation": "Việc cấp phát các khối liên tiếp cho 1 File theo thứ tự lần lượt từ 1 tới hết giúp\ncho ta chỉ việc duyệt lần lượt từng khối nhớ trong đĩa nên giúp ích cho việc truy cập trực tiếp\nmà không cần thông qua File FAT nữa. Còn với 3 đáp án còn lại thì cấp phát khối liên tiếp\nhoàn toàn không có khả năng đáp ứng do tính liên tiếp cố hữu không linh hoạt của chúng",
-          "images": [
-            "assets/images/hdh_p18_1.jpg"
-          ],
+          "images": [],
           "page": 18,
           "answerSource": "official"
         },
@@ -1630,7 +1630,9 @@ window.EXAM_DATA = {
           },
           "answer": "B",
           "explanation": "Ngày tạo file",
-          "images": [],
+          "images": [
+            "assets/images/hdh_p25_1.png"
+          ],
           "page": 24,
           "answerSource": "official"
         },
@@ -1666,9 +1668,7 @@ window.EXAM_DATA = {
           },
           "answer": "B",
           "explanation": "Giáo trình hệ điều hành",
-          "images": [
-            "assets/images/hdh_p25_1.png"
-          ],
+          "images": [],
           "page": 25,
           "answerSource": "official"
         },
@@ -1922,7 +1922,9 @@ window.EXAM_DATA = {
           },
           "answer": "C",
           "explanation": "Tại vị trí byte 0 (độ dài 3 byte) trong Boot sector là lệnh Jump, chỉ thị cho CPU nhảy qua vùng thông tin cấu trúc đĩa để thực thi đoạn mã mồi của hệ điều hành nếu đây là đĩa khởi động.",
-          "images": [],
+          "images": [
+            "assets/images/hdh_p31_1.png"
+          ],
           "page": 30,
           "answerSource": "official"
         },
@@ -1958,9 +1960,7 @@ window.EXAM_DATA = {
           },
           "answer": "C",
           "explanation": "Bằng 0 nếu cluster trống, chưa cấp phát cho file nào",
-          "images": [
-            "assets/images/hdh_p31_1.png"
-          ],
+          "images": [],
           "page": 31,
           "answerSource": "official"
         },
@@ -2006,7 +2006,7 @@ window.EXAM_DATA = {
           "id": "hdh-111",
           "number": "Câu 1",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.2. MỘT SỐ CÁCH TỔ CHỨC CHƯƠNG TRÌNH",
+          "subsection": "3.1.1. Vấn đề gán địa chỉ",
           "question": "Các công việc liên quan tới quản lí bộ nhớ báo gồm:",
           "options": {
             "A": "Quản lí bộ nhớ trống và ngăn chặn việc truy cập trái phép tới các vùng bộ nhớ",
@@ -2024,7 +2024,7 @@ window.EXAM_DATA = {
           "id": "hdh-112",
           "number": "Câu 2",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.2. MỘT SỐ CÁCH TỔ CHỨC CHƯƠNG TRÌNH",
+          "subsection": "3.1.1. Vấn đề gán địa chỉ",
           "question": "Chương trình máy tính được viết ở đâu?",
           "options": {
             "A": "Được viết trực tiếp trên ngôn ngữ máy",
@@ -2042,7 +2042,7 @@ window.EXAM_DATA = {
           "id": "hdh-113",
           "number": "Câu 3",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.2. MỘT SỐ CÁCH TỔ CHỨC CHƯƠNG TRÌNH",
+          "subsection": "3.1.1. Vấn đề gán địa chỉ",
           "question": "Tại sao khi viết chương trình, lập trình viên chưa biết và chưa thể gán địa chỉ cho\ncác lệnh cũng như dữ liệu?",
           "options": {
             "A": "Vì vị trí mà chương trình sẽ được tải vào trong bộ nhớ là có thể thay đổi và thường không biết trước.",
@@ -2060,7 +2060,7 @@ window.EXAM_DATA = {
           "id": "hdh-114",
           "number": "Câu 4",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.2. MỘT SỐ CÁCH TỔ CHỨC CHƯƠNG TRÌNH",
+          "subsection": "3.1.2. Địa chỉ logic và địa chỉ vật lý",
           "question": "Địa chỉ thực tế mà trình quản lí bộ nhớ “nhìn thấy” và thao tác là:",
           "options": {
             "A": "Địa chỉ logic",
@@ -2079,7 +2079,7 @@ window.EXAM_DATA = {
           "id": "hdh-115",
           "number": "Câu 5",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.2. MỘT SỐ CÁCH TỔ CHỨC CHƯƠNG TRÌNH",
+          "subsection": "3.1.2. Địa chỉ logic và địa chỉ vật lý",
           "question": "Tập hợp tất cả các địa chỉ ảo phát sinh bởi một chương trinh gọi là:",
           "options": {
             "A": "Địa chỉ vật lí",
@@ -2097,7 +2097,7 @@ window.EXAM_DATA = {
           "id": "hdh-116",
           "number": "Câu 6",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.2. MỘT SỐ CÁCH TỔ CHỨC CHƯƠNG TRÌNH",
+          "subsection": "3.1.2. Địa chỉ logic và địa chỉ vật lý",
           "question": "Phân biệt với địa chỉ vật lý thì địa chỉ logic là:",
           "options": {
             "A": "Là địa chỉ tuyệt đối",
@@ -2115,7 +2115,7 @@ window.EXAM_DATA = {
           "id": "hdh-117",
           "number": "Câu 7",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.2. MỘT SỐ CÁCH TỔ CHỨC CHƯƠNG TRÌNH",
+          "subsection": "3.1.2. Địa chỉ logic và địa chỉ vật lý",
           "question": "Địa chỉ logic được chuyển thành địa chỉ vật lý nhờ:",
           "options": {
             "A": "Bộ nhớ",
@@ -2133,7 +2133,7 @@ window.EXAM_DATA = {
           "id": "hdh-118",
           "number": "Câu 8",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.2. MỘT SỐ CÁCH TỔ CHỨC CHƯƠNG TRÌNH",
+          "subsection": "3.2.1. Tải trong quá trình thực hiện",
           "question": "Việc kiểm tra và tải các hàm trong quá trình thực hiện chương trình do bộ phận\nnào đảm nhiệm?",
           "options": {
             "A": "Hệ điều hành",
@@ -2151,7 +2151,7 @@ window.EXAM_DATA = {
           "id": "hdh-119",
           "number": "Câu 9",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.2. MỘT SỐ CÁCH TỔ CHỨC CHƯƠNG TRÌNH",
+          "subsection": "3.2.2. Liên kết động và thư viện dùng chung",
           "question": "Chọn đáp án sai về các modul thu viện được liên kết trong quá trình thực hiện:",
           "options": {
             "A": "Không giữ bản sao các modul thư viện mà tiến trình giữ đoạn mã nhỏ chứa thông tin về modul thư viện.",
@@ -2169,7 +2169,7 @@ window.EXAM_DATA = {
           "id": "hdh-120",
           "number": "Câu 10",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.2. MỘT SỐ CÁCH TỔ CHỨC CHƯƠNG TRÌNH",
+          "subsection": "3.2.2. Liên kết động và thư viện dùng chung",
           "question": "Đáp án sai về đặc điểm của kĩ thuật liên kết động:",
           "options": {
             "A": "Không kết nối các mô đun thư viện vào mô đun chương trình.",
@@ -2379,7 +2379,8 @@ window.EXAM_DATA = {
           "answer": "A",
           "explanation": "• Phân mảnh trang có kích thước bộ nhớ đã được chia sẵn, cố định\n(Nguồn: https://vi.gadget-info.com/difference-between-internal)\nKhái niệm cơ bản về 2 loại phân mảnh\nNguồn:https://vi.sawakinome.com/articles/technology/difference-between-internal-\nfragmentation-and-external-fragmentation-3.html",
           "images": [
-            "assets/images/hdh_p38_1.png"
+            "assets/images/hdh_p38_1.png",
+            "assets/images/hdh_p39_1.png"
           ],
           "page": 38,
           "answerSource": "official"
@@ -2433,10 +2434,8 @@ window.EXAM_DATA = {
             "D": "Câu b,c đúng"
           },
           "answer": "C",
-          "explanation": "(Nguồn: http://www.zun.vn/tai-lieu/he-dieu-hanh-ky-thuat-phan-trang-42393/)",
-          "images": [
-            "assets/images/hdh_p39_1.png"
-          ],
+          "explanation": "Lưu ý đề gốc ghi nhầm 'không chính xác' thay vì 'chính xác': phương án C (m-n bit cao là số hiệu trang, n bit thấp là địa chỉ tương đối trong trang) mới là công thức đúng.",
+          "images": [],
           "page": 39,
           "answerSource": "official"
         },
@@ -2531,7 +2530,9 @@ window.EXAM_DATA = {
           "answer": "A",
           "explanation": "Nguồn: https://www.academia.edu/25874369/Thay_th%E1%BA%BF_trang",
           "images": [
-            "assets/images/hdh_p42_1.png"
+            "assets/images/hdh_p42_1.png",
+            "assets/images/hdh_p43_1.png",
+            "assets/images/hdh_p43_2.png"
           ],
           "page": 42,
           "answerSource": "official"
@@ -2568,10 +2569,7 @@ window.EXAM_DATA = {
           },
           "answer": "C",
           "explanation": "Thuật toán tối ưu (OPT) sử dụng thông tin về thời điểm trang sẽ được dùng trong tương lai, chọn thay thế trang sẽ lâu được sử dụng lại nhất.",
-          "images": [
-            "assets/images/hdh_p43_1.png",
-            "assets/images/hdh_p43_2.png"
-          ],
+          "images": [],
           "page": 43,
           "answerSource": "official"
         },
@@ -2970,29 +2968,13 @@ window.EXAM_DATA = {
             "D": "4"
           },
           "answer": "C",
-          "explanation": "Bước 1: Xác định trang cần nạp vào trên đĩa\nBước 2: Nếu có khung trống trống thì chuyển sang bước 4.",
+          "explanation": "Bước 1: Xác định trang cần nạp vào trên đĩa\nBước 2: Nếu có khung trống trống thì chuyển sang bước 4.\nBước 3:\na) Lựa chọn một khung để giải phóng. Khung được lựa chọn theo một thuật\ntoán hay chiến lược đổi trang nào đó.\nb) Ghi nội dung khung bị đổi ra đĩa (nếu cần); cập nhật bảng trang và bảng\nkhung.\nBước 4: Đọc trang cần nạp vào khung vừa giải phóng; cập nhật bảng trang và bảng\nkhung để thể hiện thay đổi này.\nBước 5: Thực hiện tiếp tiến trình từ điểm bị dừng trước khi đổi trang.",
           "images": [],
           "page": 49,
           "answerSource": "official"
         },
         {
           "id": "hdh-164",
-          "number": "Câu 164",
-          "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
-          "subsection": "3.7. đỔI TRANG",
-          "question": "Bước 3:",
-          "options": {
-            "A": "Lựa chọn một khung để giải phóng. Khung được lựa chọn theo một thuật toán hay chiến lược đổi trang nào đó.",
-            "B": "Ghi nội dung khung bị đổi ra đĩa (nếu cần); cập nhật bảng trang và bảng khung. Bước 4: Đọc trang cần nạp vào khung vừa giải phóng; cập nhật bảng trang và bảng khung để thể hiện thay đổi này. Bước 5: Thực hiện tiếp tiến trình từ điểm bị dừng trước khi đổi trang."
-          },
-          "answer": "A",
-          "explanation": "Câu này bị tách từ phần mô tả quy trình 5 bước đổi trang của câu trước; trong đó bước 3 bắt đầu bằng việc lựa chọn một khung trang để giải phóng theo một thuật toán hoặc chiến lược đổi trang.",
-          "images": [],
-          "page": 49,
-          "answerSource": "added"
-        },
-        {
-          "id": "hdh-165",
           "number": "Câu 3",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.7. đỔI TRANG",
@@ -3010,7 +2992,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-166",
+          "id": "hdh-165",
           "number": "Câu 4",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.7. đỔI TRANG",
@@ -3030,7 +3012,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-167",
+          "id": "hdh-166",
           "number": "Câu 5",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.7. đỔI TRANG",
@@ -3048,7 +3030,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-168",
+          "id": "hdh-167",
           "number": "Câu 6",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.7. đỔI TRANG",
@@ -3066,7 +3048,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-169",
+          "id": "hdh-168",
           "number": "Câu 7",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.7. đỔI TRANG",
@@ -3085,7 +3067,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-170",
+          "id": "hdh-169",
           "number": "Câu 8",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.7. đỔI TRANG",
@@ -3103,7 +3085,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-171",
+          "id": "hdh-170",
           "number": "Câu 9",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.7. đỔI TRANG",
@@ -3121,7 +3103,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-172",
+          "id": "hdh-171",
           "number": "Câu 10",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.7. đỔI TRANG",
@@ -3139,7 +3121,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-173",
+          "id": "hdh-172",
           "number": "Câu 1",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3157,7 +3139,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-174",
+          "id": "hdh-173",
           "number": "Câu 2",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3175,7 +3157,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-175",
+          "id": "hdh-174",
           "number": "Câu 3",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3192,7 +3174,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-176",
+          "id": "hdh-175",
           "number": "Câu 4",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3210,7 +3192,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-177",
+          "id": "hdh-176",
           "number": "Câu 5",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3227,7 +3209,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-178",
+          "id": "hdh-177",
           "number": "Câu 6",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3244,7 +3226,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-179",
+          "id": "hdh-178",
           "number": "Câu 7",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3262,7 +3244,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-180",
+          "id": "hdh-179",
           "number": "Câu 8",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3280,7 +3262,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-181",
+          "id": "hdh-180",
           "number": "Câu 9",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3298,7 +3280,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-182",
+          "id": "hdh-181",
           "number": "Câu 10",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3316,7 +3298,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-183",
+          "id": "hdh-182",
           "number": "Câu 11",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3334,7 +3316,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-184",
+          "id": "hdh-183",
           "number": "Câu 12",
           "section": "CHƯƠNG 3: QUẢN LÝ BỘ NHỚ",
           "subsection": "3.10. QUẢN LÝ BỘ NHỚ TRONG INTEL PENTIUM",
@@ -3352,7 +3334,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-185",
+          "id": "hdh-184",
           "number": "Câu 1",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3370,7 +3352,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-186",
+          "id": "hdh-185",
           "number": "Câu 2",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3388,7 +3370,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-187",
+          "id": "hdh-186",
           "number": "Câu 3",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3408,7 +3390,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-188",
+          "id": "hdh-187",
           "number": "Câu 4",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3426,7 +3408,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-189",
+          "id": "hdh-188",
           "number": "Câu 5",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3444,7 +3426,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-190",
+          "id": "hdh-189",
           "number": "Câu 6",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3464,7 +3446,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-191",
+          "id": "hdh-190",
           "number": "Câu 7",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3482,7 +3464,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-192",
+          "id": "hdh-191",
           "number": "Câu 8",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3500,7 +3482,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-193",
+          "id": "hdh-192",
           "number": "Câu 9",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3518,7 +3500,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-194",
+          "id": "hdh-193",
           "number": "Câu 10",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3536,7 +3518,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-195",
+          "id": "hdh-194",
           "number": "Câu 1",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3554,7 +3536,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-196",
+          "id": "hdh-195",
           "number": "Câu 2",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3572,7 +3554,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-197",
+          "id": "hdh-196",
           "number": "Câu 3",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3590,7 +3572,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-198",
+          "id": "hdh-197",
           "number": "Câu 4",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3608,7 +3590,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-199",
+          "id": "hdh-198",
           "number": "Câu 5",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3626,7 +3608,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-200",
+          "id": "hdh-199",
           "number": "Câu 6",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3644,7 +3626,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-201",
+          "id": "hdh-200",
           "number": "Câu 7",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3662,7 +3644,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-202",
+          "id": "hdh-201",
           "number": "Câu 8",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3680,7 +3662,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-203",
+          "id": "hdh-202",
           "number": "Câu 9",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3698,7 +3680,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-204",
+          "id": "hdh-203",
           "number": "Câu 10",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.1. CÁC KHÁI NIỆM LIÊN QUAN đẾN TIẾN TRÌNH",
@@ -3716,7 +3698,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-205",
+          "id": "hdh-204",
           "number": "Câu 1",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.2. DÒNG",
@@ -3734,7 +3716,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-206",
+          "id": "hdh-205",
           "number": "Câu 2",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.2. DÒNG",
@@ -3752,7 +3734,7 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-207",
+          "id": "hdh-206",
           "number": "Câu 3",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
           "subsection": "2.2. DÒNG",
@@ -3770,11 +3752,11 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-208",
-          "number": "Câu 2",
+          "id": "hdh-207",
+          "number": "Câu 4",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.2. DÒNG",
-          "question": "2.2. Tài nguyên của tiến trình và dòng\n4.Trong hệ thống cho phép đa dòng , các tài nguyên mà tiến trình được chia sẻ chung bao\ngồm:",
+          "subsection": "2.2.2. Tài nguyên của tiến trình và dòng",
+          "question": "Trong hệ thống cho phép đa dòng , các tài nguyên mà tiến trình được chia sẻ chung bao\ngồm:",
           "options": {
             "A": "Không gian nhớ của tiến trình chính ( phần lôgic & ảo).",
             "B": "Chỉ tài nguyên do tiến trình chính mở và thiết bị hoặc cổng vào/ra.",
@@ -3788,10 +3770,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-209",
+          "id": "hdh-208",
           "number": "Câu 5",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.2. DÒNG",
+          "subsection": "2.2.2. Tài nguyên của tiến trình và dòng",
           "question": "Khối quản lý tiến trình PCB được dùng trong trong mô hình nào ?.",
           "options": {
             "A": "Trong mô hình đơn dòng.",
@@ -3807,10 +3789,10 @@ window.EXAM_DATA = {
           "answerSource": "corrected"
         },
         {
-          "id": "hdh-210",
+          "id": "hdh-209",
           "number": "Câu 6",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.2. DÒNG",
+          "subsection": "2.2.2. Tài nguyên của tiến trình và dòng",
           "question": "Tất cả dòng của một tiến trình chia sẻ không gian nhớ và tài nguyên của tiến trình đó là\nđặc điểm của mô hình quản lý nào ?",
           "options": {
             "A": "Trong mô hình đơn dòng.",
@@ -3825,10 +3807,10 @@ window.EXAM_DATA = {
           "answerSource": "added"
         },
         {
-          "id": "hdh-211",
+          "id": "hdh-210",
           "number": "Câu 7",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.2. DÒNG",
+          "subsection": "2.2.2. Tài nguyên của tiến trình và dòng",
           "question": "Khi tiến trình thực hiện, tiến trình sẽ làm chủ nội dung các thanh ghi và con trỏ lệnh\ncủa mình. Khi chuyển đổi tiến trình, những thông tin này sẽ được lưu vào PCB là đặc\nđiểm của mô hình quản lý nào ?",
           "options": {
             "A": "Trong mô hình đơn dòng.",
@@ -3843,29 +3825,29 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-212",
-          "number": "Câu 2",
+          "id": "hdh-211",
+          "number": "Câu 8",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.2. DÒNG",
-          "question": "2.3. Ưu điểm của mô hình đa dòng\n8. Chọn đáp án đúng : So với cách tổ chức tiến trình chỉ chứa một dòng, mô hình nhiều\ndòng trong một tiến trình có đặc điểm là:",
+          "subsection": "2.2.3. Ưu điểm của mô hình đa dòng",
+          "question": "Chọn đáp án đúng : So với cách tổ chức tiến trình chỉ chứa một dòng, mô hình nhiều\ndòng trong một tiến trình có đặc điểm là:",
           "options": {
             "A": "Vì là chạy nhiều luồng nên tốn thời gian hơn đơn dòng .Tuy hiên vẫn hiệu quả hơn",
-            "B": "Vì là đa dòng nên chiếm nhiều không gian hơn ,ít tận dụng được kiến trúc xử lý với nhiều",
-            "C": "PU so với đơn luồng. C.Vì là đa dòng chạy nhiều luồng nên có hiệu năng cao hơn và tiết kiệm thời gian hơn",
+            "B": "Vì là đa dòng nên chiếm nhiều không gian hơn ,ít tận dụng được kiến trúc xử lý với nhiều CPU so với đơn luồng.",
+            "C": "Vì là đa dòng chạy nhiều luồng nên có hiệu năng cao hơn và tiết kiệm thời gian hơn",
             "D": "Vì là đa dòng nên khó khắn hơn mô hình đơn dòng trong việc tổ chức chương trình."
           },
           "answer": "C",
-          "explanation": "Tr35 gtr So với cách tổ chức tiến trình chỉ chứa một dòng, mô hình nhiều dòng trong một tiến\ntrình có những ưu điểm chính sau đây:",
+          "explanation": "Tr35 gtr So với cách tổ chức tiến trình chỉ chứa một dòng, mô hình nhiều dòng trong một tiến\ntrình có những ưu điểm chính sau đây:\n1) Tăng hiệu năng và tiết kiệm thời gian\n2) Dễ dàng chia sẻ tài nguyên và thông tin\n3) Tăng tính đáp ứng\n4) Tận dụng được kiến trúc xử lý với nhiều CPU. Trong hệ thống nhiều CPU, các\ndòng có thể chạy song song trên những CPU khác nhau, nhờ vậy tăng được tốc độ\nxử lý chung của tiến trình.\n5) Thuận lợi cho việc tổ chức chương trình.",
           "images": [],
           "page": 62,
           "answerSource": "official"
         },
         {
-          "id": "hdh-213",
-          "number": "Câu 1",
+          "id": "hdh-212",
+          "number": "Câu 8",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.2. DÒNG",
-          "question": "Tăng hiệu năng và tiết kiệm thời gian\n2) Dễ dàng chia sẻ tài nguyên và thông tin\n3) Tăng tính đáp ứng\n4) Tận dụng được kiến trúc xử lý với nhiều CPU. Trong hệ thống nhiều CPU, các\ndòng có thể chạy song song trên những CPU khác nhau, nhờ vậy tăng được tốc độ\nxử lý chung của tiến trình.\n5) Thuận lợi cho việc tổ chức chương trình.\n8 .Giữa 2 cách tổ chức : một dòng (đơn dòng )và nhiều dòng (đa dòng)\nMô hình nào tận dụng được kiến trúc xử lý với nhiều CPU hơn?",
+          "subsection": "2.2.3. Ưu điểm của mô hình đa dòng",
+          "question": "Giữa 2 cách tổ chức : một dòng (đơn dòng )và nhiều dòng (đa dòng)\nMô hình nào tận dụng được kiến trúc xử lý với nhiều CPU hơn?",
           "options": {
             "A": "Cả 2 mô hình như nhau , đều có ưu điểm và nhược điểm bù trừ và tương hỗ về cách quản lý.",
             "B": "Mô hình đa dòng.",
@@ -3879,10 +3861,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-214",
+          "id": "hdh-213",
           "number": "Câu 10",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.2. DÒNG",
+          "subsection": "2.2.3. Ưu điểm của mô hình đa dòng",
           "question": "Giữa 2 cách tổ chức : một dòng (đơn dòng )và nhiều dòng (đa dòng)\nMô hình nào thuận lợi cho việc tổ chức chương trình hơn ?",
           "options": {
             "A": "Cả 2 mô hình như nhau , đều có ưu điểm và nhược điểm bù trừ và tương hỗ về cách quản lý.",
@@ -3897,11 +3879,11 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-215",
-          "number": "Câu 2",
+          "id": "hdh-214",
+          "number": "Câu 11",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.2. DÒNG",
-          "question": "2.4. Dòng mức người dùng và dòng mức nhân\n11.Trong chương trình có thể tạo ra và quản lý dòng ở hai mức: Dòng mức người dùng\nvà dòng mức nhân. Đâu là đặc điểm phù hợp của “Dòng mức người dùng” là ?:",
+          "subsection": "2.2.4. Dòng mức người dùng và dòng mức nhân",
+          "question": "Trong chương trình có thể tạo ra và quản lý dòng ở hai mức: Dòng mức người dùng\nvà dòng mức nhân. Đâu là đặc điểm phù hợp của “Dòng mức người dùng” là ?:",
           "options": {
             "A": "Do trình ứng dụng tự tạo ra và quản lý, hệ điều hành không biết về sự tồn tại của những dòng như vậy.",
             "B": "Được tạo ra nhờ hệ điều hành và được hệ điều hành quản lý.",
@@ -3915,10 +3897,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-216",
-          "number": "Câu 216",
+          "id": "hdh-215",
+          "number": "Câu 215",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.2. DÒNG",
+          "subsection": "2.2.4. Dòng mức người dùng và dòng mức nhân",
           "question": "12 Có thể kết hợp dòng mức người dùng và dòng mức nhân hay không ?",
           "options": {
             "A": "Có",
@@ -3931,10 +3913,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-217",
+          "id": "hdh-216",
           "number": "Câu 1",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Điều nào sau đây là sai:",
           "options": {
             "A": "Trong hệ thống cho phép đa chương trình, nhiều tiến trình có thể tồn tại và thực hiện cùng 1 lúc.",
@@ -3949,10 +3931,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-218",
+          "id": "hdh-217",
           "number": "Câu 2",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Điều độ dài hạn được thực hiện khi tiến trình ở trạng thái nào:",
           "options": {
             "A": "Sẵn sàng",
@@ -3967,10 +3949,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-219",
+          "id": "hdh-218",
           "number": "Câu 3",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Đâu không phải là đặc điểm của điều độ có phân phối lại:",
           "options": {
             "A": "HDH chủ động hơn, không phụ thuộc vào hoạt động của tiến trình",
@@ -3985,10 +3967,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-220",
+          "id": "hdh-219",
           "number": "Câu 4",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Đâu là nhược điểm của điều độ không phân phối lại:",
           "options": {
             "A": "HDH có thể sử dụng cơ chế ngắt để thu hồi CPU của một tiến trình đang trong trạng thái chạy",
@@ -4003,10 +3985,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-221",
+          "id": "hdh-220",
           "number": "Câu 5",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Có bao nhiêu tiêu chí điều độ:",
           "options": {
             "A": "5",
@@ -4021,10 +4003,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-222",
+          "id": "hdh-221",
           "number": "Câu 6",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Dạng điều độ nào dưới đây quyết định việc cấp MEM cho tiến trình:",
           "options": {
             "A": "Điều độ dài hạn",
@@ -4039,10 +4021,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-223",
+          "id": "hdh-222",
           "number": "Câu 7",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Dạng điều độ nào dưới đây quyết định việc cấp CPU cho tiến trình:",
           "options": {
             "A": "Điều độ dài hạn",
@@ -4057,10 +4039,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-224",
+          "id": "hdh-223",
           "number": "Câu 8",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Đâu là đặc điểm của điều độ dài hạn:",
           "options": {
             "A": "Thực hiện khi tiến trình ở trạng thái chờ đợi",
@@ -4075,10 +4057,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-225",
+          "id": "hdh-224",
           "number": "Câu 9",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Ở điều độ không phân phối, tiến trình sẽ sử dụng CPU đến khi xảy ra tình huống\nnào sau đây:",
           "options": {
             "A": "Tiến trình kết thúc",
@@ -4093,10 +4075,10 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-226",
+          "id": "hdh-225",
           "number": "Câu 10",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Tiêu chí điều độ nào sau đây đo tính hiệu quả của hệ thống:",
           "options": {
             "A": "Hiệu suất CPU",
@@ -4111,65 +4093,82 @@ window.EXAM_DATA = {
           "answerSource": "official"
         },
         {
-          "id": "hdh-227",
+          "id": "hdh-226",
           "number": "Câu 11",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Giải thuật điều độ nào không làm cho tiến trình phải chờ đợi tích cực?",
           "options": {
             "A": "Kiểm tra và xác lập",
             "B": "Khoá trong",
             "C": "Semaphore",
-            "D": "Tất cả đều đúng =>> C"
+            "D": "Tất cả đều đúng"
           },
           "answer": "C",
           "explanation": "Semaphore đưa tiến trình bị phong tỏa vào hàng đợi chờ (blocking) thay vì liên tục lặp kiểm tra biến khóa, nhờ đó tránh được tình trạng chờ đợi tích cực (busy waiting) như giải pháp khóa trong hay lệnh kiểm tra và xác lập (Test-and-Set).",
           "images": [],
           "page": 67,
-          "answerSource": "added"
+          "answerSource": "official"
         },
         {
-          "id": "hdh-228",
+          "id": "hdh-227",
           "number": "Câu 12",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Có mấy lớp giải thuật điều độ cấp thấp?",
           "options": {
             "A": "1",
             "B": "2",
             "C": "3",
-            "D": "4 =>> C"
+            "D": "4"
           },
           "answer": "C",
           "explanation": "Trong giáo trình Hệ điều hành, các giải thuật điều độ cấp thấp (đồng bộ hóa truy cập tài nguyên găng) được chia thành 3 lớp chính: phương pháp khóa trong, phương pháp kiểm tra và xác lập (Test-and-Set), và kỹ thuật đèn báo (Semaphore).",
           "images": [],
           "page": 67,
-          "answerSource": "added"
+          "answerSource": "official"
         },
         {
-          "id": "hdh-229",
+          "id": "hdh-228",
           "number": "Câu 13",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.3. Các tiêu chí điều độ",
           "question": "Yêu cầu nào không phải là yêu cầu của giải thuật điều độ tiến trình?",
           "options": {
             "A": "Không đưa các tiến trình vào trạng thái bế tắc",
             "B": "Nếu tài nguyên găng được giải phóng thì nó sẽ được phục vụ ngay cho tiến trình chờ",
             "C": "Không để tiến trình nằm vô hạn trong đoạn găng",
-            "D": "Đảm bảo tài nguyên găng không phục vụ quá khả năng của mình =>> A 2.3.4. Các thuật toán điều độ (6 t toán) Điều độ tiến trình 1. Có mấy thuật toán điều độ tiến trình: a/ 5 thuật toán b/ 6 thuật toán c/ 7 thuật toán d/ 4 thuật toán"
+            "D": "Đảm bảo tài nguyên găng không phục vụ quá khả năng của mình"
           },
           "answer": "A",
-          "explanation": "Đáp án B sai vì dữ liệu gốc bị ghép nhầm đáp án của câu kế tiếp; theo đề gốc (=>> A) và lý thuyết đồng bộ hóa đoạn găng, ba yêu cầu chuẩn là loại trừ tương hỗ (D), tiến triển khi tài nguyên được giải phóng (B) và chờ đợi hữu hạn không nằm vô hạn trong đoạn găng (C), còn A không nằm trong bộ yêu cầu của giải thuật đoạn găng.",
+          "explanation": "Ba yêu cầu chuẩn của giải thuật điều độ đoạn găng là loại trừ tương hỗ (D), tiến triển khi tài nguyên được giải phóng (B) và chờ đợi hữu hạn không nằm vô hạn trong đoạn găng (C); phương án A không nằm trong bộ yêu cầu này.",
           "images": [],
           "page": 67,
-          "originalAnswer": "B",
-          "answerSource": "corrected"
+          "answerSource": "official"
+        },
+        {
+          "id": "hdh-229",
+          "number": "Câu 1",
+          "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
+          "subsection": "2.3.4. Các thuật toán điều độ (6 t toán)",
+          "question": "Có mấy thuật toán điều độ tiến trình:",
+          "options": {
+            "A": "5 thuật toán",
+            "B": "6 thuật toán",
+            "C": "7 thuật toán",
+            "D": "4 thuật toán"
+          },
+          "answer": "B",
+          "explanation": "Điều độ tiến trình",
+          "images": [],
+          "page": 67,
+          "answerSource": "official"
         },
         {
           "id": "hdh-230",
           "number": "Câu 2",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.4. Các thuật toán điều độ (6 t toán)",
           "question": "Các thuật toán điều độ tiến trình là :",
           "options": {
             "A": "FCFS, RR, SPF, RSTF, điều độ có mức ưu tiên, điều độ nhiều hàng đợi",
@@ -4187,7 +4186,7 @@ window.EXAM_DATA = {
           "id": "hdh-231",
           "number": "Câu 3",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.4. Các thuật toán điều độ (6 t toán)",
           "question": "Thế nào là lượng tử thời gian (time quantum):",
           "options": {
             "A": "Tiến trình sẽ lần lượt được cấp CPU trong những khoảng thời gian như vậy trước khi bị ngắt và CPU được cấp cho tiến trình khác",
@@ -4205,7 +4204,7 @@ window.EXAM_DATA = {
           "id": "hdh-232",
           "number": "Câu 4",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.4. Các thuật toán điều độ (6 t toán)",
           "question": "Các tiến trình có cơ chế phân phối lại:",
           "options": {
             "A": "FCFS, RR, SRTF",
@@ -4223,7 +4222,7 @@ window.EXAM_DATA = {
           "id": "hdh-233",
           "number": "Câu 5",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.4. Các thuật toán điều độ (6 t toán)",
           "question": "Các tiến trình không có cơ chế phân phối lại:",
           "options": {
             "A": "FCFS, SPF (SJF), điều độ có mức ưu tiên",
@@ -4241,7 +4240,7 @@ window.EXAM_DATA = {
           "id": "hdh-234",
           "number": "Câu 6",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.4. Các thuật toán điều độ (6 t toán)",
           "question": "2 cách điều độ của Điều độ nhiều hàng đợi :",
           "options": {
             "A": "điều độ theo mức ưu tiên có phân phối lại, cấp cho mỗi hàng đợi một khoảng thời gian nhất định (có thể phụ thuộc vào mức ưu tiên)",
@@ -4259,7 +4258,7 @@ window.EXAM_DATA = {
           "id": "hdh-235",
           "number": "Câu 7",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.4. Các thuật toán điều độ (6 t toán)",
           "question": "Hệ điều hành quy định mức ưu tiên như thế nào:",
           "options": {
             "A": "là 1 số thực từ 0 đến vô cùng, 0 là mức ưu tiên thấp nhất",
@@ -4277,7 +4276,7 @@ window.EXAM_DATA = {
           "id": "hdh-236",
           "number": "Câu 8",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.4. Các thuật toán điều độ (6 t toán)",
           "question": "Nếu tiến trình kết thúc chu kỳ sử dụng CPU trước khi hết thời gian lượng tử thì:",
           "options": {
             "A": "tiến trình vẫn sẽ được cấp đủ cho tiến trình thời gian lượng tử rồi ngắt",
@@ -4296,7 +4295,7 @@ window.EXAM_DATA = {
           "id": "hdh-237",
           "number": "Câu 9",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.4. Các thuật toán điều độ (6 t toán)",
           "question": "Chức năng điều phối tác vụ của hệ điều hành được kích hoạt khi :",
           "options": {
             "A": "Hệ thống tạo lập một tiến trình",
@@ -4315,7 +4314,7 @@ window.EXAM_DATA = {
           "id": "hdh-238",
           "number": "Câu 10",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.3. đIỀU đỘ TIẾN TRÌNH",
+          "subsection": "2.3.4. Các thuật toán điều độ (6 t toán)",
           "question": "Đối với SRTF nhược điểm lớn nhất là:",
           "options": {
             "A": "Không tối ưu được thời gian sử dụng CPU",
@@ -4333,7 +4332,7 @@ window.EXAM_DATA = {
           "id": "hdh-239",
           "number": "Câu 1",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.1. Các vấn đề đối với tiến trình đồng thời",
           "question": "Đâu không phải là vấn đề có thể xảy ra với tiến trình đồng thời?",
           "options": {
             "A": "Tiến trình cạnh tranh tài nguyên với nhau",
@@ -4342,7 +4341,7 @@ window.EXAM_DATA = {
             "D": "Tiến trình có liên lạc nhờ gửi thông điệp"
           },
           "answer": "B",
-          "explanation": "Theo phân loại quan hệ giữa các tiến trình đồng thời (cạnh tranh tài nguyên, hợp tác gián tiếp qua tài nguyên chung và hợp tác trực tiếp qua gửi thông điệp), phương án B không thuộc ba dạng tương tác/vấn đề chính này.",
+          "explanation": "thời\nnguy hiểm\nLinh Nguyễn:",
           "images": [],
           "page": 70,
           "answerSource": "official"
@@ -4351,7 +4350,7 @@ window.EXAM_DATA = {
           "id": "hdh-240",
           "number": "Câu 2",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.1. Các vấn đề đối với tiến trình đồng thời",
           "question": "Đâu không phải là vấn đề cần phải giải quyết đối với các tiến trình cạnh tranh tài\nnguyên ?",
           "options": {
             "A": "Vấn đề đoạn nguy hiểm và đảm bảo loại trừ tương hỗ (mutual exclusion).",
@@ -4369,7 +4368,7 @@ window.EXAM_DATA = {
           "id": "hdh-241",
           "number": "Câu 3",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.2. Yêu cầu với giải pháp cho đoạn nguy hiểm",
           "question": "Yêu cầu quan trọng khi đồng bộ hóa tiến trình là giải quyết vấn đề đoạn nguy\nhiểm (critical section) và loại trừ tương hỗ. Giải pháp cho vấn đề đoạn nguy hiểm cần\nthỏa mãn yêu cầu nào?",
           "options": {
             "A": "Tiến triển",
@@ -4387,7 +4386,7 @@ window.EXAM_DATA = {
           "id": "hdh-242",
           "number": "Câu 4",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.2. Yêu cầu với giải pháp cho đoạn nguy hiểm",
           "question": "Yêu cầu quan trọng khi đồng bộ hóa tiến trình là giải quyết vấn đề đoạn nguy\nhiểm (critical section) và loại trừ tương hỗ. giải pháp cho vấn đề đoạn nguy hiểm không\nđược xây dựng dựa trên giả thiết?",
           "options": {
             "A": "Giải pháp không phụ thuộc vào tốc độ của các tiến trình.",
@@ -4396,7 +4395,7 @@ window.EXAM_DATA = {
             "D": "Thao tác đọc và ghi bộ nhớ là thao tác nguyên tử (atomic) và không thể bị xen ngang giữa chừng."
           },
           "answer": "C",
-          "explanation": "giải pháp cho vấn đề đoạn nguy hiểm được xây dựng dựa trên các giả thiết sau:",
+          "explanation": "giải pháp cho vấn đề đoạn nguy hiểm được xây dựng dựa trên các giả thiết sau:\n1) Giải pháp không phụ thuộc vào tốc độ của các tiến trình.\n2) Không tiến trình nào được phép nằm quá lâu trong đoạn nguy hiểm. Cụ thể là giả thiết tiến\ntrình không bị treo, không lặp vô hạn, và không kết thúc trong đoạn nguy hiểm.\n3) Thao tác đọc và ghi bộ nhớ là thao tác nguyên tử (atomic) và không thể bị xen ngang giữa\nchừng.",
           "images": [],
           "page": 70,
           "answerSource": "official"
@@ -4405,7 +4404,7 @@ window.EXAM_DATA = {
           "id": "hdh-243",
           "number": "Câu 5",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.3. Giải thuật Peterson",
           "question": "Theo giải thuật Peterson , nếu P2 phải đợi mọt tiến trình khác đang thực thi trong\nmiền giăng, số vòng lặp Do..While(1) mà P2 phải thực hiện sẽ phụ thuộc vào ?",
           "options": {
             "A": "Thời gian thực thi của tiến trình đang ở trong miền giăng",
@@ -4423,7 +4422,7 @@ window.EXAM_DATA = {
           "id": "hdh-244",
           "number": "Câu 6",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.3. Giải thuật Peterson",
           "question": "Giải thuật Peterson là giải pháp thuộc?",
           "options": {
             "A": "nhóm giải pháp phần mềm",
@@ -4440,7 +4439,7 @@ window.EXAM_DATA = {
           "id": "hdh-245",
           "number": "Câu 7",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.3. Giải thuật Peterson",
           "question": "Deadlock là bài toán gây ra do thiếu...trong hệ thống?",
           "options": {
             "A": "Tập đỉnh",
@@ -4458,7 +4457,7 @@ window.EXAM_DATA = {
           "id": "hdh-246",
           "number": "Câu 8",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.4. Giải pháp phần cứng",
           "question": "Phần cứng máy tính có thể được thiết kế để giải quyết vấn đề loại trừ tương hỗ và\nđoạn nguy hiểm. Đâu là giải pháp thuộc nhóm phần cứng?",
           "options": {
             "A": "Cấm các ngắt",
@@ -4476,7 +4475,7 @@ window.EXAM_DATA = {
           "id": "hdh-247",
           "number": "Câu 9",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.4. Giải pháp phần cứng",
           "question": "Phần cứng máy tính có thể được thiết kế để giải quyết vấn đề loại trừ tương hỗ và\nđoạn nguy hiểm. Ưu điểm của giải pháp sử dụng lệnh phần cứng đặc biệt ?",
           "options": {
             "A": "Việc sử dụng tương đối đơn giản và trực quan.",
@@ -4494,7 +4493,7 @@ window.EXAM_DATA = {
           "id": "hdh-248",
           "number": "Câu 10",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.4. Giải pháp phần cứng",
           "question": "Phần cứng máy tính có thể được thiết kế để giải quyết vấn đề loại trừ tương hỗ\nvà đoạn nguy hiểm. Nhược điểm của giải pháp sử dụng lệnh phần cứng đặc biệt ?",
           "options": {
             "A": "Chờ đợi tích cực. Tiến trình muốn vào đoạn nguy hiểm phải liên tục gọi lệnh Test_and_Set trong vòng lặp while cho tới khi nhận được kết quả lock=false.",
@@ -4512,7 +4511,7 @@ window.EXAM_DATA = {
           "id": "hdh-249",
           "number": "Câu 1",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Phát biểu nào sau đây là Sai?",
           "options": {
             "A": "Cờ hiệu S là 1 biến nguyên được khởi tạo bằng khả năng phục vụ đồng thời của tài nguyên",
@@ -4521,7 +4520,7 @@ window.EXAM_DATA = {
             "D": "Signal(S): Giảm S lên 1 đơn vị. Nếu giá trị của S≤0: 1 trong các tiến trình đang bị phong tỏa đƣợc giải phóng và có thể thực hiện tiếp"
           },
           "answer": "D",
-          "explanation": "Tăng lên 1 thay vì giảm 1. Phần sau đúng",
+          "explanation": "Cờ hiệu – một số bt đồng bộ - monitor – bế tắc\nTăng lên 1 thay vì giảm 1. Phần sau đúng",
           "images": [],
           "page": 72,
           "answerSource": "official"
@@ -4530,7 +4529,7 @@ window.EXAM_DATA = {
           "id": "hdh-250",
           "number": "Câu 2",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Khi giải quyết bài toán miền giăng, điều kiện nào sau đây là không cần thiết:",
           "options": {
             "A": "Không có hai tiến trình nào ở trong miền giăng cùng một lúc",
@@ -4549,7 +4548,7 @@ window.EXAM_DATA = {
           "id": "hdh-251",
           "number": "Câu 3",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Trong các giải pháp đồng bộ tiến trình sau, giải pháp nào vi phạm điều kiện\n“Không có hai tiến trình cùng ở trong miền giăng cùng lúc”.",
           "options": {
             "A": "Sử dụng biến cờ hiệu",
@@ -4567,26 +4566,27 @@ window.EXAM_DATA = {
           "id": "hdh-252",
           "number": "Câu 4",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Trong các giải pháp đồng bộ tiến trình sau, giải pháp nào giải quyết được vấn đề\ntruy xuất độc quyền trên các máy tính có một hay nhiều bộ xử lí chia sẻ một vùng nhớ\nchung",
           "options": {
             "A": "Trao đổi thông điệp",
             "B": "Monitor",
             "C": "Semaphone",
             "D": "Sleep và Wakeup",
-            "E": "Câu a, b là đúng F,Câu b, c là đúng"
+            "E": "Câu a, b là đúng",
+            "F": "Câu b, c là đúng"
           },
-          "answer": "E",
-          "explanation": "Đáp án : F\n- Cờ hiệu S là 1 biến nguyên đƣợc khởi tạo bằng khả năng phục vụ đồng thời của tài\nnguyên\n- Monitor: Đặt tài nguyên nguy hiểm vào trong monitor, tiến trình/dòng chỉ có thể truy\ncập dữ liệu của monitor thông qua các hàm hoặc phương thức của monitor",
+          "answer": "F",
+          "explanation": "- Cờ hiệu S là 1 biến nguyên đƣợc khởi tạo bằng khả năng phục vụ đồng thời của tài\nnguyên\n- Monitor: Đặt tài nguyên nguy hiểm vào trong monitor, tiến trình/dòng chỉ có thể truy\ncập dữ liệu của monitor thông qua các hàm hoặc phương thức của monitor",
           "images": [],
           "page": 73,
-          "answerSource": "added"
+          "answerSource": "official"
         },
         {
           "id": "hdh-253",
           "number": "Câu 5",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Trong các giải pháp sau, giải pháp nào tiến trình đang chờ nhưng vẫn chiếm dụng\nCPU",
           "options": {
             "A": "Sleep and Wakeup",
@@ -4604,7 +4604,7 @@ window.EXAM_DATA = {
           "id": "hdh-254",
           "number": "Câu 6",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Trong các biện pháp ngăn chặn tắc nghẽn sau, biện pháp nào dễ ảnh hưởng đến\nviệc bảo vệ tính toàn vẹn dữ liệu của hệ thống:",
           "options": {
             "A": "Tiến trình phải yêu cầu tất cả các tài nguyên trước khi xử lí",
@@ -4623,7 +4623,7 @@ window.EXAM_DATA = {
           "id": "hdh-255",
           "number": "Câu 7",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Để ngăn chặn tắc nghẽn chúng ta phải đảm bảo tối thiểu một trong các điều kiện\ngây ra tắc nghẽn không được xảy ra, trong các điều kiện sau điều kiện nào là khó có khả\nnăng thực hiện được",
           "options": {
             "A": "Có sử dụng tài nguyên không thể chia sẻ",
@@ -4641,12 +4641,12 @@ window.EXAM_DATA = {
           "id": "hdh-256",
           "number": "Câu 8",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Đáp án nào KHÔNG đúng về phòng tránh bế tắc:",
           "options": {
             "A": "Cho phép 3 điều kiện đầu xẩy ra và chỉ đảm bảo sao cho trạng thái bế tắc không bao giờ đạt tới",
-            "B": "Mỗi yêu cầu cấp tài nguyên của tiến trình sẽ đƣợc xem xét và quyết định tùy theo tình hình",
-            "C": "ụ thể C,HDH yêu cầu tiến trình cung cấp thông tin về việc sử dụng tài nguyên (số lƣợng tối đa tài nguyên tiến trình cần sử dụng)",
+            "B": "Mỗi yêu cầu cấp tài nguyên của tiến trình sẽ đƣợc xem xét và quyết định tùy theo tình hình cụ thể",
+            "C": "HDH yêu cầu tiến trình cung cấp thông tin về việc sử dụng tài nguyên (số lƣợng tối đa tài nguyên tiến trình cần sử dụng)",
             "D": "Sử dụng quy tắc hay ràng buộc khi cấp phát tài nguyên để ngăn ngừa điều kiện xẩy ra bế tắc"
           },
           "answer": "D",
@@ -4659,12 +4659,12 @@ window.EXAM_DATA = {
           "id": "hdh-257",
           "number": "Câu 9",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Đáp án nào KHÔNG đúng về phòng tránh bế tắc:",
           "options": {
             "A": "Cho phép 3 điều kiện đầu xẩy ra và chỉ đảm bảo sao cho trạng thái bế tắc không bao giờ đạt tới",
-            "B": "Mỗi yêu cầu cấp tài nguyên của tiến trình sẽ đƣợc xem xét và quyết định tùy theo tình hình",
-            "C": "ụ thể C,HDH yêu cầu tiến trình cung cấp thông tin về việc sử dụng tài nguyên (số lƣợng tối đa tài nguyên tiến trình cần sử dụng)",
+            "B": "Mỗi yêu cầu cấp tài nguyên của tiến trình sẽ đƣợc xem xét và quyết định tùy theo tình hình cụ thể",
+            "C": "HDH yêu cầu tiến trình cung cấp thông tin về việc sử dụng tài nguyên (số lƣợng tối đa tài nguyên tiến trình cần sử dụng)",
             "D": "Sử dụng quy tắc hay ràng buộc khi cấp phát tài nguyên để ngăn ngừa điều kiện xẩy ra bế tắc"
           },
           "answer": "D",
@@ -4677,7 +4677,7 @@ window.EXAM_DATA = {
           "id": "hdh-258",
           "number": "Câu 10",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Đâu KHÔNG phải là điều kiện xảy ra bế tắc:",
           "options": {
             "A": "Loại trừ tương hỗ: có tài nguyên nguy hiểm, tại 1 thời điểm duy nhất 1 tiến trình sử dụng",
@@ -4696,7 +4696,7 @@ window.EXAM_DATA = {
           "id": "hdh-259",
           "number": "Câu 11",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Cho đoạn code semaphore về bài toán triết gia ăn cơm, code sai dòng nào:\n1 semaphore chopstick[5] = {1,1,1,1,1};\n2 void Philosopher(int i){ //tiến trình P(i)\n3 for(;;){ //lặp vô hạn\n4 Wait(chopstick[i]); //lấy đũa bên trái\n5 Wait(chopstick[(i+1)%5]); //lấy đũa bên phải\n6 <Ăn cơm>\n7 Signal(chopstick[i]);\n8 Signal(chopstick[(i+1)%5]);\n9 <suy nghĩ>\n10 }\n11 }\n12 void main(){ // chạy đồng thời 5 tiến trình\n13 StartProcess(Philosopher(0));\n...\n14 StartProcess(Philosopher (4);\n}",
           "options": {
             "A": "1",
@@ -4714,7 +4714,7 @@ window.EXAM_DATA = {
           "id": "hdh-260",
           "number": "Câu 12",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Cho đoạn code về bài toán người tiêu dùng, code sai dòng nào:\n1 Const int N; // kích thước bộ đệm Semaphore empty = 0;\n2 Semaphore lock = 1; Semaphore full = N\n3 Void producer () {\n4 for (; ;) {\n5 <sản xuất>\n6 wait (full);\n7 wait (lock);\n8 <thêm 1 sản phẩm vào bộ đệm>\n9 signal (lock);\n10 wait (empty);\n11 }\n12 }\n13 Void consumer() {\n14 for (; ;) {\n15 wait (empty);\n16 wait (lock);\n17 <lấy 1 sản phẩm từ bộ đệm>\n18 signal (lock);\n19 signal (full);\n20 <tiêu dùng>\n21 }\n22 }\n23 Void main() {\n24 startProcess(producer); startProcess(consumer);\n25 }",
           "options": {
             "A": "5 và 6",
@@ -4731,7 +4731,7 @@ window.EXAM_DATA = {
           "id": "hdh-261",
           "number": "Câu 1",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Tình trạng bế tắc là gì",
           "options": {
             "A": "Tình trạng hai hoặc nhiều tiến trình không thể thực hiện tiếp do chờ đợi lẫn nhau",
@@ -4749,26 +4749,26 @@ window.EXAM_DATA = {
           "id": "hdh-262",
           "number": "Câu 2",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Khi nào xảy ra bế tắc",
           "options": {
             "A": "Loại trừ tương hỗ.",
             "B": "Giữ và chờ.",
             "C": "Không có phân phối lại (no preemption).",
             "D": "Chờ đợi vòng tròn.",
-            "E": "Tất cả các đáp án • Đáp bán E"
+            "E": "Tất cả các đáp án"
           },
           "answer": "E",
           "explanation": "Bế tắc xảy ra khi tất cả 4 điều kiện trên đồng thời thỏa mãn",
           "images": [],
           "page": 77,
-          "answerSource": "added"
+          "answerSource": "official"
         },
         {
           "id": "hdh-263",
           "number": "Câu 3",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Deadlock prevention là ngăn ngừa bế tắc như thế nào",
           "options": {
             "A": "Đảm bảo để một trong bốn điều kiện xẩy ra bế tắc không bao giờ thỏa mãn.",
@@ -4785,12 +4785,12 @@ window.EXAM_DATA = {
           "id": "hdh-264",
           "number": "Câu 4",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Đâu là cách để ngăn ngừa tiến trình giữ tài nguyên trong khi chờ đợi.",
           "options": {
             "A": "Yêu cầu tiến trình phải nhận đủ toàn bộ tài nguyên cần thiết trước khi thực hiện tiếp, nếu không nhận đủ, tiến trình bị phong tỏa để chờ cho đến khi có thể nhận đủ tài nguyên",
-            "B": "Tiến trình chỉ được yêu cầu tài nguyên nếu tiến trình không giữ tài nguyên nào khác. Trước khi tiến trình yêu cầu thêm tài nguyên, tiến trình phải giải phóng tài nguyên đã được cấp và yêu",
-            "C": "ầu lại (nếu cần) cùng với tài nguyên mới C : Khi tiến trình yêu cầu tài nguyên, nếu tài nguyên còn trống, ta cấp phát ngay.",
+            "B": "Tiến trình chỉ được yêu cầu tài nguyên nếu tiến trình không giữ tài nguyên nào khác. Trước khi tiến trình yêu cầu thêm tài nguyên, tiến trình phải giải phóng tài nguyên đã được cấp và yêu cầu lại (nếu cần) cùng với tài nguyên mới",
+            "C": "Khi tiến trình yêu cầu tài nguyên, nếu tài nguyên còn trống, ta cấp phát ngay.",
             "D": "A&B đều đúng"
           },
           "answer": "D",
@@ -4803,12 +4803,12 @@ window.EXAM_DATA = {
           "id": "hdh-265",
           "number": "Câu 5",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Tài nguyên do tiến trình giữ không thể phân phối lại cho tiến trình khác trừ khi\ntiến trình đang giữ tự nguyện giải phóng tài nguyên được ngăn chặn bằng cách nào :",
           "options": {
             "A": "Khi một tiến trình yêu cầu tài nguyên nhưng không được do đã bị cấp phát, hệ điều hành sẽ thu hồi lại toàn bộ tài nguyên tiến trình đang giữ. Tiến trình chỉ có thể thực hiện tiếp sau khi lấy được tài nguyên cũ cùng với tài nguyên mới yêu cầu",
-            "B": "Khi tiến trình yêu cầu tài nguyên, nếu tài nguyên còn trống, ta cấp phát ngay. Nếu tài nguyên do tiến trình khác giữ và tiến trình này đang chờ cấp thêm tài nguyên thì thu hồi lại để",
-            "C": "ấp cho tiến trình yêu cầu. Nếu hai điều kiện trên đều không thỏa thì tiến trình yêu cầu tài nguyên phải chờ. C : A&B đều đúng",
+            "B": "Khi tiến trình yêu cầu tài nguyên, nếu tài nguyên còn trống, ta cấp phát ngay. Nếu tài nguyên do tiến trình khác giữ và tiến trình này đang chờ cấp thêm tài nguyên thì thu hồi lại để cấp cho tiến trình yêu cầu. Nếu hai điều kiện trên đều không thỏa thì tiến trình yêu cầu tài nguyên phải chờ.",
+            "C": "A&B đều đúng",
             "D": "Không có cách nào đúng"
           },
           "answer": "C",
@@ -4821,7 +4821,7 @@ window.EXAM_DATA = {
           "id": "hdh-266",
           "number": "Câu 6",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Đâu là môt phát biết đúng về việc sử dụng quy tắc hay ràng buộc khi cấp phát tài\nnguyên để ngăn ngừa điều kiện xẩy ra bế tắc.",
           "options": {
             "A": "Tăng tính hiệu quả của việc sử dụng tài nguyên",
@@ -4839,7 +4839,7 @@ window.EXAM_DATA = {
           "id": "hdh-267",
           "number": "Câu 7",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Đâu là một nhận định đúng về phòng tránh mà ngăn ngừa bế tắc :",
           "options": {
             "A": "Hoàn toàn giống nhau",
@@ -4857,7 +4857,7 @@ window.EXAM_DATA = {
           "id": "hdh-268",
           "number": "Câu 8",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Đặc điểm chung của nhóm giải pháp ngăn ngừa và phòng tránh bế tắc sử dụng\nràng buộc khi cấp phát tài nguyên tránh xảy ra bế tắc :",
           "options": {
             "A": "An toàn và không ảnh hưởng đến hiệu quả trong sử dụng tài nguyên máy tính",
@@ -4875,7 +4875,7 @@ window.EXAM_DATA = {
           "id": "hdh-269",
           "number": "Câu 9",
           "section": "CHƯƠNG 2: QUẢN LÝ TIẾN TRÌNH",
-          "subsection": "2.4. đỒNG BỘ HÓA TIẾN TRÌNH đỒNG THỜI",
+          "subsection": "2.4.8. Bế tắc",
           "question": "Hệ điều hành không xử dụng phương pháp nào để xử lý bế tắc :",
           "options": {
             "A": "Khởi động lại tất cả tiến trình đang bị bế tắc.",
@@ -4990,7 +4990,7 @@ window.EXAM_DATA = {
             "A": "Bộ chuyển tiếp",
             "B": "Cổng giao tiếp",
             "C": "SONET",
-            "D": "Bộ định tuyến Mẫu 2"
+            "D": "Bộ định tuyến"
           },
           "answer": "D",
           "explanation": "router kết nối thiết bị trong một mạng bằng cách chuyển gói dữ liệu giữa chúng. Dữ liệu này có thể được gửi giữa các thiết bị hoặc từ thiết bị đến Internet.",
@@ -6257,7 +6257,7 @@ window.EXAM_DATA = {
             "D": "Data link"
           },
           "answer": "A",
-          "explanation": "tầng mạng có chức năng định tuyến,...",
+          "explanation": "",
           "images": [],
           "page": 10,
           "answerSource": "official"
@@ -8021,10 +8021,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "IPv4 có bao nhiêu địa chỉ IP:",
           "options": {
-            "A": "212",
-            "B": "222",
-            "C": "232",
-            "D": "242"
+            "A": "2^12",
+            "B": "2^22",
+            "C": "2^32",
+            "D": "2^42"
           },
           "answer": "C",
           "explanation": "Địa chỉ IPv4 dài 32 bit nên không gian địa chỉ tối đa gồm 2^32 (khoảng 4,3 tỷ) địa chỉ IP.",
@@ -8039,10 +8039,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "IPv4, lớp B có số NetIDs/HostIDs sử dụng tương ứng là:",
           "options": {
-            "A": "211 / 221 - 2",
-            "B": "214 / 216 - 2",
-            "C": "213 / 219 - 2",
-            "D": "210 / 222 – 2"
+            "A": "2^11 / 2^21 - 2",
+            "B": "2^14 / 2^16 - 2",
+            "C": "2^13 / 2^19 - 2",
+            "D": "2^10 / 2^22 – 2"
           },
           "answer": "B",
           "explanation": "luôn phải bớt\n2 IP add phần host\nnên mới có cái -2",
@@ -8425,7 +8425,7 @@ window.EXAM_DATA = {
             "D": "Application Layer"
           },
           "answer": "A",
-          "explanation": "Router là thiết bị mạng hoạt động ở tầng mạng (Network Layer - tầng 3) của mô hình OSI, thực hiện định tuyến gói tin theo địa chỉ IP.",
+          "explanation": "A hub is a basic (dumb device) and has no need for an IP address.",
           "images": [],
           "page": 26,
           "answerSource": "official"
@@ -8443,7 +8443,7 @@ window.EXAM_DATA = {
             "D": "2"
           },
           "answer": "C",
-          "explanation": "A hub is a basic (dumb device) and has no need for an IP address.",
+          "explanation": "",
           "images": [],
           "page": 26,
           "answerSource": "official"
@@ -8642,7 +8642,7 @@ window.EXAM_DATA = {
             "D": "203.29.100.98/255.255.255.240"
           },
           "answer": "C",
-          "explanation": "Với subnet mask 255.255.255.240 (/28), 3 octet đầu đều thuộc phần mạng (NetID). Các địa chỉ A, B, D cùng thuộc mạng 203.29.100.96/28 (dải host .97–.110), trong khi C có octet thứ ba là 103 (thuộc mạng 203.29.103.112/28) nên khác mạng.",
+          "explanation": "cùng mạng là cùng phần netID",
           "images": [],
           "page": 27,
           "answerSource": "official"
@@ -8678,7 +8678,7 @@ window.EXAM_DATA = {
             "D": "Là địa chỉ broadcast"
           },
           "answer": "C",
-          "explanation": "sẽ phải là 172.25.255.255",
+          "explanation": "Theo đáp án đề gốc là C. Lưu ý về mặt kỹ thuật (RFC 1918), dải địa chỉ riêng lớp B là 172.16.0.0 – 172.31.255.255 nên 172.200.25.55 thực chất là địa chỉ công cộng lớp B (có thể đề gốc gõ nhầm octet thứ 2).",
           "images": [],
           "page": 28,
           "answerSource": "official"
@@ -9328,7 +9328,7 @@ window.EXAM_DATA = {
             "D": "Subnetwork address"
           },
           "answer": "B",
-          "explanation": "x\n\ncùng câu hỏi với c1.235\nmà đáp án lại có sự khác biệt",
+          "explanation": "",
           "images": [],
           "page": 32,
           "answerSource": "official"
@@ -9346,7 +9346,7 @@ window.EXAM_DATA = {
             "D": "Tạo đường truyền tin cậy"
           },
           "answer": "A",
-          "explanation": "Đặt gói tin tầng mạng vào các Frame (framing) là dịch vụ đặc trưng của tầng Liên kết dữ liệu; định tuyến thuộc tầng Mạng, mã hóa bit thành tín hiệu thuộc tầng Vật lý và truyền tin cậy đầu-cuối thuộc tầng Giao vận.",
+          "explanation": "x\n\ncùng câu hỏi với c1.235\nmà đáp án lại có sự khác biệt",
           "images": [],
           "page": 32,
           "answerSource": "official"
@@ -9472,7 +9472,7 @@ window.EXAM_DATA = {
             "D": "100BaseT"
           },
           "answer": "D",
-          "explanation": "Mạng Ethernet trên cáp đồng xoắn đôi. ...\nHiện tại phổ biến nhất là 100BASE-TX (fast Ethernet) và 1000BASE-T (gigabit Ethernet)truyền dẫn tốc độ tương ứng 100 Mbit/giây và 1000 Mbit/giây (1 Gbit/s).\nFast Ethernet bao gồm 100BASE-FX, 100BASE-TX, 100Base-T4, v.v...",
+          "explanation": "",
           "images": [],
           "page": 33,
           "answerSource": "official"
@@ -9490,7 +9490,7 @@ window.EXAM_DATA = {
             "D": "10 Gbps"
           },
           "answer": "C",
-          "explanation": "Trong quy ước đặt tên Ethernet, con số đứng đầu '1000' biểu thị tốc độ truyền dữ liệu là 1000 Mbps (tương đương 1 Gbps - Gigabit Ethernet).",
+          "explanation": "Mạng Ethernet trên cáp đồng xoắn đôi. ...\nHiện tại phổ biến nhất là 100BASE-TX (fast Ethernet) và 1000BASE-T (gigabit Ethernet)truyền dẫn tốc độ tương ứng 100 Mbit/giây và 1000 Mbit/giây (1 Gbit/s).\nFast Ethernet bao gồm 100BASE-FX, 100BASE-TX, 100Base-T4, v.v...",
           "images": [],
           "page": 33,
           "answerSource": "official"
@@ -9797,7 +9797,7 @@ window.EXAM_DATA = {
             "D": "Tất cả các phương án trên đều sai"
           },
           "answer": "A",
-          "explanation": "DES (Data Encryption Standard) là thuật toán mã hóa khối sử dụng chung một khóa bí mật (khóa 56 bit thực dùng trong khối 64 bit) cho cả mã hóa và giải mã, thuộc loại mã hóa khóa đối xứng.",
+          "explanation": "Thuật toán DES được sử dụng để mã hóa và giải mã các block (k dữ liệu 64 bit dựa trên một key (khóa mã) 64 bit.",
           "images": [],
           "page": 36,
           "answerSource": "added"
@@ -9815,7 +9815,7 @@ window.EXAM_DATA = {
             "D": "Tất cả các phương án trên đều sai"
           },
           "answer": "B",
-          "explanation": "Thuật toán DES được sử dụng để mã hóa và giải mã các block (k dữ liệu 64 bit dựa trên một key (khóa mã) 64 bit.\n\nRSA là một thuật toán mật mã hóa khóa công khai.\n\n34/195\n\nTiện ích chẩn đoán TRACERT xác định đường đến một đích bằng cách gửi gói echo Giao thức Thông báo\n\nNetstat là 1 công cụ dòng lệnh được sử dụng để theo dõi các kết nối mạng vào và ra có sẵn trên toàn bộ các hệ điều hành",
+          "explanation": "RSA là một thuật toán mật mã hóa khóa công khai.",
           "images": [],
           "page": 36,
           "answerSource": "added"
@@ -9833,7 +9833,7 @@ window.EXAM_DATA = {
             "D": "Kiểm tra lỗi mạng"
           },
           "answer": "B",
-          "explanation": "Lệnh `ipconfig` trên Windows dùng để hiển thị trạng thái cấu hình giao thức TCP/IP hiện tại của các card mạng trên máy tính như địa chỉ IP, Subnet Mask và Default Gateway.",
+          "explanation": "34/195",
           "images": [],
           "page": 36,
           "answerSource": "official"
@@ -9851,7 +9851,7 @@ window.EXAM_DATA = {
             "D": "Kiểm tra lỗi mạng"
           },
           "answer": "A",
-          "explanation": "Lệnh `tracert` trên Windows dùng để dò và hiển thị đường đi (danh sách các router/hop trung gian) mà gói tin đi qua từ máy nguồn đến đích.",
+          "explanation": "Tiện ích chẩn đoán TRACERT xác định đường đến một đích bằng cách gửi gói echo Giao thức Thông báo",
           "images": [],
           "page": 36,
           "answerSource": "official"
@@ -9869,7 +9869,7 @@ window.EXAM_DATA = {
             "D": "Liệt kê tất cả các kết nối vào ra máy tính"
           },
           "answer": "D",
-          "explanation": "Lệnh `netstat` được dùng để liệt kê các kết nối mạng đang hoạt động (vào/ra), các cổng đang lắng nghe (LISTENING) và trạng thái kết nối TCP/UDP trên máy tính.",
+          "explanation": "Netstat là 1 công cụ dòng lệnh được sử dụng để theo dõi các kết nối mạng vào và ra có sẵn trên toàn bộ các hệ điều hành",
           "images": [],
           "page": 36,
           "answerSource": "official"
@@ -9924,10 +9924,7 @@ window.EXAM_DATA = {
           },
           "answer": "A",
           "explanation": "Kết quả gồm các dòng 'Reply from ... bytes=32 time=...ms TTL=...' cùng thống kê Sent/Received/Lost và thời gian RTT là đầu ra đặc trưng của lệnh `ping` trên Windows.",
-          "images": [
-            "assets/images/int1336_p37_1.png",
-            "assets/images/int1336_p37_2.jpg"
-          ],
+          "images": [],
           "page": 36,
           "answerSource": "official"
         },
@@ -9963,7 +9960,9 @@ window.EXAM_DATA = {
           },
           "answer": "D",
           "explanation": "Hình ảnh hiển thị cây giải mã chi tiết từng tầng của gói tin (Frame, Ethernet II, Internet Protocol, UDP, NetBIOS Datagram Service) là giao diện đặc trưng của công cụ phân tích gói tin Wireshark.",
-          "images": [],
+          "images": [
+            "assets/images/int1336_p37_1.png"
+          ],
           "page": 37,
           "answerSource": "official"
         },
@@ -9981,7 +9980,9 @@ window.EXAM_DATA = {
           },
           "answer": "C",
           "explanation": "Kết quả liệt kê từng chặng (hop 1, 2, 3) kèm 3 giá trị thời gian trễ (ms) và tên/IP của các router trung gian đến serverX là đầu ra đặc trưng của lệnh `tracert`.",
-          "images": [],
+          "images": [
+            "assets/images/int1336_p37_2.jpg"
+          ],
           "page": 37,
           "answerSource": "official"
         },
@@ -10250,7 +10251,7 @@ window.EXAM_DATA = {
             "A": "Bấm thứ tự 2 đầu cáp giống nhau",
             "B": "Đổi vị trí các sợi 1, 2 với sợi 3, 6",
             "C": "Một đầu bấm theo chuẩn TIA/EIA T-568A, đầu kia theo chuẩn TIA/EIA T568-B",
-            "D": "Tất cả đều sai là 2 điểm."
+            "D": "Tất cả đều sai"
           },
           "answer": "A",
           "explanation": "Để kết nối hai thiết bị khác loại (như card mạng máy tính với Hub hoặc Switch), ta dùng cáp thẳng (straight-through), tức là bấm thứ tự các sợi dây ở hai đầu cáp giống nhau theo cùng một chuẩn (cùng T568A hoặc cùng T568B).",
@@ -10758,9 +10759,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Trong quá trình truyền thông, các thực thể trong mạng máy tính khi trao đổi thông\ntin với nhau phải tuân theo",
           "options": {
-            "A": "T ập các quy tắc quy ước.",
+            "A": "Tập các quy tắc quy ước.",
             "B": "Liên k ết.",
-            "C": "T ập các dịch vụ.",
+            "C": "Tập các dịch vụ.",
             "D": "Không liên k ết"
           },
           "answer": "A",
@@ -10794,10 +10795,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Trong mạng hình STAR, khi một máy tính có sự cố thì",
           "options": {
-            "A": "Ch ỉ ngừng hoạt động một vài máy tính.",
+            "A": "Chỉ ngừng hoạt động một vài máy tính.",
             "B": "Toàn bộ hệ thống ngừng hoạt động.",
             "C": "Không ảnh hưởng đến hoạt động của hệ thống.",
-            "D": "Ch ỉ ngừng hoạt động máy tính đó."
+            "D": "Chỉ ngừng hoạt động máy tính đó."
           },
           "answer": "D",
           "explanation": "Trong mạng hình sao (Star), mỗi máy tính kết nối độc lập tới thiết bị trung tâm nên khi một máy gặp sự cố thì chỉ máy tính đó ngừng hoạt động, không làm gián đoạn các máy khác.",
@@ -10812,10 +10813,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Mạng kiểu điểm- điểm gọi là mạng",
           "options": {
-            "A": "Chuy ển mạch gói.",
-            "B": "Chuy ển tiếp khung.",
-            "C": "Chuy ển mạch kênh.",
-            "D": "L ưu và gửi tiếp (Store - and - Forward)."
+            "A": "Chuyển mạch gói.",
+            "B": "Chuyển tiếp khung.",
+            "C": "Chuyển mạch kênh.",
+            "D": "Lưu và gửi tiếp (Store - and - Forward)."
           },
           "answer": "D",
           "explanation": "Mạng kiểu điểm-điểm (Point-to-Point) còn gọi là mạng lưu và gửi tiếp (Store-and-Forward) vì các nút trung gian tiếp nhận, lưu trữ tạm thời rồi chuyển tiếp gói tin.",
@@ -10831,8 +10832,8 @@ window.EXAM_DATA = {
           "question": "Loại cáp xoắn đôi phổ biến nhất được sử dụng trong các mạng LAN là",
           "options": {
             "A": "UTP (10BaseT).",
-            "B": "C ấp sợi quang",
-            "C": "C ấp đồng trục.",
+            "B": "Cấp sợi quang",
+            "C": "Cấp đồng trục.",
             "D": "10 Base T"
           },
           "answer": "A",
@@ -10866,8 +10867,8 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Cáp nối có khoảng cách xa, sử dụng Repeater để",
           "options": {
-            "A": "Gi ảm độ trễ.",
-            "B": "Ch ống suy hao",
+            "A": "Giảm độ trễ.",
+            "B": "Chống suy hao",
             "C": "Tri ệt tiếng vọng.",
             "D": "Khuế ch đại tín hiệu."
           },
@@ -10939,7 +10940,7 @@ window.EXAM_DATA = {
           "question": "Quá trình chia dữ liệu thành các gói có kích thước quy định gọi là quá trình",
           "options": {
             "A": "Đóng gói dữ liệu.",
-            "B": "Truy ền số liệu.",
+            "B": "Truyền số liệu.",
             "C": "Phân m ảnh",
             "D": "Phân m ảnh và đóng gói."
           },
@@ -10959,7 +10960,7 @@ window.EXAM_DATA = {
             "A": "Phân m ảnh dữ liệu",
             "B": "Mã hoá và nén dữ liệu",
             "C": "Đóng gói dữ liệu.",
-            "D": "Truy ền số liệu."
+            "D": "Truyền số liệu."
           },
           "answer": "C",
           "explanation": "Quá trình thêm thông tin điều khiển (header) vào đầu mỗi đơn vị dữ liệu ở mỗi tầng được gọi là đóng gói dữ liệu (Encapsulation).",
@@ -10995,7 +10996,7 @@ window.EXAM_DATA = {
             "A": "Có cấ u trúc đa tầng.",
             "B": "Nhi ều tầng.",
             "C": "Theo l ớp.",
-            "D": "T ập hợp."
+            "D": "Tập hợp."
           },
           "answer": "A",
           "explanation": "Các mạng máy tính được thiết kế và cài đặt theo quan điểm có cấu trúc đa tầng nhằm phân chia bài toán truyền thông phức tạp thành các tầng độc lập, dễ chuẩn hóa.",
@@ -11012,8 +11013,8 @@ window.EXAM_DATA = {
           "options": {
             "A": "Qua giao di ện giữa 2 tầng",
             "B": "Gián ti ếp",
-            "C": "T ại bộ nhớđệm",
-            "D": "Tr ực tiếp"
+            "C": "Tại bộ nhớđệm",
+            "D": "Trực tiếp"
           },
           "answer": "B",
           "explanation": "Trừ tầng Vật lý truyền trực tiếp chuỗi bit, dữ liệu giữa hai tầng đồng cấp thứ i ở hai hệ thống được truyền gián tiếp xuống các tầng dưới qua các giao diện tầng.",
@@ -11046,7 +11047,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Chức năng của tầng trình bày là chuyển đổi...",
           "options": {
-            "A": "C ấu trúc thông tin về cấu trúc khung.",
+            "A": "Cấu trúc thông tin về cấu trúc khung.",
             "B": "Khuôn dạ ng của gói tin.",
             "C": "Ngôn ng ữ người sử dụng về ngôn ngữ chung của mạng",
             "D": "Các phiên truyề n thông giữa các thực thể."
@@ -11065,9 +11066,9 @@ window.EXAM_DATA = {
           "question": "Chức năng của tầng vận chuyển là ....",
           "options": {
             "A": "Đóng gói và vận chuyển thông tin",
-            "B": "V ận chuyển thông tin giữa các máy chủ (End to End).",
+            "B": "Vận chuyển thông tin giữa các máy chủ (End to End).",
             "C": "Phân m ảnh và đóng gói dữ liệu.",
-            "D": "Ki ểm soát lỗi và luồng dữ liệu."
+            "D": "Kiểm soát lỗi và luồng dữ liệu."
           },
           "answer": "B",
           "explanation": "Chức năng chính của tầng Vận chuyển (Transport) là đảm bảo vận chuyển thông tin xuyên suốt từ đầu cuối đến đầu cuối (End-to-End) giữa các máy chủ.",
@@ -11082,10 +11083,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Chức năng của tầng mạng là ....",
           "options": {
-            "A": "Th ực hiện chuyển mạch.",
+            "A": "Thực hiện chuyển mạch.",
             "B": "Đóng gói dữ liệu",
-            "C": "Th ực hiện chọn đường",
-            "D": "Ki ểm soát lỗi và luồng dữ liệu."
+            "C": "Thực hiện chọn đường",
+            "D": "Kiểm soát lỗi và luồng dữ liệu."
           },
           "answer": "C",
           "explanation": "Chức năng cốt lõi của tầng Mạng (Network) là đánh địa chỉ logic và thực hiện chọn đường (Routing) cho các gói tin đi qua liên mạng.",
@@ -11101,9 +11102,9 @@ window.EXAM_DATA = {
           "question": "Chức năng của tầng liên kết dữ liệu là ....",
           "options": {
             "A": "Đóng gói dữ liệu",
-            "B": "V ận chuyển thông tin giữa các máy chủ (End to End).",
-            "C": "Ch ọn đường",
-            "D": "T ạo khung thông tin (Frame),"
+            "B": "Vận chuyển thông tin giữa các máy chủ (End to End).",
+            "C": "Chọn đường",
+            "D": "Tạo khung thông tin (Frame),"
           },
           "answer": "D",
           "explanation": "Tầng Liên kết dữ liệu (Data Link) có chức năng đóng gói dữ liệu từ tầng mạng thành các khung thông tin (Frame) để truyền trên liên kết vật lý.",
@@ -11119,9 +11120,9 @@ window.EXAM_DATA = {
           "question": "Chức năng của tầng vật lý là ...",
           "options": {
             "A": "Đảm bảo các yêu cầu truyền/nhận các chuỗi bít qua các phương tiện vật lý.",
-            "B": "Ki ểm soát lỗi và luồng dữ liệu.",
+            "B": "Kiểm soát lỗi và luồng dữ liệu.",
             "C": "Phân m ảnh và đóng gói dữ liệu.",
-            "D": "T ạo khung thông tin"
+            "D": "Tạo khung thông tin"
           },
           "answer": "A",
           "explanation": "Tầng Vật lý (Physical) đảm bảo các yêu cầu về cơ, điện, hàm và thủ tục để truyền/nhận các chuỗi bit qua môi trường truyền dẫn vật lý.",
@@ -11136,10 +11137,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Kiểm soát lỗi và kiểm soát luồng dữ liệu được thực hiện bởi ...",
           "options": {
-            "A": "T ầng liên kết dữ liệu.",
-            "B": "T ầng vật lý.",
-            "C": "T ầng vận chuyển",
-            "D": "T ầng mạng."
+            "A": "Tầng liên kết dữ liệu.",
+            "B": "Tầng vật lý.",
+            "C": "Tầng vận chuyển",
+            "D": "Tầng mạng."
           },
           "answer": "A",
           "explanation": "Trong mô hình OSI, bên cạnh việc tạo khung (Frame), tầng Liên kết dữ liệu thực hiện chức năng kiểm soát lỗi và kiểm soát luồng dữ liệu trên đường truyền.",
@@ -11154,10 +11155,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Các giao thức ứng dụng hoạt động trên...",
           "options": {
-            "A": "T ầng phiên.",
-            "B": "T ầng trình bày.",
-            "C": "T ầng liên kết dữ liệu.",
-            "D": "T ầng ứng dụng."
+            "A": "Tầng phiên.",
+            "B": "Tầng trình bày.",
+            "C": "Tầng liên kết dữ liệu.",
+            "D": "Tầng ứng dụng."
           },
           "answer": "D",
           "explanation": "Các giao thức phục vụ trực tiếp cho người dùng và phần mềm (như HTTP, FTP, SMTP, DNS) hoạt động tại tầng Ứng dụng (Application).",
@@ -11210,7 +11211,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Trao đổi dữ liệu giữa các thành phần của mạng",
             "B": "Đảm bảo độ tin cậy cao",
-            "C": "H ướng liên kết",
+            "C": "Hướng liên kết",
             "D": "Không liên k ết."
           },
           "answer": "C",
@@ -11244,7 +11245,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Giao thức IP là giao thức....",
           "options": {
-            "A": "H ướng liên kết",
+            "A": "Hướng liên kết",
             "B": "Không liên k ết",
             "C": "Yêu c ầu kiểm soát luồng và kiểm soát lỗi",
             "D": "Đòi hỏi độ tin cậy cao trong quá trình trao đổi thông tin"
@@ -11316,9 +11317,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "ICMP là giao thức điều khiển của tầng IP, sử dụng để thông báo...",
           "options": {
-            "A": "L ỗi và các thông tin trạng thái khác.",
+            "A": "Lỗi và các thông tin trạng thái khác.",
             "B": "Độ tin cậy của giao thức.",
-            "C": "Ki ểm soát luồng,",
+            "C": "Kiểm soát luồng,",
             "D": "Khi các gói tin không theo th ứ tự"
           },
           "answer": "A",
@@ -11334,8 +11335,8 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "ARP tìm địa chỉ vật lý của trạm đích để tầng ....",
           "options": {
-            "A": "M ạng phân đoạn dữ liệu.",
-            "B": "V ật lý chuyển đổi khung thông tin thành chuỗi bit.",
+            "A": "Mạng phân đoạn dữ liệu.",
+            "B": "Vật lý chuyển đổi khung thông tin thành chuỗi bit.",
             "C": "Liên k ết dữ liệu xây dựng khung thông tin (Frame).",
             "D": "Liên k ết dữ liệu điều khiển liên kết logic"
           },
@@ -11352,10 +11353,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Internet là :",
           "options": {
-            "A": "M ạng máy tính toàn cầu",
-            "B": "M ạng của các máy tính toàn cầu kết nối lại với nhau theo giao thức TCP/IP",
-            "C": "M ạng của các mạng con kết nối lại với nhau",
-            "D": "M ạng diện rộng"
+            "A": "Mạng máy tính toàn cầu",
+            "B": "Mạng của các máy tính toàn cầu kết nối lại với nhau theo giao thức TCP/IP",
+            "C": "Mạng của các mạng con kết nối lại với nhau",
+            "D": "Mạng diện rộng"
           },
           "answer": "B",
           "explanation": "Internet là mạng máy tính toàn cầu kết nối hàng tỷ thiết bị và các mạng con trên thế giới dựa trên bộ giao thức chuẩn TCP/IP.",
@@ -11409,7 +11410,7 @@ window.EXAM_DATA = {
             "A": "D ữ liệu của người sử dụng.",
             "B": "V ề kiểm soát lỗi và luồng dữ liệu",
             "C": "Điều khiển được quy định riêng cho mỗi phương pháp",
-            "D": "B ảng chọn đường"
+            "D": "Bảng chọn đường"
           },
           "answer": "C",
           "explanation": "Thẻ bài (Token) là đơn vị dữ liệu đặc biệt lưu chuyển trên mạng, có kích thước và nội dung gồm các thông tin điều khiển được quy định riêng cho từng phương pháp truy nhập.",
@@ -11496,9 +11497,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Các trạm của mạng cục bộ Token Ring hoạt động như là một bộ chuyển tiếp\n(Repeater) hỗ trợ cho sự ….",
           "options": {
-            "A": "Gi ảm thời gian trễ tín hiệu",
-            "B": "Gi ảm lưu lượng đường truyền",
-            "C": "Gi ảm khả năng suy hao",
+            "A": "Giảm thời gian trễ tín hiệu",
+            "B": "Giảm lưu lượng đường truyền",
+            "C": "Giảm khả năng suy hao",
             "D": "Khuế ch đại tín hiệu suy hao"
           },
           "answer": "D",
@@ -11515,8 +11516,8 @@ window.EXAM_DATA = {
           "question": "Nếu thiết bị trung tâm trong mạng LAN hình sao (STAR) khi có sự cố......",
           "options": {
             "A": "S ẽ ngừng hoạt động toàn bộ hệ thống.",
-            "B": "Ch ỉảnh hướng đến trạm có sự cố.",
-            "C": "Ch ỉảnh hướng đến một phần của hệ thống",
+            "B": "Chỉảnh hướng đến trạm có sự cố.",
+            "C": "Chỉảnh hướng đến một phần của hệ thống",
             "D": "Không ảnh hưởng tới hoạt động toàn bộ hệ thống."
           },
           "answer": "A",
@@ -11550,9 +11551,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Liên mạng có thểđược liên kết bởi LAN to LAN, LAN to WAN và .....",
           "options": {
-            "A": "M ạng chuyển mạch kênh",
-            "B": "M ạng ISDN",
-            "C": "M ạng chuyển gói",
+            "A": "Mạng chuyển mạch kênh",
+            "B": "Mạng ISDN",
+            "C": "Mạng chuyển gói",
             "D": "WAN to WAN."
           },
           "answer": "D",
@@ -11568,10 +11569,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "ISDN có 3 loại kênh cơ bản: kênh D, kênh B và kênh H, được phân biệt với nhau\nvề:",
           "options": {
-            "A": "C ấu hình mạng.",
-            "B": "Ch ức năng các thành phần mạng",
-            "C": "Ch ức năng và tốc độ",
-            "D": "T ốc độ trao đổi thông tin"
+            "A": "Cấu hình mạng.",
+            "B": "Chức năng các thành phần mạng",
+            "C": "Chức năng và tốc độ",
+            "D": "Tốc độ trao đổi thông tin"
           },
           "answer": "C",
           "explanation": "Trong mạng ISDN, ba loại kênh cơ bản là kênh B (64 Kbps truyền dữ liệu/thoại), kênh D (16/64 Kbps truyền báo hiệu) và kênh H (tốc độ cao) được phân biệt về chức năng và tốc độ.",
@@ -11640,10 +11641,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Mạng Frame Relay được gọi là mạng ......",
           "options": {
-            "A": "Chuy ển mạch gói tốc độ cao.",
+            "A": "Chuyển mạch gói tốc độ cao.",
             "B": "ISDN t ốc độ cao",
-            "C": "Chuy ển mach gói.",
-            "D": "Chuy ển mạch kênh."
+            "C": "Chuyển mach gói.",
+            "D": "Chuyển mạch kênh."
           },
           "answer": "A",
           "explanation": "Frame Relay loại bỏ bớt các cơ chế kiểm soát lỗi và luồng ở các nút trung gian so với X.25 nên được gọi là mạng chuyển mạch gói tốc độ cao.",
@@ -11659,7 +11660,7 @@ window.EXAM_DATA = {
           "question": "Dữ liệu trong mạng Frame Relay được tổ chức thành các khung có độ dài.....",
           "options": {
             "A": "1500 byte",
-            "B": "C ốđịnh",
+            "B": "Cốđịnh",
             "C": "4096 byte.",
             "D": "Không c ốđịnh"
           },
@@ -11676,9 +11677,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "SMDS là một ....",
           "options": {
-            "A": "Ph ương pháp.",
-            "B": "D ịch vụ truyền số liệu",
-            "C": "Gi ải thuật",
+            "A": "Phương pháp.",
+            "B": "Dịch vụ truyền số liệu",
+            "C": "Giải thuật",
             "D": "Công nghệ truyền số liệu"
           },
           "answer": "B",
@@ -11751,7 +11752,7 @@ window.EXAM_DATA = {
             "A": "Các ph ương tiện vô tuyến",
             "B": "Cáp đồng trục.",
             "C": "Đôi dây cáp đồng thông thường.",
-            "D": "C ấp sợi quang"
+            "D": "Cấp sợi quang"
           },
           "answer": "C",
           "explanation": "Công nghệ đường dây thuê bao số DSL tận dụng dải tần số cao (trên dải tần thoại) để truyền dữ liệu tốc độ cao ngay trên đôi dây cáp đồng điện thoại thông thường.",
@@ -11767,7 +11768,7 @@ window.EXAM_DATA = {
           "question": "Công nghệ ADSLlà công nghệđường dây thuê bao số truy nhập......",
           "options": {
             "A": "Không đối xứng",
-            "B": "Ng ẫu nhiên.",
+            "B": "Ngẫu nhiên.",
             "C": "Tu ần tự",
             "D": "Đối xứng"
           },
@@ -11784,10 +11785,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "VoPN là công nghệ truyền thoại thời gian thực sử dụng hệ thống.....",
           "options": {
-            "A": "Chuy ển mạch đa giao thức MPLS",
-            "B": "Chuy ển mạch kênh",
-            "C": "Chuy ển mạch gói.",
-            "D": "Chuy ển mạch ATM"
+            "A": "Chuyển mạch đa giao thức MPLS",
+            "B": "Chuyển mạch kênh",
+            "C": "Chuyển mạch gói.",
+            "D": "Chuyển mạch ATM"
           },
           "answer": "C",
           "explanation": "VoIP (trong đề ghi nhầm là VoPN) là công nghệ truyền tiếng nói thời gian thực sử dụng hệ thống mạng chuyển mạch gói thay cho chuyển mạch kênh truyền thống.",
@@ -11802,10 +11803,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Nhằm đảm bảo chất lượng dịch vụ VoPN, yêu cầu tỉ lệ mất gói là.....",
           "options": {
-            "A": "Nh ỏ hơn 20%.",
-            "B": "Nh ỏ hơn 10%",
-            "C": "Nh ỏ hơn 5%.",
-            "D": "Nh ỏ hơn 2%."
+            "A": "Nhỏ hơn 20%.",
+            "B": "Nhỏ hơn 10%",
+            "C": "Nhỏ hơn 5%.",
+            "D": "Nhỏ hơn 2%."
           },
           "answer": "D",
           "explanation": "Để đảm bảo chất lượng dịch vụ thoại thời gian thực (VoIP) nghe rõ ràng, tỉ lệ mất gói cho phép phải rất thấp, yêu cầu nhỏ hơn 2%.",
@@ -11823,7 +11824,8 @@ window.EXAM_DATA = {
             "A": "IP",
             "B": "Sai",
             "C": "UDP",
-            "D": "HTTP e TCP"
+            "D": "HTTP",
+            "E": "TCP"
           },
           "answer": "A",
           "explanation": "Dịch vụ VoIP (Voice over Internet Protocol) là công nghệ truyền thoại sử dụng giao thức mạng IP trên hạ tầng chuyển mạch gói.",
@@ -11838,10 +11840,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Chuẩn H.323 là một tập các giao thức và thủ tục cung cấp các dịch vụđa phương\ntiện với thời gian thực qua mạng......",
           "options": {
-            "A": "M ạng đường dài WAN",
+            "A": "Mạng đường dài WAN",
             "B": "LAN, MAN, WAN",
-            "C": "Chuy ển mạch gói.",
-            "D": "Chuy ển mạch kênh."
+            "C": "Chuyển mạch gói.",
+            "D": "Chuyển mạch kênh."
           },
           "answer": "C",
           "explanation": "Chuẩn ITU-T H.323 định nghĩa bộ giao thức và thủ tục cung cấp dịch vụ truyền thông đa phương tiện thời gian thực qua các mạng chuyển mạch gói.",
@@ -11857,8 +11859,8 @@ window.EXAM_DATA = {
           "question": "MPLS cung cấp dịch vụ thống nhất cho mạng chuyển mạch kênh dựa trên các\nthiết bị .......",
           "options": {
             "A": "Router",
-            "B": "K ết nối liên mạng",
-            "C": "Chuy ển mạch tốc độ cao",
+            "B": "Kết nối liên mạng",
+            "C": "Chuyển mạch tốc độ cao",
             "D": "Gateway"
           },
           "answer": "C",
@@ -11874,10 +11876,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Kích thước gói tin MPLS như thế nào so với kích thước tế bào ATM.",
           "options": {
-            "A": "L ớn hơn nhiều",
-            "B": "Nh ỏ hơn nhiều.",
-            "C": "C ốđịnh",
-            "D": "B ằng 53 byte"
+            "A": "Lớn hơn nhiều",
+            "B": "Nhỏ hơn nhiều.",
+            "C": "Cốđịnh",
+            "D": "Bằng 53 byte"
           },
           "answer": "A",
           "explanation": "Gói tin MPLS thường đóng gói các gói IP/Frame có kích thước thay đổi lên tới hàng nghìn byte nên lớn hơn nhiều so với tế bào ATM cố định 53 byte.",
@@ -11894,8 +11896,8 @@ window.EXAM_DATA = {
           "options": {
             "A": "Phân tán",
             "B": "Phân tán, theo các chu ẩn mở",
-            "C": "T ập trung",
-            "D": "T ập trung và theo các chuẩn mở"
+            "C": "Tập trung",
+            "D": "Tập trung và theo các chuẩn mở"
           },
           "answer": "B",
           "explanation": "Chuyển mạch mềm (Softswitch) được thiết kế theo cấu trúc phân tán (tách biệt điều khiển cuộc gọi và chuyển tải phương tiện) dựa trên các chuẩn giao diện mở.",
@@ -11910,10 +11912,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Chuyển mạch mềm có khả năng tích hợp các ứng dụng....",
           "options": {
-            "A": "C ủa người sử dụng khác nhau",
-            "B": "C ủa người sử dụng và nhà cung cấp dịch vụ",
-            "C": "C ủa nhà sản xuất thiết bị khác nhau",
-            "D": "C ủa nhà cung cấp dịch vụ khác nhau"
+            "A": "Của người sử dụng khác nhau",
+            "B": "Của người sử dụng và nhà cung cấp dịch vụ",
+            "C": "Của nhà sản xuất thiết bị khác nhau",
+            "D": "Của nhà cung cấp dịch vụ khác nhau"
           },
           "answer": "D",
           "explanation": "Nhờ sử dụng các giao diện và API chuẩn mở ở lớp ứng dụng, chuyển mạch mềm cho phép tích hợp linh hoạt các ứng dụng của nhiều nhà cung cấp dịch vụ khác nhau.",
@@ -11929,8 +11931,8 @@ window.EXAM_DATA = {
           "question": "Mạng hội tụ là một mạng .....",
           "options": {
             "A": "Tích h ợp cơ sở hạ tầng của các mạng truyền thông hiện có",
-            "B": "Chuy ển mạch gói",
-            "C": "Truy ền tín hiệu thoại",
+            "B": "Chuyển mạch gói",
+            "C": "Truyền tín hiệu thoại",
             "D": "Thông minh"
           },
           "answer": "A",
@@ -11964,10 +11966,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Mạng NGN hội tụ những ưu điểm của công nghệ......",
           "options": {
-            "A": "Chuy ển mạch kênh và chuyển mạch gói",
-            "B": "Chuy ển mạch gói.",
-            "C": "Chuy ển mạch đa giao thức MPLS",
-            "D": "Chuy ển mạch kênh"
+            "A": "Chuyển mạch kênh và chuyển mạch gói",
+            "B": "Chuyển mạch gói.",
+            "C": "Chuyển mạch đa giao thức MPLS",
+            "D": "Chuyển mạch kênh"
           },
           "answer": "A",
           "explanation": "Mạng thế hệ sau NGN hội tụ những ưu điểm nổi bật của cả công nghệ chuyển mạch kênh (đảm bảo QoS, độ tin cậy) và chuyển mạch gói (hiệu suất cao, đa dịch vụ).",
@@ -11982,9 +11984,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Bảo vệ các tài nguyên thông tin trên mạng là cần thiết và cấp bách, vì....",
           "options": {
-            "A": "B ảo vệ các máy vhủ.",
+            "A": "Bảo vệ các máy vhủ.",
             "B": "Nhi ều người sử dụng và phân tán về mặt vật lý",
-            "C": "Ch ống nghe trộm thông tin.",
+            "C": "Chống nghe trộm thông tin.",
             "D": "Các máy tính được nối thành mạng."
           },
           "answer": "B",
@@ -12001,9 +12003,9 @@ window.EXAM_DATA = {
           "question": "An toàn mạng theo nghĩa là bảo vệ và đảm bảo an toàn .....",
           "options": {
             "A": "Tài nguyên củ a mạng.",
-            "B": "Ph ần cứng của mạng.",
+            "B": "Phần cứng của mạng.",
             "C": "Kho dữ liệu.",
-            "D": "Ph ần mềm trên mạng"
+            "D": "Phần mềm trên mạng"
           },
           "answer": "A",
           "explanation": "An toàn mạng theo nghĩa tổng quát là việc bảo vệ và đảm bảo an toàn cho toàn bộ tài nguyên của mạng (bao gồm phần cứng, phần mềm và dữ liệu).",
@@ -12021,7 +12023,7 @@ window.EXAM_DATA = {
             "A": "Can thi ệp vào các hoạt động của người sử dụng",
             "B": "Can thi ệp vào các hoạt động của mạng.",
             "C": "T ừ chối dịch vụ.",
-            "D": "N ội dung thông tin và luồng thông tin thay đổi"
+            "D": "Nội dung thông tin và luồng thông tin thay đổi"
           },
           "answer": "D",
           "explanation": "Vi phạm an toàn thông tin được hiểu là khi nội dung thông tin và luồng thông tin truyền trên mạng bị truy cập trái phép, đánh cắp hoặc thay đổi.",
@@ -12055,9 +12057,9 @@ window.EXAM_DATA = {
           "question": "Mật mã là quá trình chuyển đối thông tin bản rõ sang.....",
           "options": {
             "A": "Không được quyền truy xuất",
-            "B": "D ạng mã hóa (Encryption).",
-            "C": "Ph ủ nhận.",
-            "D": "D ạng từ chối dịch vụ."
+            "B": "Dạng mã hóa (Encryption).",
+            "C": "Phủ nhận.",
+            "D": "Dạng từ chối dịch vụ."
           },
           "answer": "B",
           "explanation": "Mật mã hóa là quá trình chuyển đổi thông tin từ dạng bản rõ (Plaintext) sang dạng đã được mã hóa (Ciphertext/Encryption) để bảo vệ nội dung.",
@@ -12074,7 +12076,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Không th ể chối bỏ các thao tác đã được thực hiện.",
             "B": "Không được quyền truy xuất.",
-            "C": "Ph ủ nhận các thao tác đã được thực hiện.",
+            "C": "Phủ nhận các thao tác đã được thực hiện.",
             "D": "T ừ chối dịch vụ."
           },
           "answer": "A",
@@ -12110,8 +12112,8 @@ window.EXAM_DATA = {
           "options": {
             "A": "Độ tin cậy thấp.",
             "B": "Loạ i bỏ các gói tin trùng nhau khi nhận",
-            "C": "Ki ểm soát luồng.",
-            "D": "Ki ểm soát lỗi."
+            "C": "Kiểm soát luồng.",
+            "D": "Kiểm soát lỗi."
           },
           "answer": "A",
           "explanation": "Câu hỏi bị thiếu từ 'không' (truyền dữ liệu theo phương thức không liên kết - Connectionless): phương thức này có độ tin cậy thấp và không có các cơ chế B, C, D.",
@@ -12145,8 +12147,8 @@ window.EXAM_DATA = {
           "question": "Khẳng định nào sau đây là đúng nói cấu trúc vật lý của mạng là:",
           "options": {
             "A": "Các d ịch vụ mạng.",
-            "B": "C ấu hình mạng (Topology )",
-            "C": "Ph ương tiện truyền",
+            "B": "Cấu hình mạng (Topology )",
+            "C": "Phương tiện truyền",
             "D": "Giao th ức mạng (Protocol)."
           },
           "answer": "B",
@@ -12162,9 +12164,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào sau đây là đúng khi nói mạng có cấu trúc điểm- điểm là.",
           "options": {
-            "A": "N ối từng cặp node lại với nhau theo một hình học xác định.",
-            "B": "M ạng lưu và gửi tiếp (Store - and - Forward).",
-            "C": "M ạng quảng bá.",
+            "A": "Nối từng cặp node lại với nhau theo một hình học xác định.",
+            "B": "Mạng lưu và gửi tiếp (Store - and - Forward).",
+            "C": "Mạng quảng bá.",
             "D": "Các node trung gian: ti ếp nhận, lưu trữ tạm thời và gửi tiếp thông tin."
           },
           "answer": "A",
@@ -12182,8 +12184,8 @@ window.EXAM_DATA = {
           "options": {
             "A": "Hi ệu suất sử dụng đường truyền thấp. Chiếm dụng nhiều tài nguyên",
             "B": "Độ trễ lớn, tốn nhiều thời gian để thiết lập đường truyền và xử lý tại các node.",
-            "C": "T ốc độ trao đổi thông tin thấp.",
-            "D": "Kh ả năng đụng độ thông tin (Collision) thấp."
+            "C": "Tốc độ trao đổi thông tin thấp.",
+            "D": "Khả năng đụng độ thông tin (Collision) thấp."
           },
           "answer": "B",
           "explanation": "Nhược điểm chính của mạng điểm-điểm là độ trễ truyền dẫn lớn do mất thời gian thiết lập đường truyền và xử lý lưu - chuyển tiếp tại từng nút trung gian.",
@@ -12198,9 +12200,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào sau đây là đúng khi nói vềđặc trưng của mạng quảng bá.",
           "options": {
-            "A": "N ối từng cặp node lại với nhau theo một hình học xác định.",
-            "B": "T ất cả các node cùng truy nhập chung trên một đường truyền vật lý.",
-            "C": "Kh ả năng đụng độ thông tin (Collision) thấp.",
+            "A": "Nối từng cặp node lại với nhau theo một hình học xác định.",
+            "B": "Tất cả các node cùng truy nhập chung trên một đường truyền vật lý.",
+            "C": "Khả năng đụng độ thông tin (Collision) thấp.",
             "D": "Các node trung gian: ti ếp nhận, lưu trữ tạm thời và gửi tiếp thông tin."
           },
           "answer": "B",
@@ -12237,7 +12239,7 @@ window.EXAM_DATA = {
             "A": "Thi ết lập liên kết và giải phóng liên kết giữa 2 thực thể.",
             "B": "Thi ết lập liên kết logic, truyền dữ liệu và giải phóng liên kết giữa 2 thực thể.",
             "C": "Thi ết lập liên kết vật lý, truyền dữ liệu và giải phóng liên kết giữa 2 thực thể.",
-            "D": "Truy ền dữ liệu giữa 2 thực thể."
+            "D": "Truyền dữ liệu giữa 2 thực thể."
           },
           "answer": "C",
           "explanation": "Mạng chuyển mạch kênh hoạt động qua 3 giai đoạn tuần tự: thiết lập liên kết vật lý dành riêng, truyền dữ liệu và giải phóng liên kết giữa hai thực thể.",
@@ -12327,7 +12329,7 @@ window.EXAM_DATA = {
             "A": "Đường truyền logic.",
             "B": "Đường ảo.",
             "C": "Đường truyền vật lý.",
-            "D": "K ết nối ảo."
+            "D": "Kết nối ảo."
           },
           "answer": "C",
           "explanation": "Trong kỹ thuật chuyển mạch kênh (Circuit Switching), trước khi trao đổi thông tin hệ thống phải thiết lập một đường truyền vật lý dành riêng nối giữa hai thực thể.",
@@ -12344,7 +12346,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Định tuyến (Routing).",
             "B": "Điều khiển liên kết.",
-            "C": "Ki ểm soát lỗi, kiểm soát luồng.",
+            "C": "Kiểm soát lỗi, kiểm soát luồng.",
             "D": "Điều khiển lưu lượng và đồng bộ hoá."
           },
           "answer": "A",
@@ -12396,10 +12398,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Các tầng của mô hình OSI theo thứ tự nào dưới đây ?.",
           "options": {
-            "A": "V ật lý, liên kết dữ liệu, mạng, vận tải, phiên, trình diễn và ứng dụng.",
-            "B": "V ật lý, liên kết dữ liệu, mạng, TCP, IP, phiên và ứng dụng.",
-            "C": "V ật lý, liên kết dữ liệu, vận tải, mạng, trình diễn, phiên và ứng dụng.",
-            "D": "V ật lý, liên kết dữ liệu, vận tải, mạng, phiên, trình diễn và ứng dụng."
+            "A": "Vật lý, liên kết dữ liệu, mạng, vận tải, phiên, trình diễn và ứng dụng.",
+            "B": "Vật lý, liên kết dữ liệu, mạng, TCP, IP, phiên và ứng dụng.",
+            "C": "Vật lý, liên kết dữ liệu, vận tải, mạng, trình diễn, phiên và ứng dụng.",
+            "D": "Vật lý, liên kết dữ liệu, vận tải, mạng, phiên, trình diễn và ứng dụng."
           },
           "answer": "A",
           "explanation": "Thứ tự 7 tầng của mô hình OSI từ dưới lên trên (tầng 1 đến tầng 7) lần lượt là: Vật lý, Liên kết dữ liệu, Mạng, Vận tải, Phiên, Trình diễn và Ứng dụng.",
@@ -12414,7 +12416,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Gói dữ liệu trong một tầng bất kỳ gồm những thành phần nào ?.",
           "options": {
-            "A": "M ột giao thức.",
+            "A": "Một giao thức.",
             "B": "Datagram",
             "C": "Header.",
             "D": "D ữ liệu của tầng kề trên."
@@ -12452,8 +12454,8 @@ window.EXAM_DATA = {
           "options": {
             "A": "LLC",
             "B": "MAC.",
-            "C": "V ật lý.",
-            "D": "M ạng."
+            "C": "Vật lý.",
+            "D": "Mạng."
           },
           "answer": "B",
           "explanation": "Tầng con MAC (Medium Access Control) thuộc tầng Liên kết dữ liệu chịu trách nhiệm điều khiển truy nhập môi trường truyền, cho phép nhiều thiết bị chia sẻ cùng một đường truyền.",
@@ -12470,8 +12472,8 @@ window.EXAM_DATA = {
           "options": {
             "A": "LLC",
             "B": "MAC",
-            "C": "M ạng.",
-            "D": "V ật lý."
+            "C": "Mạng.",
+            "D": "Vật lý."
           },
           "answer": "A",
           "explanation": "Tầng con LLC (Logical Link Control) nằm phía trên tầng con MAC có nhiệm vụ thiết lập, duy trì và giải phóng liên kết logic giữa các thiết bị truyền thông.",
@@ -12486,10 +12488,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Điểm truy nhập dịch vụ SAP (Service Access Point) là gì ?",
           "options": {
-            "A": "N ơi hoạt động của các dịch vụ.",
-            "B": "N ơi trao cung cấp dịch vụ các tầng kề nhau.",
+            "A": "Nơi hoạt động của các dịch vụ.",
+            "B": "Nơi trao cung cấp dịch vụ các tầng kề nhau.",
             "C": "Giao di ện của 2 tầng kề nhau",
-            "D": "N ơi cung cấp dịch vụ của tầng dưới cho các hoạt động tầng trên."
+            "D": "Nơi cung cấp dịch vụ của tầng dưới cho các hoạt động tầng trên."
           },
           "answer": "D",
           "explanation": "Điểm truy nhập dịch vụ SAP (Service Access Point) là giao diện logic nơi tầng dưới cung cấp các dịch vụ của mình cho các thực thể hoạt động ở tầng kề trên.",
@@ -12504,10 +12506,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Tầng nào xác định giao diện giữa người sử dụng và môi trường OSI ?.",
           "options": {
-            "A": "T ầng ứng dụng",
-            "B": "T ầng vận chuyển",
-            "C": "T ầng trình bày",
-            "D": "T ầng phiên"
+            "A": "Tầng ứng dụng",
+            "B": "Tầng vận chuyển",
+            "C": "Tầng trình bày",
+            "D": "Tầng phiên"
           },
           "answer": "A",
           "explanation": "Tầng Ứng dụng (Application Layer) là tầng trên cùng của mô hình OSI, xác định giao diện tương tác trực tiếp giữa người sử dụng/ứng dụng và môi trường mạng OSI.",
@@ -12522,10 +12524,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Tầng nào dưới đây thiết lập, duy trì, huỷ bỏ “các giao dịch\" giữa các thực thểđầu\ncuối ?.",
           "options": {
-            "A": "T ầng liên kết dữ liệu",
-            "B": "T ầng phiên",
-            "C": "T ầng mạng",
-            "D": "T ầng vật lý"
+            "A": "Tầng liên kết dữ liệu",
+            "B": "Tầng phiên",
+            "C": "Tầng mạng",
+            "D": "Tầng vật lý"
           },
           "answer": "B",
           "explanation": "Tầng Phiên (Session Layer) đảm nhiệm việc thiết lập, duy trì, đồng bộ hóa và hủy bỏ các phiên giao dịch giữa các thực thể đầu cuối.",
@@ -12540,10 +12542,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Tầng nào có liên quan đến các giao thức trao đổi dữ liệu ?.",
           "options": {
-            "A": "T ầng mạng",
-            "B": "T ầng vận chuyển",
-            "C": "T ầng liên kết dữ liệu",
-            "D": "T ầng vật lý"
+            "A": "Tầng mạng",
+            "B": "Tầng vận chuyển",
+            "C": "Tầng liên kết dữ liệu",
+            "D": "Tầng vật lý"
           },
           "answer": "B",
           "explanation": "Tầng Vận chuyển (Transport Layer) quản lý các giao thức trao đổi dữ liệu đầu cuối-đầu cuối (như TCP, UDP) giữa các hệ thống truyền thông.",
@@ -12576,13 +12578,14 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Tầng nào thực hiện việc chuyển giao các thông điệp giữa các tiến trình trên các\nthiết bị ?",
           "options": {
-            "A": "T ầng liên kết dữ liệu..",
-            "B": "T ầng phiên..",
-            "C": "T ầng ứng dụng.",
-            "D": "T ầng mạng. e T ầng vận chuyển."
+            "A": "Tầng liên kết dữ liệu..",
+            "B": "Tầng phiên..",
+            "C": "Tầng ứng dụng.",
+            "D": "Tầng mạng.",
+            "E": "Tầng vận chuyển."
           },
-          "answer": "D",
-          "explanation": "Tầng Vận chuyển (nằm trong phương án D do lỗi gộp dòng đề gốc) thực hiện việc chuyển giao dữ liệu/thông điệp giữa các tiến trình (process-to-process) trên các thiết bị đầu cuối.",
+          "answer": "E",
+          "explanation": "Tầng Vận chuyển (Transport Layer) thực hiện việc chuyển giao dữ liệu/thông điệp giữa các tiến trình (process-to-process) trên các thiết bị đầu cuối.",
           "images": [],
           "page": 13,
           "answerSource": "added"
@@ -12594,7 +12597,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào đúng:",
           "options": {
-            "A": "B ăng thông mạng hiệu suất cao khi sử dụng phương thức truy nhập CSMA/CD",
+            "A": "Băng thông mạng hiệu suất cao khi sử dụng phương thức truy nhập CSMA/CD",
             "B": "Hi ệu suất băng thông mạng cao khi sử dụng kỹ thuật chọn đường DIJKTRA.",
             "C": "Hi ệu suất băng thông mạng cao khi sử dụng kỹ thuật kết hợp 2 kỹ thuật trên..",
             "D": "Hi ệu suất băng thông mạng cao khi sử dụng kỹ thuật chọn đường BellMan Ford"
@@ -12612,10 +12615,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Điều khiển các cuộc liên lạc là chức năng của tầng nào ?.",
           "options": {
-            "A": "V ật lý.",
-            "B": "T ầng trình bày.",
-            "C": "T ầng mạng.",
-            "D": "T ầng phiên."
+            "A": "Vật lý.",
+            "B": "Tầng trình bày.",
+            "C": "Tầng mạng.",
+            "D": "Tầng phiên."
           },
           "answer": "D",
           "explanation": "Điều khiển, thiết lập và đồng bộ hóa các cuộc liên lạc (phiên làm việc) giữa các ứng dụng là chức năng của Tầng Phiên (Session Layer).",
@@ -12631,9 +12634,9 @@ window.EXAM_DATA = {
           "question": "Trong các mạng quảng bá, tầng nào điều khiển việc truy nhập đường truyền.",
           "options": {
             "A": "MAC (Medium Acces Sublayer)",
-            "B": "T ầng mạng (Network)",
+            "B": "Tầng mạng (Network)",
             "C": "LLC (Logical Link Control).",
-            "D": "T ầng liên kết dữ liệu (Data Link)."
+            "D": "Tầng liên kết dữ liệu (Data Link)."
           },
           "answer": "A",
           "explanation": "Trong các mạng quảng bá dùng chung kênh truyền, tầng con MAC (Medium Access Control) trực tiếp điều khiển cơ chế truy nhập đường truyền (như CSMA/CD hay Token Passing).",
@@ -12649,9 +12652,9 @@ window.EXAM_DATA = {
           "question": "Kết nối nhiều mạng sử dụng các giao thức khác nhau bằng các.........",
           "options": {
             "A": "B ộ chuyển tiếp",
-            "B": "B ộđịnh tuiyến.",
+            "B": "Bộđịnh tuiyến.",
             "C": "SONET.",
-            "D": "C ổng giao tiếp"
+            "D": "Cổng giao tiếp"
           },
           "answer": "D",
           "explanation": "Cổng giao tiếp (Gateway) là thiết bị hoạt động ở nhiều tầng cho phép kết nối và chuyển đổi giao thức giữa các mạng sử dụng các bộ giao thức khác nhau.",
@@ -12684,9 +12687,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào sau đây là đúng khi nói về truyền dữ liệu theo phương thức không\nliên kết:",
           "options": {
-            "A": "Ki ểm soát lỗi.",
+            "A": "Kiểm soát lỗi.",
             "B": "Loạ i bỏ các gói tin trùng nhau khi nhận",
-            "C": "Ki ểm soát luồng.",
+            "C": "Kiểm soát luồng.",
             "D": "Độ tin cậy thấp."
           },
           "answer": "D",
@@ -12776,7 +12779,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Định tuyến các gói tin trên mạng",
             "B": "Phân m ảnh và hợp nhất các gói dữ liệu",
-            "C": "Ki ểm soát luồng dữ liệu và kiểm soát lỗi",
+            "C": "Kiểm soát luồng dữ liệu và kiểm soát lỗi",
             "D": "Đóng gói và phân mảnh dữ liệu"
           },
           "answer": "A",
@@ -12792,10 +12795,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Việt Nam được trung tâm thông tin Châu Á Thái bình dương APNIC phân địa chỉ\nIP thuộc lớp nào:",
           "options": {
-            "A": "L ớp C",
-            "B": "L ớp B",
-            "C": "L ớp D",
-            "D": "L ớp A"
+            "A": "Lớp C",
+            "B": "Lớp B",
+            "C": "Lớp D",
+            "D": "Lớp A"
           },
           "answer": "A",
           "explanation": "Theo phân lớp địa chỉ IPv4 truyền thống trong giáo trình, các dải địa chỉ IP phổ biến được APNIC cấp cho Việt Nam (như dải 203.162.x.x) thuộc lớp C.",
@@ -12828,10 +12831,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Địa chỉ IP 203.162.0.11 thuộc địa chỉ lớp nào:",
           "options": {
-            "A": "L ớp C",
-            "B": "L ớp A",
-            "C": "L ớp B",
-            "D": "L ớp D"
+            "A": "Lớp C",
+            "B": "Lớp A",
+            "C": "Lớp B",
+            "D": "Lớp D"
           },
           "answer": "A",
           "explanation": "Địa chỉ IP 203.162.0.11 có octet đầu tiên là 203 (nằm trong khoảng từ 192 đến 223) nên thuộc địa chỉ IPv4 lớp C.",
@@ -12846,7 +12849,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "HTTP (Hypertex Transfer Protocol) là :",
           "options": {
-            "A": "M ột thành phần tên miền.",
+            "A": "Một thành phần tên miền.",
             "B": "Giao th ức ứng dụng cho phép các máy tính giao tiếp với nhau qua Web và có khả năng liên kết các trang Web với nhau.",
             "C": "Giao di ện Web.",
             "D": "Giao th ức tầng vận chuyển cho phép truyền tải các trang Web."
@@ -12884,7 +12887,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Giao di ện Web.",
             "B": "Là m ột thủ tục World Wide Web",
-            "C": "Ph ương thức liên kết các file văn bản.",
+            "C": "Phương thức liên kết các file văn bản.",
             "D": "Là công c ụ soạn thảo trang thông tin Web"
           },
           "answer": "D",
@@ -12955,8 +12958,8 @@ window.EXAM_DATA = {
           "question": "Truyền dữ liệu theo phương thức không liên kết:",
           "options": {
             "A": "Độ tin cậy thấp.",
-            "B": "Ki ểm soát lỗi.",
-            "C": "Ki ểm soát luồng.",
+            "B": "Kiểm soát lỗi.",
+            "C": "Kiểm soát luồng.",
             "D": "Loạ i bỏ các gói tin trùng nhau khi nhận"
           },
           "answer": "A",
@@ -12972,10 +12975,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào sau đây là đúng khi nói vềưu điểm lớn nhất của các phương pháp\ndùng thẻ bài",
           "options": {
-            "A": "Kh ả năng phát hiện lỗi và kiểm soát luồng",
+            "A": "Khả năng phát hiện lỗi và kiểm soát luồng",
             "B": "Cho phép truy ền khối lượng dữ liệu khác nhau",
             "C": "Có kh ả năng điều hoà lưu lượng trong mạng",
-            "D": "L ập chếđộưu tiên cấp phát cho các trạm"
+            "D": "Lập chếđộưu tiên cấp phát cho các trạm"
           },
           "answer": "C",
           "explanation": "Ưu điểm lớn nhất của phương pháp truy nhập dùng thẻ bài (Token Passing) là tránh được đụng độ và có khả năng điều hòa lưu lượng ổn định trong mạng ngay cả khi tải cao.",
@@ -12993,7 +12996,7 @@ window.EXAM_DATA = {
             "A": "LLC",
             "B": "Tranh chấ p.",
             "C": "CRC",
-            "D": "Truy ền đồng bộ."
+            "D": "Truyền đồng bộ."
           },
           "answer": "C",
           "explanation": "CRC (Cyclic Redundancy Check - kiểm tra dư vòng) là cơ chế kiểm soát/phát hiện lỗi truyền dẫn phổ biến tại tầng Liên kết dữ liệu.",
@@ -13026,10 +13029,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào sau đây là đúng khi nói về tính năng điều khiển luồng:",
           "options": {
-            "A": "H ướng liên kết, không báo nhận.",
+            "A": "Hướng liên kết, không báo nhận.",
             "B": "Không liên k ết, có báo nhận.",
             "C": "Không liên k ết, không báo nhận.",
-            "D": "H ướng liên kết, có báo nhận"
+            "D": "Hướng liên kết, có báo nhận"
           },
           "answer": "D",
           "explanation": "Tính năng điều khiển luồng đầy đủ hoạt động theo cơ chế hướng liên kết và có báo nhận (ACK) giữa bên gửi và bên nhận để điều tiết tốc độ truyền.",
@@ -13045,7 +13048,7 @@ window.EXAM_DATA = {
           "question": "Khẳng định nào sau đây là đúng khi nói về chức năng của Token BUS",
           "options": {
             "A": "Loạ i bỏ một trạm không còn nhu cầu truyền dữ liệu ra khỏi vòng logic.",
-            "B": "Qu ản lý lỗi, khởi tạo vòng logic, khôi phục dữ liệu bị mất do gẫy vòng logic.",
+            "B": "Quản lý lỗi, khởi tạo vòng logic, khôi phục dữ liệu bị mất do gẫy vòng logic.",
             "C": "B ổ sung định kỳ các trạm ngoài vòng logic nếu có nhu cầu truyền dữ liệu.",
             "D": "Thêm m ột trạm không còn nhu cầu truyền dữ liệu vào vòng logic."
           },
@@ -13063,9 +13066,9 @@ window.EXAM_DATA = {
           "question": "Khẳng định nào sau đây là đúng khi nói về nguyên nhân phá vỡ hệ thống trong\nmạng Token RING:",
           "options": {
             "A": "Khôi ph ục dữ liệu bị mất do gẫy vòng logic",
-            "B": "Th ẻ bài “bận” lưu chuyển không dừng trên vòng",
-            "C": "Kh ởi tạo vòng logic",
-            "D": "M ột là mất thẻ bài."
+            "B": "Thẻ bài “bận” lưu chuyển không dừng trên vòng",
+            "C": "Khởi tạo vòng logic",
+            "D": "Một là mất thẻ bài."
           },
           "answer": "B",
           "explanation": "Hai nguyên nhân chính phá vỡ hoạt động trong mạng Token Ring là mất thẻ bài và hiện tượng thẻ bài “bận” lưu chuyển không dừng trên vòng (do trạm phát bị lỗi không thu hồi).",
@@ -13116,9 +13119,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào sau đây là đúng khi nói về những đặc điểm kỹ thuật cơ bản của\nEthernet:",
           "options": {
-            "A": "V ận tốc truyền tối đa 100Mbps",
-            "B": "Ph ương pháp truy nhập TOKEN RING",
-            "C": "C ấu hình Bus / Star hoặc lai ghép Bus -Star",
+            "A": "Vận tốc truyền tối đa 100Mbps",
+            "B": "Phương pháp truy nhập TOKEN RING",
+            "C": "Cấu hình Bus / Star hoặc lai ghép Bus -Star",
             "D": "S ử dụng cáp đồng trục mảnh, cáp đồng trục dày, cáp xoắn đôi, cáp quang ..."
           },
           "answer": "C",
@@ -13134,10 +13137,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào sau đây là đúng khi nói về chuẩn IEEE 802 định nghĩa tiêu chuẩn\ncho\nnhững tầng nào trong mô hình OSI ?.",
           "options": {
-            "A": "T ầng Transport và tầng Network",
-            "B": "T ầng Network và tầng Datalink",
-            "C": "T ầng Application và Presentation",
-            "D": "T ầng Physical và tầng Datalink"
+            "A": "Tầng Transport và tầng Network",
+            "B": "Tầng Network và tầng Datalink",
+            "C": "Tầng Application và Presentation",
+            "D": "Tầng Physical và tầng Datalink"
           },
           "answer": "D",
           "explanation": "Bộ tiêu chuẩn mạng cục bộ/đô thị IEEE 802 định nghĩa đặc tả kỹ thuật cho hai tầng dưới cùng của mô hình OSI là tầng Vật lý (Physical) và tầng Liên kết dữ liệu (Datalink).",
@@ -13262,7 +13265,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Không s ử dụng các thủ tục điều khiển lưu lượng, điều khiển lỗi của tầng mạng.",
             "B": "Không s ử dụng các thủ tục kiểm soát lỗi, kiểm soát luồng và phân đoạn dữ liệu.",
-            "C": "Th ực hiện việc chọn đường đơn giản.",
+            "C": "Thực hiện việc chọn đường đơn giản.",
             "D": "S ử dụng một phần các chức năng ở tầng 2 và không có Header của tầng mạng."
           },
           "answer": "D",
@@ -13296,7 +13299,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào sau đây là đúng khi nói vềđặc trưng cơ bản SMDS:",
           "options": {
-            "A": "D ịch vụ chuyển mạch gói không liên kết, có tính bảo mật cao",
+            "A": "Dịch vụ chuyển mạch gói không liên kết, có tính bảo mật cao",
             "B": "Là m ột mạng xương sồng.",
             "C": "Là m ột công nghệ.",
             "D": "Phát tri ển trên công nghệ chuyển mạch gói"
@@ -13422,10 +13425,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Những khẳng định nào sau đây là đúng khi nói về các phương pháp mã hóa\nđường truyền sử dụng\ntrong công nghệ xDSL:",
           "options": {
-            "A": "Ph ương pháp điều chế biên độ và pha triệt sóng mang CAP",
-            "B": "Ph ương pháp đa truy nhập",
-            "C": "Ph ương pháp đa âm tần rời rạc DMT",
-            "D": "Ph ương pháp phân chia theo thời gian."
+            "A": "Phương pháp điều chế biên độ và pha triệt sóng mang CAP",
+            "B": "Phương pháp đa truy nhập",
+            "C": "Phương pháp đa âm tần rời rạc DMT",
+            "D": "Phương pháp phân chia theo thời gian."
           },
           "answer": "C",
           "explanation": "Công nghệ xDSL sử dụng phương pháp điều chế/mã hóa đường truyền đa âm tần rời rạc DMT (Discrete Multi-Tone) và điều chế biên độ pha triệt sóng mang CAP.",
@@ -13440,10 +13443,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Những khẳng định nào sau đây là đúng khi nói về các phương pháp chống nhiễu\ntrong kỹ thuật DSL",
           "options": {
-            "A": "Ph ương pháp triệt tiếng vọng",
-            "B": "Ph ương pháp chống suy hao",
-            "C": "Ph ương pháp chống suy hao",
-            "D": "Ch ống xuyên nhiễu"
+            "A": "Phương pháp triệt tiếng vọng",
+            "B": "Phương pháp chống suy hao",
+            "C": "Phương pháp chống suy hao",
+            "D": "Chống xuyên nhiễu"
           },
           "answer": "A",
           "explanation": "Kỹ thuật DSL sử dụng phương pháp triệt tiếng vọng (Echo Cancellation) và chống xuyên nhiễu để hạn chế nhiễu khi truyền dữ liệu song công tốc độ cao trên cáp đồng.",
@@ -13458,7 +13461,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Những khẳng định nào sau đây là đúng khi nói về các ưu điểm của truyền thoại\nqua mạng chuyển mạch gói",
           "options": {
-            "A": "K ết hợp các dịch vụ thoại, số liệu, video trên một mạng duy nhất",
+            "A": "Kết hợp các dịch vụ thoại, số liệu, video trên một mạng duy nhất",
             "B": "S ử dụng hiệu quả băng thông với chất lượng dịch vụ QoS chấp nhận được.",
             "C": "Cung c ấp đa dịch vụ, đa phương tiện.",
             "D": "Ti ết kiệm chi phí đầu tư hạ tầng mạng và chi phí sử dụng dịch vụ"
@@ -13478,8 +13481,8 @@ window.EXAM_DATA = {
           "options": {
             "A": "Suy hao , mấ t gói và nhiễu tín hiệu .",
             "B": "Suy hao ,yêú tín hi ệu, mất gói .",
-            "C": "Tr ễ , trượt , mất gói .",
-            "D": "Tr ễ , suy hao, mất gói ."
+            "C": "Trễ , trượt , mất gói .",
+            "D": "Trễ , suy hao, mất gói ."
           },
           "answer": "C",
           "explanation": "Chất lượng dịch vụ QoS đối với lưu lượng thời gian thực (như thoại, video) được đánh giá chủ yếu qua các tham số: Trễ (Delay), Trượt/biến thiên trễ (Jitter) và Mất gói (Packet Loss).",
@@ -13513,9 +13516,9 @@ window.EXAM_DATA = {
           "question": "Những khẳng định nào sau đây là đúng khi nói về hạn chế của MPLS:",
           "options": {
             "A": "Không cung c ấp dịch vụđầu cuối (End-Point)",
-            "B": "Ch ất lượng dịch vụ Qos không cao.",
+            "B": "Chất lượng dịch vụ Qos không cao.",
             "C": "Không cung c ấp các dịch vụđa phương tiện, đa dịch vụ.",
-            "D": "L ỗi đường truyền cao hơn các công nghệ khác, giảm đi độ tin cậy."
+            "D": "Lỗi đường truyền cao hơn các công nghệ khác, giảm đi độ tin cậy."
           },
           "answer": "A",
           "explanation": "Hạn chế của MPLS là hoạt động như một công nghệ truyền tải ở mạng lõi nên không trực tiếp cung cấp dịch vụ đầu cuối (End-Point) tới thiết bị/ứng dụng người dùng.",
@@ -13530,9 +13533,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Những khẳng định nào sau đây là đúng khi nói vềđặc trưng cơ bản của công nghệ\nchuyển mạch mềm:",
           "options": {
-            "A": "D ựa trên công nghệ chuyển mạch kênh.",
-            "B": "D ựa trên công nghệ lập trình hướng đối tượng",
-            "C": "Ph ần mềm không phụ thuộc vào phần cứng chuyển mạch",
+            "A": "Dựa trên công nghệ chuyển mạch kênh.",
+            "B": "Dựa trên công nghệ lập trình hướng đối tượng",
+            "C": "Phần mềm không phụ thuộc vào phần cứng chuyển mạch",
             "D": "Có kh ả năng liên kết các trình ứng dụng."
           },
           "answer": "C",
@@ -13569,7 +13572,7 @@ window.EXAM_DATA = {
             "A": "Phát tri ển các dịch vụ mới không phụ thuộc vào các nhà khai thác mạng.",
             "B": "S ự thay đổi hay nâng cấp công nghệ một lớp không ảnh hưởng đến mạng.",
             "C": "Tích h ợp và phát triển các phần mềm thông minh",
-            "D": "Chuy ển mạch phân tán, xử lý vấn đề tắc nghẽn"
+            "D": "Chuyển mạch phân tán, xử lý vấn đề tắc nghẽn"
           },
           "answer": "B",
           "explanation": "Kiến trúc phân lớp NGN tách biệt độc lập các lớp (truy nhập, truyền tải, điều khiển, ứng dụng) nên việc thay đổi hoặc nâng cấp công nghệ ở một lớp không làm ảnh hưởng đến các lớp khác.",
@@ -13584,10 +13587,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào sau đây là đúng khi nói về phương thức vi phạm an toàn thông tin:",
           "options": {
-            "A": "B ắt gói, thụđộng.",
-            "B": "Th ụđộng, quyền truy nhập.",
-            "C": "Th ụđộng, chủđộng.",
-            "D": "Ch ủđộng, quyền truy nhập."
+            "A": "Bắt gói, thụđộng.",
+            "B": "Thụđộng, quyền truy nhập.",
+            "C": "Thụđộng, chủđộng.",
+            "D": "Chủđộng, quyền truy nhập."
           },
           "answer": "C",
           "explanation": "Các phương thức tấn công/vi phạm an toàn thông tin trên mạng được phân thành hai nhóm cơ bản là tấn công thụ động (nghe lén) và tấn công chủ động (sửa đổi, giả mạo, phá hoại).",
@@ -13621,9 +13624,9 @@ window.EXAM_DATA = {
           "question": "Những khẳng định nào sau đây là đúng khi nói về biện pháp bảo đảm tính toàn\nvẹn thông tin trên mạng:",
           "options": {
             "A": "Các bi ện pháp bảo vệ vật lý.",
-            "B": "Ki ểm tra sao chép, sửa đổi.",
-            "C": "Ph ương pháp phát hiện lỗi và sửa lỗi, biện pháp kiểm tra mật mã",
-            "D": "Ch ữ ký điện tử, tính xác thực của thông tin."
+            "B": "Kiểm tra sao chép, sửa đổi.",
+            "C": "Phương pháp phát hiện lỗi và sửa lỗi, biện pháp kiểm tra mật mã",
+            "D": "Chữ ký điện tử, tính xác thực của thông tin."
           },
           "answer": "C",
           "explanation": "Để bảo đảm tính toàn vẹn thông tin trên mạng, hệ thống sử dụng kết hợp phương pháp phát hiện/sửa lỗi truyền dẫn và các biện pháp kiểm tra mật mã (hàm băm, MAC, chữ ký số).",
@@ -13674,10 +13677,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Khẳng định nào sau đây là đúng khi nói về những chức năng của Firewall:",
           "options": {
-            "A": "Qu ản lý các giao dịch qua mạng",
-            "B": "N ội dung thông tin được lưu trữ trên bức tường lửa.",
+            "A": "Quản lý các giao dịch qua mạng",
+            "B": "Nội dung thông tin được lưu trữ trên bức tường lửa.",
             "C": "Mã hoá dữ liệu",
-            "D": "L ọc gói dữ liệu vào/ra. Quản lý truy xuất thông tin thác đi vào/ra"
+            "D": "Lọc gói dữ liệu vào/ra. Quản lý truy xuất thông tin thác đi vào/ra"
           },
           "answer": "D",
           "explanation": "Chức năng chính của tường lửa (Firewall) là lọc gói dữ liệu vào/ra dựa trên các quy tắc an ninh và kiểm soát, quản lý lưu lượng truy xuất đi vào/ra hệ thống mạng.",
@@ -13693,9 +13696,9 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Mục tiêu kết nối các\nmáy tính thành mạng là\ncung cấp các ......... đa dạng, chia sẻ tài nguyên chung và giảm bớt các chi phí vềđầu\ntư trang thiết bị.",
           "options": {
             "A": "Tài nguyên m ạng.",
-            "B": "M ục tiêu mạng.",
+            "B": "Mục tiêu mạng.",
             "C": "Thi ết bị mạng.",
-            "D": "D ịch vụ mạng."
+            "D": "Dịch vụ mạng."
           },
           "answer": "D",
           "explanation": "Mục tiêu của việc kết nối mạng máy tính là cung cấp các dịch vụ mạng đa dạng, chia sẻ tài nguyên chung và giảm chi phí đầu tư trang thiết bị.",
@@ -13713,7 +13716,7 @@ window.EXAM_DATA = {
             "A": "Độ trễ.",
             "B": "Nhi ễu.",
             "C": "Suy gi ảm tín hiệu.",
-            "D": "M ất tín hiệu."
+            "D": "Mất tín hiệu."
           },
           "answer": "B",
           "explanation": "Cáp xoắn đôi có vỏ bọc chống nhiễu (STP) có lớp bọc kim loại bảo vệ nên ít bị nhiễu điện từ hơn và truyền được tốc độ cao, khoảng cách xa hơn so với cáp UTP.",
@@ -13731,7 +13734,7 @@ window.EXAM_DATA = {
             "A": "S ố (Digital)",
             "B": "S ố và tương tự.",
             "C": "Âm t ần",
-            "D": "T ương tự (Analog)."
+            "D": "Tương tự (Analog)."
           },
           "answer": "A",
           "explanation": "Cáp sợi quang truyền dẫn tín hiệu dữ liệu số (Digital) thông qua các xung ánh sáng lan truyền trong lõi sợi thủy tinh hoặc nhựa.",
@@ -13801,7 +13804,7 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Trong mạng kiểu\nquảng bá (Point to Multipoint,\nBroadcasting) tất cả các node ....... chung trên một đường truyền vật lý.",
           "options": {
             "A": "Ti ếp nhận thông tin",
-            "B": "Ngh ẽn thông tin",
+            "B": "Nghẽn thông tin",
             "C": "Đụng độ thông tin",
             "D": "Truy nhậ p"
           },
@@ -13821,7 +13824,7 @@ window.EXAM_DATA = {
             "A": "Đóng gói (Encapsulation)",
             "B": "Chia gói.",
             "C": "G ỡ bỏ.",
-            "D": "H ợp nhất."
+            "D": "Hợp nhất."
           },
           "answer": "A",
           "explanation": "Đóng gói (Encapsulation) là quá trình tại bên phát, khi dữ liệu đi xuống qua các tầng, mỗi tầng sẽ gắn thêm thông tin điều khiển (Header/Trailer) vào đơn vị dữ liệu nhận từ tầng trên.",
@@ -13836,7 +13839,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Bên phát, dữ liệu\nđược các giao thức ở các\ntầng thấp cắt hành những gói có kích thước cốđịnh. Quá trình này gọi là quá trình .....\nNgược với bên phát, bên thu,\ndữ liệu cần phải được hợp lai thành thông điệp thích hợp ở tầng ứng dụng (Application).",
           "options": {
-            "A": "H ợp lại",
+            "A": "Hợp lại",
             "B": "Đóng gói (Encapsulation)",
             "C": "G ỡ bỏ.",
             "D": "Phân đoạn"
@@ -13855,7 +13858,7 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Truyền dữ liệu theo\nphương thức .... không yêu\ncầu có độ tin cậy cao, không yêu cầu chất lượng dịch vụ và không yêu cầu xác nhận.\nNgược lại, truyền theo phương\nthức kênh ảo yêu cầu có độ tin cậy cao, đảm bảo chất lượng dịch vụ và có xác nhận.",
           "options": {
             "A": "Đường ảo (Virtual Path)",
-            "B": "H ướng liên kết",
+            "B": "Hướng liên kết",
             "C": "Không liên k ết",
             "D": "Kênh ảo"
           },
@@ -13908,7 +13911,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Tầng ứng dụng\n(Application Layer) gồm nhiều .....\ncung cấp các phương tiện cho người sử dụng truy cập vào môi trường mạng và cung\ncấp các dịch vụ phân tán.",
           "options": {
-            "A": "D ịch vụ",
+            "A": "Dịch vụ",
             "B": "Giao th ức ứng dụng",
             "C": "Các ph ương thức truyền thông",
             "D": "Datagram"
@@ -13928,7 +13931,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Thi ết bị kết nối mạng",
             "B": "Máy ch ủ",
-            "C": "Th ực thể",
+            "C": "Thực thể",
             "D": "Các ứng dụng."
           },
           "answer": "D",
@@ -13944,10 +13947,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Chức năng của các\ntầng trong mô hình OSI\nlà được cung cấp dịch vụ bởi......và che dấu hoạt động dịch vụ của tầng kề trên.",
           "options": {
-            "A": "T ầng kề trên và tầng kề dưới.",
+            "A": "Tầng kề trên và tầng kề dưới.",
             "B": "Chồ ng các giao thức",
-            "C": "T ầng kề dưới.",
-            "D": "T ầng kề trên."
+            "C": "Tầng kề dưới.",
+            "D": "Tầng kề trên."
           },
           "answer": "C",
           "explanation": "Trong kiến trúc phân tầng của mô hình OSI, mỗi tầng nhận dịch vụ do tầng kề dưới cung cấp và cung cấp dịch vụ lên cho tầng kề trên, đồng thời che giấu chi tiết cài đặt.",
@@ -13965,7 +13968,7 @@ window.EXAM_DATA = {
             "A": "Thông tin điều khiển.",
             "B": "Địa chỉ nguồn/địa chỉđích.",
             "C": "Địa chỉ vật lý của thiết bị.",
-            "D": "T ất cả thông tin trên."
+            "D": "Tất cả thông tin trên."
           },
           "answer": "A",
           "explanation": "Khi dữ liệu đi qua mỗi tầng, thông tin điều khiển (PCI) của tầng đó được bổ sung vào phần đầu (Header) hoặc phần cuối (Trailer) của gói dữ liệu.",
@@ -13980,10 +13983,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Mục đích của mỗi\nmột tầng là cung cấp\ncác dịch vụ cho ..... và bảo vệ cho tầng kề dưới khỏi những chi tiết về cách thức dịch vụ\nđược thực hiện.",
           "options": {
-            "A": "T ầng kề dưới.",
-            "B": "T ầng MAC",
-            "C": "T ầng con LLC",
-            "D": "T ầng kề trên."
+            "A": "Tầng kề dưới.",
+            "B": "Tầng MAC",
+            "C": "Tầng con LLC",
+            "D": "Tầng kề trên."
           },
           "answer": "D",
           "explanation": "Mục đích của mỗi tầng trong mô hình phân tầng là cung cấp dịch vụ cho tầng kề trên thông qua giao diện dịch vụ và che giấu chi tiết thực hiện ở bên dưới.",
@@ -14016,10 +14019,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Một trong những\nchức năng của ....là chọn\nđường đi của dữ liệu từ node nguồn đến node đích.",
           "options": {
-            "A": "T ầng liên kết dữ liệu.",
-            "B": "T ầng LLC",
-            "C": "T ầng mạng.",
-            "D": "T ầng MAC."
+            "A": "Tầng liên kết dữ liệu.",
+            "B": "Tầng LLC",
+            "C": "Tầng mạng.",
+            "D": "Tầng MAC."
           },
           "answer": "C",
           "explanation": "Tầng mạng (Network Layer) đảm nhận chức năng định địa chỉ logic và chọn đường (Routing) để chuyển tiếp gói tin từ nút nguồn đến nút đích qua liên mạng.",
@@ -14035,8 +14038,8 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Các tầng được\nchồng lên nhau, trong mỗi\ntầng có nhiều thực thể thực hiện một số chức năng nhằm cung cấp một số ........, thủ\ntục cho các thực thể tầng\ntrên hoạt động.",
           "options": {
             "A": "Giao th ức.",
-            "B": "D ịch vụ.",
-            "C": "Truy ền thông.",
+            "B": "Dịch vụ.",
+            "C": "Truyền thông.",
             "D": "Liên kế t"
           },
           "answer": "B",
@@ -14055,7 +14058,7 @@ window.EXAM_DATA = {
             "A": "Quá trình đóng gói",
             "B": "Giao th ức",
             "C": "Khung d ữ liệu",
-            "D": "D ịch vụ"
+            "D": "Dịch vụ"
           },
           "answer": "B",
           "explanation": "Mỗi lớp giao thức được xác định bởi hai đặc trưng là đặc trưng dịch vụ (các hàm nguyên thủy và tham số) và đặc trưng giao thức (khuôn dạng PDU và quy tắc hoạt động).",
@@ -14144,7 +14147,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "X25",
             "B": "B ộ chuyển tiếp",
-            "C": "C ổng giao tiếp",
+            "C": "Cổng giao tiếp",
             "D": "SONET."
           },
           "answer": "A",
@@ -14178,9 +14181,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Hàm Indication được\nmột thực thể chỉ báo\nyêu cầu cung cấp ....",
           "options": {
-            "A": "K ết nối logic.",
-            "B": "B ảng chọn đường",
-            "C": "D ịch vụ.",
+            "A": "Kết nối logic.",
+            "B": "Bảng chọn đường",
+            "C": "Dịch vụ.",
             "D": "Giao th ức."
           },
           "answer": "C",
@@ -14232,9 +14235,9 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Chức năng tầng\n....... là đảm bảo các yêu\ncầu truyền/nhận các chuỗi bít qua các phương tiện vật lý.",
           "options": {
-            "A": "V ận chuyển",
-            "B": "M ạng",
-            "C": "V ật lý",
+            "A": "Vận chuyển",
+            "B": "Mạng",
+            "C": "Vật lý",
             "D": "Liên kế t dữ liệu"
           },
           "answer": "C",
@@ -14252,7 +14255,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Liên kế t logic",
             "B": "Giao th ức.",
-            "C": "D ịch vụ",
+            "C": "Dịch vụ",
             "D": "Gói tin"
           },
           "answer": "B",
@@ -14270,7 +14273,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Chuyể n mạch kênh các bit không cấu trúc.",
             "B": "Chuyể n mạch gói IP Datagram",
-            "C": "H ướng liên kết, thực hiện 3 giai đoạn",
+            "C": "Hướng liên kết, thực hiện 3 giai đoạn",
             "D": "Không liên k ết, thực hiện truyền sữ liệu"
           },
           "answer": "D",
@@ -14304,10 +14307,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Hãy chọn từ/cụm từ\ntương ứng để hoàn thiện\nkhẳng định sau: Mục tiêu kết nối các máy tính thành mạng là cung cấp các ..... đa\ndạng, chia sẻ tài nguyên chung và\ngiảm bớt các chi phí vềđầu tư trang thiết bị.",
           "options": {
-            "A": "M ục tiêu mạng.",
+            "A": "Mục tiêu mạng.",
             "B": "Tài nguyên m ạng.",
             "C": "Thi ết bị mạng.",
-            "D": "D ịch vụ mạng."
+            "D": "Dịch vụ mạng."
           },
           "answer": "D",
           "explanation": "Mục tiêu kết nối mạng máy tính là cung cấp các dịch vụ mạng đa dạng, chia sẻ tài nguyên chung và tiết kiệm chi phí đầu tư thiết bị.",
@@ -14322,8 +14325,8 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: TCP/IP\n(Transmission Control Protocol/Internet\nProtocol) là chồng ...... cùng hoạt động nhằm cung cấp các phương tiện truyền thông\nliên mạng.",
           "options": {
-            "A": "D ịch vụ.",
-            "B": "Truy ền thông",
+            "A": "Dịch vụ.",
+            "B": "Truyền thông",
             "C": "Ứng dụng.",
             "D": "Giao th ức."
           },
@@ -14358,10 +14361,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Giao thức TCP là\ngiao thức hướng liên kết.....",
           "options": {
-            "A": "Truy ền dữ liệu có không tin cậy",
-            "B": "Ki ểm soát lỗi và kiểm soát luồng",
-            "C": "Truy ền dữ liệu có độ tin cậy cao",
-            "D": "Truy ền lại các gói tin đã mất"
+            "A": "Truyền dữ liệu có không tin cậy",
+            "B": "Kiểm soát lỗi và kiểm soát luồng",
+            "C": "Truyền dữ liệu có độ tin cậy cao",
+            "D": "Truyền lại các gói tin đã mất"
           },
           "answer": "C",
           "explanation": "TCP là giao thức hướng liên kết cung cấp dịch vụ truyền dữ liệu có độ tin cậy cao nhờ các cơ chế bắt tay, đánh số thứ tự, xác nhận ACK và truyền lại.",
@@ -14413,7 +14416,7 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Trong mô hình\nTCP/IP, dữ liệu chuyển từ\ntầng ứng dụng đến tầng vật lý, khi qua mỗi tầng ....được thêm vào trướcc phần dữ liệu.",
           "options": {
             "A": "Header",
-            "B": "H ợp nhất",
+            "B": "Hợp nhất",
             "C": "Đóng gói",
             "D": "Phân m ảnh"
           },
@@ -14432,7 +14435,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Phân m ảnh",
             "B": "Đóng gói",
-            "C": "H ợp nhất",
+            "C": "Hợp nhất",
             "D": "Giao th ức"
           },
           "answer": "B",
@@ -14448,8 +14451,8 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Trong quá trình\nđóng gói dữ liệu, nếu kích\nthước của một gói lớn hơn kích thước cho phép, tựđộng... ....thành nhiều gói nhỏ và\nthêm Header vào mỗi gói tin.",
           "options": {
-            "A": "Truy ền lại các gói tin",
-            "B": "H ợp nhất",
+            "A": "Truyền lại các gói tin",
+            "B": "Hợp nhất",
             "C": "Phân m ảnh",
             "D": "Đóng gói"
           },
@@ -14484,10 +14487,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: UDP là giao thức\n..... sử dụng cho các tiến trình\nkhông yêu cầu độ tin cậy cao, không có cơ chế xác nhận ACK, không đảm bảo chuyển\ngiao các gói dữ liệu đến đích\nvà theo đúng thứ tự và không thực hiện loại bỏ các gói tin trùng lặp.",
           "options": {
-            "A": "H ướng liên kết",
+            "A": "Hướng liên kết",
             "B": "Không liên k ết",
             "C": "Không xác nhậ n",
-            "D": "Ki ểm soat lỗi và kiểm soát luồng"
+            "D": "Kiểm soat lỗi và kiểm soát luồng"
           },
           "answer": "B",
           "explanation": "UDP là giao thức không liên kết (connectionless), truyền dữ liệu trực tiếp mà không thiết lập kết nối, không có ACK và không đảm bảo thứ tự hay độ tin cậy.",
@@ -14505,7 +14508,7 @@ window.EXAM_DATA = {
             "A": "TCP phát và th ực thể TCP thu",
             "B": "TCP và UDP",
             "C": "Không liên k ết",
-            "D": "H ướng liên kết"
+            "D": "Hướng liên kết"
           },
           "answer": "A",
           "explanation": "Trước khi truyền dữ liệu, thực thể TCP phát và thực thể TCP thu thương lượng qua quy trình bắt tay 3 bước để thiết lập kết nối logic tạm thời.",
@@ -14522,8 +14525,8 @@ window.EXAM_DATA = {
           "options": {
             "A": "Phân m ảnh và đóng gói",
             "B": "Phân m ảnh khi phát và hợp nhất khi nhận.",
-            "C": "Ki ểm soát luồng và kiểm soát lỗi",
-            "D": "H ợp nhất các gói tin"
+            "C": "Kiểm soát luồng và kiểm soát lỗi",
+            "D": "Hợp nhất các gói tin"
           },
           "answer": "B",
           "explanation": "Do kích thước gói IP thường lớn hơn tải trọng khung tầng liên kết dữ liệu (MTU), cần cơ chế phân mảnh (fragmentation) khi phát và hợp nhất (reassembly) lại tại bên nhận.",
@@ -14539,8 +14542,8 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Mục tiêu kết nối các\nmáy tính thành mạng là\ncung cấp các ...... đa dạng, chia sẻ tài nguyên chung và giảm bớt các chi phí vềđầu tư\ntrang thiết bị.",
           "options": {
             "A": "Tài nguyên m ạng.",
-            "B": "M ục tiêu mạng.",
-            "C": "D ịch vụ mạng.",
+            "B": "Mục tiêu mạng.",
+            "C": "Dịch vụ mạng.",
             "D": "Thi ết bị mạng."
           },
           "answer": "C",
@@ -14557,7 +14560,7 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: CSMA, giải thuật\nNon - Persistent tránh được ......\nTuy nhiên, có nhiều thời gian “chết” của đường truyền.",
           "options": {
             "A": "Suy hao tín hi ệu",
-            "B": "T ắc nghẽn .",
+            "B": "Tắc nghẽn .",
             "C": "Xung đột",
             "D": "Độ trễ"
           },
@@ -14574,10 +14577,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Giải thuật 1-\nPersistent trong kỹ thuật CSMA\ngiảm được...... nhưng khả năng xảy ra xung đột sẽ cao hơn.",
           "options": {
-            "A": "T ắc nghẽn trên đường truyền",
+            "A": "Tắc nghẽn trên đường truyền",
             "B": "Suy hao tín hi ệu",
             "C": "Độ trễ các gói tin.",
-            "D": "Th ời gian “chết” của đường truyền"
+            "D": "Thời gian “chết” của đường truyền"
           },
           "answer": "D",
           "explanation": "Trong 1-Persistent CSMA, trạm nghe kênh liên tục và phát ngay khi kênh rỗi nên giảm thiểu thời gian chết của đường truyền, nhưng dễ gây xung đột khi nhiều trạm cùng chờ.",
@@ -14593,9 +14596,9 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Giải thuật p-\nPersistent trong kỹ thuật CSMA\ncó thể tối thiểu hoá được khả năng ...",
           "options": {
             "A": "Xung đột và thời gian “chết” của đường truyền",
-            "B": "Gi ảm độ trễ và tránh xung đột",
-            "C": "Gi ảm xung đột và tránh được tắc nghẽn .",
-            "D": "Gi ảm độ trễ và thời gian “chết” của đường truyền"
+            "B": "Giảm độ trễ và tránh xung đột",
+            "C": "Giảm xung đột và tránh được tắc nghẽn .",
+            "D": "Giảm độ trễ và thời gian “chết” của đường truyền"
           },
           "answer": "A",
           "explanation": "Giải thuật p-Persistent CSMA dung hòa giữa 1-Persistent và Non-Persistent, giúp giảm đồng thời xác suất xung đột và thời gian chết của đường truyền.",
@@ -14628,10 +14631,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khảng định sau: Trong kỹ thuật\nToken BUS, một vòng logic\nđược xác định bằng một chuỗi các trạm có........ Mỗi trạm được biết địa chỉ của trạm liền\nkề trước và kề sau nó.\nTrạm cuối cùng liền kề với trạm đầu tiên của vòng .Các trạm chưa có nhu cầu truyền thì\nkhông đưa vào vòng logic\nvà chỉ có thể tiếp nhận dữ liệu.",
           "options": {
-            "A": "Th ứ tự logic độc lập với thứ tự vật lý;",
-            "B": "Th ư tự trạm liền kề trước và liền kề sau",
-            "C": "Th ứ tự phụ thuộc với thứ tự vật lý.",
-            "D": "M ột vòng vật lý độc lập với thứ tự logic"
+            "A": "Thứ tự logic độc lập với thứ tự vật lý;",
+            "B": "Thư tự trạm liền kề trước và liền kề sau",
+            "C": "Thứ tự phụ thuộc với thứ tự vật lý.",
+            "D": "Một vòng vật lý độc lập với thứ tự logic"
           },
           "answer": "A",
           "explanation": "Vòng logic trong Token Bus được xác định bởi chuỗi các trạm có thứ tự logic độc lập với thứ tự kết nối vật lý trên đường truyền Bus.",
@@ -14664,8 +14667,8 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khảng định sau: Độ phức tạp của các\ncác phương pháp\nToken lớn hơn nhiều so với CSMA/CD, xử lý đơn giản hơn. Trong điều kiện ..... hiệu\nsuất của phương pháp thẻ\nbài không cao, vì trạm có thểđợi lâu mới đến lượt có thẻ bài. Ngược lại, phương pháp\nthẻ bài hiệu quả trong\nđiều kiện tải nặng.",
           "options": {
-            "A": "T ải nhẹ",
-            "B": "T ải nặng.",
+            "A": "Tải nhẹ",
+            "B": "Tải nặng.",
             "C": "Không t ải",
             "D": "Có xung độ t"
           },
@@ -14755,8 +14758,8 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Cấu trúc mạng hình\nvòng là một chuỗi kết nối\ncác node lại với nhau tạo thành vòng tròn. Vì vậy Ring LAN không phải là mạng ... như\nEthernet. Công nghệ\nRing LAN là số hoá, cơ chế cảm nhận sóng mang là tín hiệu tương tự. Ring LAN thường\nsử dụng chuẩn 802.5",
           "options": {
             "A": "S ố hoá (Digital)",
-            "B": "T ương tự (Analog).",
-            "C": "Qu ảng bá",
+            "B": "Tương tự (Analog).",
+            "C": "Quảng bá",
             "D": "Điểm - điểm"
           },
           "answer": "C",
@@ -14808,7 +14811,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Mục tiêu chính của\nISDN là chuẩn hoá tất cả\ncác thiết bịđầu cuối, cho phép các phương tiện như âm thanh , hình ảnh, văn bản được\ntích hợp chung vào một\nmạng duy nhất. Nhằm sử dụng có hiệu quả các .. .. của mạng.",
           "options": {
-            "A": "D ịch vụ mạng",
+            "A": "Dịch vụ mạng",
             "B": "Tài nguyên",
             "C": "Đồng bộ hoá",
             "D": "Chu ẩn hoá;"
@@ -14826,10 +14829,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: LAP-D thực hiện các\nchức năng cung cấp\ndịch vụ thiết lập một hay nhiều liên kết Data Link trên cùng kênh D cho các hoạt động\ncủa các thực thể .. .., tạo khung,\nkiểm soát đồng bộ, phát hiện lỗi và kiểm soát luồng",
           "options": {
-            "A": "T ầng mạng",
+            "A": "Tầng mạng",
             "B": "Giao th ức mạng",
-            "C": "D ịch vụ",
-            "D": "T ầng vật lý"
+            "C": "Dịch vụ",
+            "D": "Tầng vật lý"
           },
           "answer": "A",
           "explanation": "LAP-D là giao thức tầng liên kết dữ liệu (tầng 2) trên kênh D của ISDN, cung cấp dịch vụ truyền khung đáng tin cậy cho các thực thể tầng mạng (tầng 3).",
@@ -14864,8 +14867,8 @@ window.EXAM_DATA = {
           "options": {
             "A": "Quá trình x ử lý lỗi",
             "B": "Thông l ượng",
-            "C": "T ắc nghẽn",
-            "D": "T ốc độ trao đổi thông tin"
+            "C": "Tắc nghẽn",
+            "D": "Tốc độ trao đổi thông tin"
           },
           "answer": "D",
           "explanation": "Do X.25 xử lý lỗi và điều khiển lưu lượng phức tạp tại từng nút trung gian nên trở nên cồng kềnh, làm giảm tốc độ trao đổi thông tin trên các mạng truyền dẫn quang tốc độ cao.",
@@ -14898,10 +14901,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Frame Relay loại bỏ\nhoàn toàn các thủ tục ở ......\ntrong mô hình OSI. Chỉ một số chức năng chính ở tầng 2 được thực hiện. Vì vậy tốc độ\ntruyền trong mạng Frame\nRelay cao hơn nhiều so với X25.",
           "options": {
-            "A": "T ầng Vật lý",
-            "B": "T ầng liên kết dữ liệu",
+            "A": "Tầng Vật lý",
+            "B": "Tầng liên kết dữ liệu",
             "C": "Frame Relay",
-            "D": "T ầng mạng"
+            "D": "Tầng mạng"
           },
           "answer": "D",
           "explanation": "Frame Relay loại bỏ hoàn toàn các thủ tục phức tạp của tầng mạng (tầng 3) và chỉ giữ lại một số chức năng lõi ở tầng 2, giúp đạt tốc độ truyền cao hơn nhiều so với X.25.",
@@ -14916,10 +14919,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Mạng Frame Relay\ncung cấp ..... theo yêu cầu\ncủa người sử dụng, do đó cũng cho phép thuê bao có thể thực hiện được tất cả các loại\ntruyền thông.",
           "options": {
-            "A": "B ăng thông.",
+            "A": "Băng thông.",
             "B": "Leseadline.",
             "C": "Kênh truy ền.",
-            "D": "D ịch vụ"
+            "D": "Dịch vụ"
           },
           "answer": "A",
           "explanation": "Mạng Frame Relay hỗ trợ cấp phát băng thông linh hoạt theo yêu cầu (Bandwidth on demand), giúp thuê bao đáp ứng nhiều loại hình lưu lượng truyền thông khác nhau.",
@@ -14934,7 +14937,7 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: SMDS là một dịch\nvụ dữ liệu không liên kết. SMDS\nthiết lập một.......giữa thực thể nguồn và đích, các tế bào dữ liệu truyền đi một cách độc\nlập với nhau và không theo thứ tự.",
           "options": {
-            "A": "H ướng liên kết",
+            "A": "Hướng liên kết",
             "B": "Liên kế t vật lý",
             "C": "Kênh ảo (Virtual Circuit)",
             "D": "Kênh logic"
@@ -15009,7 +15012,7 @@ window.EXAM_DATA = {
             "A": "Chuyể n mạch kênh.",
             "B": "Frame Relay",
             "C": "Chuyể n mạch gói",
-            "D": "M ạng ISDN."
+            "D": "Mạng ISDN."
           },
           "answer": "A",
           "explanation": "Truyền thoại qua mạng chuyển mạch gói (VoIP) tận dụng hạ tầng Internet dùng chung nên tiết kiệm chi phí hơn nhiều so với cuộc gọi đường dài qua mạng điện thoại chuyển mạch kênh truyền thống.",
@@ -15043,7 +15046,7 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Trượt là sự chênh\nlệch thời gian đến của các gói\ntin từ nguồn đến đích. Thời gian trượt tỷ lệ thuận với dung lượng của bộđệm càng lớn\nthì thời gian gây trễ ra càng tăng.\nViệc tính toán dung lượng của bộđệm thích hợp đối với từng hệ thống là rất cần thiết\nsao cho tránh được trượt mà\nthời gian trễ không làm giảm ....... của hệ thống.",
           "options": {
             "A": "Độ trễ",
-            "B": "Th ời gian",
+            "B": "Thời gian",
             "C": "Suy hao",
             "D": "Chấ t lượng- QoS."
           },
@@ -15061,8 +15064,8 @@ window.EXAM_DATA = {
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Trong các mạng IP,\nkhông đảm bảo tất cả các\ngói tin đều đến đích an toàn và đúng thứ tự. Các gói tin có thể bị mất (Packet Loss) khi\nmạng bị quá tải .hay trong\ntrường hợp.....hoặc do đường kết nối không đảm bảo.",
           "options": {
             "A": "Chấ t lượng- QoS.",
-            "B": "Ngh ẽn mạng.",
-            "C": "L ưu thông.",
+            "B": "Nghẽn mạng.",
+            "C": "Lưu thông.",
             "D": "Quá t ải"
           },
           "answer": "B",
@@ -15078,10 +15081,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Trong mạng VoFR,\ntổng đài PBX được kết nối\nvới nhau bằng các kênh ảo. Tốc độ các kênh kết nối có thể thay đổi để thích ứng truyền\nthoại hay số liệu. Khi truyền\nthoại trong mạng. ... các gói dữ liệu thoại sẽđược ưu tiên hơn so với các gói dữ liệu\nkhác.",
           "options": {
-            "A": "M ạng chuyển gói.",
-            "B": "M ạng chuyển mạch kênh",
+            "A": "Mạng chuyển gói.",
+            "B": "Mạng chuyển mạch kênh",
             "C": "Frame Relay",
-            "D": "M ạng ATM"
+            "D": "Mạng ATM"
           },
           "answer": "C",
           "explanation": "VoFR (Voice over Frame Relay) truyền thoại trên mạng Frame Relay bằng cách thiết lập các kênh ảo kết nối tổng đài PBX và ưu tiên các gói dữ liệu thoại so với dữ liệu thường.",
@@ -15168,10 +15171,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Hội tụ mạng là sự\ntích hợp nhiều công nghệ,\nphương tiện truy nhập và truyền thông, giao thức, tài nguyên dữ liệu và ứng dụng khác\nnhau trên một cơ sở hạ\ntầng và quản lý chung nhằm tạo ra ......., cung cấp đổng thời..nhiều loại hình dịch vụ với\nchất lượng cao, đáp ứng\nmọi nhu cầu của người sử dụng.",
           "options": {
-            "A": "M ột cơ sở hạ tầng thông minh",
-            "B": "M ạng chuyển mạch gói mới",
-            "C": "M ột mạng truyền thông mới.",
-            "D": "M ạng thông minh"
+            "A": "Một cơ sở hạ tầng thông minh",
+            "B": "Mạng chuyển mạch gói mới",
+            "C": "Một mạng truyền thông mới.",
+            "D": "Mạng thông minh"
           },
           "answer": "C",
           "explanation": "Hội tụ mạng tích hợp đa công nghệ truy nhập, truyền dẫn, giao thức và ứng dụng trên một hạ tầng chung để tạo ra một mạng truyền thông mới (như NGN) cung cấp đồng thời nhiều dịch vụ.",
@@ -15204,10 +15207,10 @@ window.EXAM_DATA = {
           "subsection": "",
           "question": "Hãy chọn từ/cụm từ tương ứng để hoàn thiện khảng định sau: Xác thực là các hoạt\nđộng kiểm tra tính xác thực\ncủa một thực thể giao tiếp trên mạng. Một thực thể có thể là ......",
           "options": {
-            "A": "M ột phiên truyền thông.",
+            "A": "Một phiên truyền thông.",
             "B": "Password.",
-            "C": "M ột người sử dụng",
-            "D": "M ột người sử dụng, một chương trình, một thiết bị phần cứng."
+            "C": "Một người sử dụng",
+            "D": "Một người sử dụng, một chương trình, một thiết bị phần cứng."
           },
           "answer": "D",
           "explanation": "Trong an toàn mạng, thực thể (entity) cần được xác thực danh tính có thể là một người dùng, một chương trình/tiến trình phần mềm hoặc một thiết bị phần cứng.",
@@ -15224,7 +15227,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Được uỷ quyền",
             "B": "Chư a được uỷ quyền",
-            "C": "Ki ểm soát thao tác",
+            "C": "Kiểm soát thao tác",
             "D": "Được phép truy nhập"
           },
           "answer": "B",
@@ -15278,7 +15281,7 @@ window.EXAM_DATA = {
           "options": {
             "A": "Mã hoá thông tin",
             "B": "Có thêm các quyề n hợp lệ",
-            "C": "B ảo mật.",
+            "C": "Bảo mật.",
             "D": "Truy nhậ p từ xa bất hợp pháp vào hệ thống"
           },
           "answer": "D",
@@ -19389,7 +19392,7 @@ window.EXAM_DATA = {
             "A": "Mở rộng căn cứ địa Việt Bắc",
             "B": "Khai thông biên giới Việt Nam - Lào - Campuchia",
             "C": "Ngăn chặn sự tiếp viện của Mỹ cho quân đội Pháp",
-            "D": "Để giành thắng lợi quan trọng nhằm kết thúc chiến tranh với Pháp CÂU 161: Trong Sắc lệnh về nghĩa vụ quân sự được Hồ Chí Minh ký ban hành tháng 11/1949 đã đề cập đến việc ưu tiên phát triển lực lượng ba thứ quân. Ba thứ quân đó gồm:"
+            "D": "Để giành thắng lợi quan trọng nhằm kết thúc chiến tranh với Pháp"
           },
           "answer": "A",
           "explanation": "",
@@ -19839,7 +19842,7 @@ window.EXAM_DATA = {
             "A": "Dùng toà án quân sự đặc biệt để đưa những người bị bắt ra xét xử và bắn giết tại chỗ",
             "B": "Gây sức ép với Chính phủ Mỹ tăng viện trợ cho cuộc chiến ở miền Nam Việt Nam",
             "C": "Hợp pháp hoá việc mang quân ra miền Bắc Việt Nam",
-            "D": "Chuẩn bị cho một cuộc đảo chính nhằm hất cẳng quân đội Mỹ ra khỏi miền Nam câu 186. Dưới tác động của các chính sách khủng bố của chính quyền tay sai Ngô Đình Diệm, Hội nghị Trung ương lần thứ 15 của Đảng (1/1959) đã ra nghị quyết về cách mạng miền Nam với tinh thần cơ bản là:"
+            "D": "Chuẩn bị cho một cuộc đảo chính nhằm hất cẳng quân đội Mỹ ra khỏi miền Nam"
           },
           "answer": "A",
           "explanation": "",
@@ -19947,7 +19950,7 @@ window.EXAM_DATA = {
             "A": "Tuyên Quang",
             "B": "Hà Giang",
             "C": "Bắc Ninh",
-            "D": "Hà Nội Caua 193. Chủ đề của Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) là:"
+            "D": "Hà Nội"
           },
           "answer": "A",
           "explanation": "",
@@ -21261,7 +21264,7 @@ window.EXAM_DATA = {
             "A": "Mỹ",
             "B": "Nhật",
             "C": "Liên minh Châu Âu",
-            "D": "Trung Quốc Câuu 268. “Hiệp ước về biên giới trên đất liền Việt Nam - Trung Quốc” được ký kết vào năm nào?"
+            "D": "Trung Quốc"
           },
           "answer": "B",
           "explanation": "",

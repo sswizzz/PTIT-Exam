@@ -233,12 +233,14 @@ def extract_page_lines_with_y(page: Any) -> list[tuple[float, str]]:
 
 RE_HDH_HEADER = re.compile(r"^Huy INIT và Team OS Page \d+\s*$", re.I)
 RE_HDH_CHAPTER = re.compile(r"^(CHƯƠNG\s+\d+\s*:.*)$", re.I)
-RE_HDH_SUBSEC = re.compile(r"^(\d+\.\d+\.?\s+[A-ZÀ-ỸĐ0-9].*)$")
+RE_HDH_SUBSEC = re.compile(r"^(\d+(?:\.\d+)+\.?\s+[A-ZÀ-ỸĐ0-9].*)$")
+RE_HDH_SUBSEC_3 = re.compile(r"^(\d+\.\d+\.\d+\.?\s+\S.*)$")
 RE_HDH_Q_CAU = re.compile(r"^Câu\s*(\d+)\s*[:.]?\s*(.*)$", re.I)
-RE_HDH_Q_NUM = re.compile(r"^(\d+)\s*[.,)/]\s*(.+)$")
-RE_HDH_OPT_STRICT = re.compile(r"^([A-Ea-e])\s*[:.,/)]\s*(.*)$")
-RE_HDH_OPT_LOOSE = re.compile(r"^([A-Ea-e])(?:\s+|(?=[A-ZÀ-ỸĐ0-9]))(.+)$")
-RE_HDH_ANS = re.compile(r"^(?:[•\-*]\s*)?Đáp\s*[AÁaá]n\s*[:.]?\s*([A-Ea-e])?\b(.*)$", re.I)
+RE_HDH_Q_NUM = re.compile(r"^(\d+)\s*[.,/]\s*(.+)$")
+RE_HDH_OPT_STRICT = re.compile(r"^([A-Fa-f])\s*[:.,/)]\s*(.*)$")
+RE_HDH_OPT_LOOSE = re.compile(r"^([A-Fa-f])(?:\s+|(?=[A-ZĐ]))(.+)$")
+RE_HDH_ANS = re.compile(r"^(?:[•\-*]\s*)?Đáp\s*b?[AÁaá]n\s*[:.]?\s*([A-Fa-f])?\b(.*)$", re.I)
+RE_HDH_ANS_ARROW = re.compile(r"^=>>\s*([A-Fa-f])\b(.*)$", re.I)
 RE_HDH_EXPL = re.compile(r"^(?:[•\-*]\s*)?Giải\s*thích\s*[:.]?\s*(.*)$", re.I)
 
 
@@ -302,7 +304,13 @@ def extract_hdh() -> tuple[dict[str, Any], dict[str, Any]]:
             current_q["question"] = clean_multiline(current_q["question"])
             for k in list(current_q["options"].keys()):
                 current_q["options"][k] = clean_inline(current_q["options"][k])
-            current_q["explanation"] = clean_multiline(current_q["explanation"])
+            expl = clean_multiline(current_q["explanation"])
+            expl = re.sub(
+                r"(?:\n|\s)+(?:NHÂN CỦA HỆ ĐIỀU HÀNH|Một số kiểu cấu trúc hệ điều hành|Một số hệ điều hành cụ thể|Điều độ tiến trình)$",
+                "",
+                expl,
+            ).strip()
+            current_q["explanation"] = expl
             if current_q["question"] and (len(current_q["options"]) >= 2 or current_q["answer"]):
                 questions.append(current_q)
         current_q = None
@@ -322,6 +330,9 @@ def extract_hdh() -> tuple[dict[str, Any], dict[str, Any]]:
         if m2 and q_obj is not None and cur_state in ("question", "option"):
             k = m2.group(1).upper()
             v = m2.group(2).strip()
+            # Skip common acronyms/words when there is no whitespace after the letter (e.g. "CPU")
+            if re.match(r"^[A-Fa-f][A-ZĐ]", line) and line[:3].isupper():
+                return None
             # Only treat space-only `C ...` / `D ...` as option if it's the next expected letter
             expected = chr(ord("A") + len(q_obj["options"]))
             if k == expected:
@@ -367,6 +378,12 @@ def extract_hdh() -> tuple[dict[str, Any], dict[str, Any]]:
                     sections_order.append(current_chapter)
                 continue
 
+            m_sub3 = RE_HDH_SUBSEC_3.match(line)
+            if m_sub3 and len(line) < 100 and "?" not in line:
+                finalize_q()
+                current_subsec = clean_inline(m_sub3.group(1))
+                continue
+
             m_sub = RE_HDH_SUBSEC.match(line)
             if m_sub and len(line) < 100 and "?" not in line:
                 letters = [c for c in line if c.isalpha()]
@@ -376,13 +393,13 @@ def extract_hdh() -> tuple[dict[str, Any], dict[str, Any]]:
                     current_subsec = clean_inline(m_sub.group(1))
                     continue
 
-            # Answer line
-            m_ans = RE_HDH_ANS.match(line)
+            # Answer line (`Đáp án ...` or `=>> X`)
+            m_ans = RE_HDH_ANS.match(line) or RE_HDH_ANS_ARROW.match(line)
             if m_ans and current_q is not None:
                 ans_letter = (m_ans.group(1) or "").upper()
                 rest = m_ans.group(2).strip(" :.-")
                 rest = re.sub(r"^Giải\s*thích\s*[:.]?\s*", "", rest, flags=re.I).strip()
-                if ans_letter in ("A", "B", "C", "D", "E"):
+                if ans_letter in ("A", "B", "C", "D", "E", "F"):
                     current_q["answer"] = ans_letter
                     if rest:
                         expl_buffer.append((rest, page_num, find_line_y(line)))
@@ -455,6 +472,11 @@ def extract_hdh() -> tuple[dict[str, Any], dict[str, Any]]:
             if opt_match:
                 opt_key, opt_val = opt_match
                 if state in ("idle", "explanation") and opt_key == "A":
+                    # Do not split `Bước 3: / a) ... / b) ...` sub-steps inside an explanation
+                    last_expl_line = next((x[0] for x in reversed(expl_buffer) if x is not None), "")
+                    if re.match(r"^Bước\s*\d+\s*[:.]?", last_expl_line, re.I):
+                        expl_buffer.append((line, page_num, find_line_y(line)))
+                        continue
                     # Recover unnumbered question stem from the last contiguous paragraph in expl_buffer
                     while expl_buffer and expl_buffer[-1] is None:
                         expl_buffer.pop()
@@ -552,7 +574,11 @@ def extract_hdh() -> tuple[dict[str, Any], dict[str, Any]]:
                     best_qi = min(above, key=lambda item: item[1])[0]
                     questions[best_qi]["images"].append(rel)
                 else:
-                    candidates[-1]["images"].append(rel)
+                    prev_qs = q_by_page.get(pnum - 1) or []
+                    if prev_qs:
+                        prev_qs[-1]["images"].append(rel)
+                    else:
+                        candidates[-1]["images"].append(rel)
 
     raw_txt = normalize_text("\n".join(p.extract_text() or "" for p in raw_reader.pages[2:]))
     raw_cau = len(re.findall(r"(?m)^\s*Câu\s*\d+", raw_txt))
@@ -674,14 +700,13 @@ def extract_mmt_int1336() -> tuple[dict[str, Any], dict[str, Any], dict[str, Any
 
         page.extract_text(visitor_text=visitor)
 
-        # Build lookup of Y coordinates for option starts (x ~ 125.9) and question starts (x ~ 89.9)
+        # Build lookup of Y coordinates for option starts (x ~ 125.9) and question starts
         opt_y_candidates: list[tuple[float, str, str]] = []  # (y, opt_letter, text_prefix)
-        q_y_candidates: list[tuple[float, str]] = []  # (y, q_code)
+        q_y_candidates: list[tuple[float, str]] = [
+            (ly, ltxt) for ly, ltxt in extract_page_lines_with_y(page) if RE_INT_Q.match(ltxt)
+        ]
         for fy, fx, ft in frags:
             s = ft.strip()
-            m_qo = re.match(r"^(1\.\d+)", s)
-            if ("Câu" in s or m_qo) and fx < 140:
-                q_y_candidates.append((fy, s))
             if re.match(r"^[A-D]\.", s) and 115 <= fx <= 140:
                 opt_y_candidates.append((fy, s[0], s))
 
@@ -690,6 +715,8 @@ def extract_mmt_int1336() -> tuple[dict[str, Any], dict[str, Any], dict[str, Any
             if not line:
                 continue
             if "wayground.com/print/quiz/" in line or "Free Printable" in line:
+                continue
+            if line == "Mẫu 2" or line.lower() == "là 2 điểm.":
                 continue
             if re.fullmatch(r"\d{1,2}", line) and len(line) <= 2:
                 continue
@@ -783,7 +810,22 @@ def extract_mmt_int1336() -> tuple[dict[str, Any], dict[str, Any], dict[str, Any
 
     finalize_q()
 
+    # Restore flattened superscript exponents in 1.173 and 1.174
     mc_by_id = {q["id"]: q for q in mc_questions}
+    if "int1336-mc-1.173" in mc_by_id:
+        mc_by_id["int1336-mc-1.173"]["options"] = {
+            "A": "2^12",
+            "B": "2^22",
+            "C": "2^32",
+            "D": "2^42",
+        }
+    if "int1336-mc-1.174" in mc_by_id:
+        mc_by_id["int1336-mc-1.174"]["options"] = {
+            "A": "2^11 / 2^21 - 2",
+            "B": "2^14 / 2^16 - 2",
+            "C": "2^13 / 2^19 - 2",
+            "D": "2^10 / 2^22 – 2",
+        }
 
     # Match Red Text (`1 0 0 rg`) -> Correct Answers, and Text/FreeText -> Explanations
     red_matched = 0
@@ -892,7 +934,7 @@ def extract_mmt_int1336() -> tuple[dict[str, Any], dict[str, Any], dict[str, Any
 
 RE_DHTX_Q = re.compile(r"^(\d+)\s*/\s*(.*)$")
 # Handle both `a Text` and `aText` (missing space after option letter when PDF merges spans)
-RE_DHTX_OPT = re.compile(r"^([a-d])(?:\s+|(?=[A-ZÀ-ỸĐ0-9(\"]|[1-5]-))(.+)$")
+RE_DHTX_OPT = re.compile(r"^([a-e])(?:\s+|(?=[A-ZÀ-ỸĐ0-9(\"]|[1-5]-))(.+)$")
 
 
 def extract_mmt_dhtx() -> tuple[dict[str, Any], dict[str, Any]]:
@@ -944,13 +986,31 @@ def extract_mmt_dhtx() -> tuple[dict[str, Any], dict[str, Any]]:
     current_opt: str | None = None
     q_y_positions: list[tuple[int, int, float]] = []
 
+    def fix_dhtx_spacing(text: str) -> str:
+        # Join Vietnamese syllables split across PDF text spans (e.g. 'Ph ương' -> 'Phương')
+        def _join(m: re.Match[str]) -> str:
+            w1, w2 = m.group(1), m.group(2)
+            # Single-letter lowercase prefixes like 't ', 'c ', 'v ', 'd ' can be standalone/abbreviations;
+            # only join safe multi-char consonant clusters or uppercase initials with >=2-char vowel tail
+            if len(w1) >= 2:
+                return w1 + w2
+            if w1.isupper() and len(w2) >= 2:
+                return w1 + w2
+            return m.group(0)
+
+        return re.sub(
+            r"\b(Ph|Ch|Th|Tr|Ng|Nh|Kh|Gi|Qu|Gh|Ngh|Truy|Chuy|Ki|B|C|D|Đ|G|H|K|L|M|N|P|R|S|T|V|X)\s+([ươơôâăêà-ỹ][a-zà-ỹđ]*)\b",
+            _join,
+            text,
+        )
+
     def finalize_q() -> None:
         nonlocal current_q, current_opt
         if current_q is None:
             return
         current_q["question"] = clean_multiline(current_q["question"])
         for k in list(current_q["options"].keys()):
-            current_q["options"][k] = clean_inline(current_q["options"][k])
+            current_q["options"][k] = fix_dhtx_spacing(clean_inline(current_q["options"][k]))
         questions.append(current_q)
         current_q = None
         current_opt = None
@@ -1117,6 +1177,8 @@ def extract_lsd() -> tuple[dict[str, Any], dict[str, Any]]:
             val = clean_inline(current_q["options"][k])
             # Strip redundant "A. " / "B. " prefix if Quizizz worksheet already had it inside option
             val = re.sub(rf"^{k}\.\s+", "", val)
+            # Strip leaked next-question stem present inside the PDF itself
+            val = re.sub(r"\s+(?:CÂU|câu|Caua|Câuu)\s+\d+\s*[:.].*$", "", val).strip()
             current_q["options"][k] = val
         questions.append(current_q)
         current_q = None
@@ -1243,7 +1305,7 @@ def apply_curated_answers(banks: list[dict[str, Any]]) -> dict[str, int]:
             elif orig:
                 q["answerSource"] = "official"
 
-            if new_expl and (not q.get("explanation") or is_corrected):
+            if new_expl and (not q.get("explanation") or is_corrected or q["id"] in ("hdh-134", "hdh-228", "int1336-mc-1.209")):
                 if not q.get("explanation"):
                     stats["added_explanations"] += 1
                 q["explanation"] = new_expl

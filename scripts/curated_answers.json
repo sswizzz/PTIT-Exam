@@ -505,8 +505,8 @@
     "corrected": false
   },
   "dhtx-102": {
-    "answer": "D",
-    "explanation": "Tầng Vận chuyển (nằm trong phương án D do lỗi gộp dòng đề gốc) thực hiện việc chuyển giao dữ liệu/thông điệp giữa các tiến trình (process-to-process) trên các thiết bị đầu cuối.",
+    "answer": "E",
+    "explanation": "Tầng Vận chuyển (Transport Layer) thực hiện việc chuyển giao dữ liệu/thông điệp giữa các tiến trình (process-to-process) trên các thiết bị đầu cuối.",
     "corrected": false
   },
   "dhtx-103": {
@@ -1739,90 +1739,85 @@
     "explanation": "Các chiến lược đổi trang cơ bản gồm: FIFO (vào trước ra trước), LRU (ít sử dụng nhất trong thời gian cuối), OPT (đổi trang tối ưu), CLOCK (thuật toán đồng hồ) và CLOCK cải tiến.",
     "corrected": false
   },
-  "hdh-164": {
-    "answer": "A",
-    "explanation": "Câu này bị tách từ phần mô tả quy trình 5 bước đổi trang của câu trước; trong đó bước 3 bắt đầu bằng việc lựa chọn một khung trang để giải phóng theo một thuật toán hoặc chiến lược đổi trang.",
-    "corrected": false
-  },
-  "hdh-166": {
+  "hdh-165": {
     "answer": "B",
     "explanation": "Với 3 khung nhớ trống ban đầu, 3 trang đầu tiên (1, 2, 3) được nạp trực tiếp không phải đổi trang. Với chuỗi truy cập tiếp theo (4, 5, 3, 4, 1, 6, 7, 8, 7, 4, 3), các trang 3, 4 (lần 2) và 7 (lần 2) đã có sẵn trong khung (hit), còn 8 lần truy cập (4, 5, 1, 6, 7, 8, 4, 3) phải thực hiện đổi trang theo FIFO.",
     "corrected": false
   },
-  "hdh-171": {
+  "hdh-170": {
     "answer": "A",
     "explanation": "Kỹ thuật đệm trang (page buffering) duy trì một vùng các khung trống/đệm giúp hệ điều hành nạp ngay trang mới mà không phải chờ ghi trang cũ ra đĩa, từ đó cải thiện tốc độ đổi trang.",
     "corrected": false
   },
-  "hdh-177": {
+  "hdh-176": {
     "answer": "B",
     "explanation": "Chiến lược cấp phát/thay thế toàn thể (global replacement) cho phép tiến trình chọn đổi trang mới vào bất kỳ khung nào trong bộ nhớ (không bị khóa), kể cả khung đang được cấp cho tiến trình khác.",
     "corrected": false
   },
-  "hdh-183": {
+  "hdh-182": {
     "answer": "C",
     "explanation": "Trong vi xử lý Intel Pentium, quá trình ánh xạ địa chỉ logic thành địa chỉ vật lý diễn ra qua hai giai đoạn: giai đoạn thứ nhất do khối phân đoạn (Segmentation Unit) đảm nhiệm để chuyển địa chỉ logic thành địa chỉ tuyến tính.",
     "corrected": false
   },
-  "hdh-187": {
+  "hdh-186": {
     "answer": "A",
     "explanation": "Chương trình là thực thể tĩnh lưu trên đĩa, còn tiến trình là thực thể động (chương trình đang trong quá trình thực hiện và được cấp phát tài nguyên), nên phát biểu \"Tiến trình là thực thể tĩnh\" là sai.",
     "corrected": false
   },
-  "hdh-190": {
+  "hdh-189": {
     "answer": "C",
     "explanation": "Các thông tin chính trong khối quản lý tiến trình (PCB) bao gồm số định danh tiến trình (PID), trạng thái hiện tại của tiến trình và nội dung các thanh ghi CPU liên quan (con trỏ lệnh, con trỏ ngăn xếp, thanh ghi trạng thái và đa năng).",
     "corrected": false
   },
-  "hdh-194": {
+  "hdh-193": {
     "answer": "C",
     "explanation": "Các tiến trình đang chờ hoàn thành thao tác nhập/xuất (I/O) hoặc chờ một sự kiện xảy ra sẽ được hệ điều hành đưa vào hàng đợi chờ (Waiting queue / Device queue).",
     "corrected": false
   },
-  "hdh-205": {
+  "hdh-204": {
     "answer": "A",
     "explanation": "Để một tiến trình có thể thực hiện nhiều hơn một công việc cùng lúc, hệ điều hành sử dụng đơn vị thực thi nhỏ hơn bên trong tiến trình gọi là luồng/dòng thực hiện (Thread).",
     "corrected": false
   },
-  "hdh-206": {
+  "hdh-205": {
     "answer": "A",
     "explanation": "Luồng (thread) là đơn vị thực thi cơ bản trong tiến trình, tương ứng với một chuỗi lệnh được cấp phát CPU để thực hiện độc lập.",
     "corrected": false
   },
-  "hdh-209": {
+  "hdh-208": {
     "answer": "C",
     "explanation": "Đáp án A sai vì khối quản lý tiến trình (PCB) được sử dụng trong cả mô hình đơn dòng và mô hình đa dòng. Trong mô hình đa dòng, hệ điều hành vẫn dùng một PCB chung cho cả tiến trình (lưu PID, không gian địa chỉ, tài nguyên mở) kết hợp với khối quản lý dòng (TCB) riêng cho từng luồng (lưu con trỏ lệnh, thanh ghi, ngăn xếp).",
     "corrected": true
   },
-  "hdh-210": {
+  "hdh-209": {
     "answer": "B",
     "explanation": "Trong mô hình đa dòng, tất cả các luồng thuộc cùng một tiến trình chia sẻ chung không gian địa chỉ nhớ và các tài nguyên do tiến trình đó sở hữu (như tệp đang mở, thiết bị vào/ra).",
     "corrected": false
   },
-  "hdh-218": {
+  "hdh-217": {
     "answer": "C",
     "explanation": "Điều độ dài hạn (Long-term scheduler) hoạt động khi tiến trình ở trạng thái mới khởi tạo (New), quyết định có nạp tiến trình đó vào bộ nhớ và hàng đợi sẵn sàng để tham gia thực hiện hay không.",
     "corrected": false
   },
-  "hdh-226": {
+  "hdh-225": {
     "answer": "C",
     "explanation": "Lượng tiến trình thực hiện xong trong một đơn vị thời gian (Throughput - thông lượng) là tiêu chí trực tiếp đo lường năng suất và tính hiệu quả hoạt động của hệ thống.",
     "corrected": false
   },
-  "hdh-227": {
+  "hdh-226": {
     "answer": "C",
     "explanation": "Semaphore đưa tiến trình bị phong tỏa vào hàng đợi chờ (blocking) thay vì liên tục lặp kiểm tra biến khóa, nhờ đó tránh được tình trạng chờ đợi tích cực (busy waiting) như giải pháp khóa trong hay lệnh kiểm tra và xác lập (Test-and-Set).",
     "corrected": false
   },
-  "hdh-228": {
+  "hdh-227": {
     "answer": "C",
     "explanation": "Trong giáo trình Hệ điều hành, các giải thuật điều độ cấp thấp (đồng bộ hóa truy cập tài nguyên găng) được chia thành 3 lớp chính: phương pháp khóa trong, phương pháp kiểm tra và xác lập (Test-and-Set), và kỹ thuật đèn báo (Semaphore).",
     "corrected": false
   },
-  "hdh-229": {
+  "hdh-228": {
     "answer": "A",
-    "explanation": "Đáp án B sai vì dữ liệu gốc bị ghép nhầm đáp án của câu kế tiếp; theo đề gốc (=>> A) và lý thuyết đồng bộ hóa đoạn găng, ba yêu cầu chuẩn là loại trừ tương hỗ (D), tiến triển khi tài nguyên được giải phóng (B) và chờ đợi hữu hạn không nằm vô hạn trong đoạn găng (C), còn A không nằm trong bộ yêu cầu của giải thuật đoạn găng.",
-    "corrected": true
+    "explanation": "Ba yêu cầu chuẩn của giải thuật điều độ đoạn găng là loại trừ tương hỗ (D), tiến triển khi tài nguyên được giải phóng (B) và chờ đợi hữu hạn không nằm vô hạn trong đoạn găng (C); phương án A không nằm trong bộ yêu cầu này.",
+    "corrected": false
   },
   "hdh-232": {
     "answer": "B",
@@ -1900,8 +1895,8 @@
     "corrected": true
   },
   "hdh-252": {
-    "answer": "E",
-    "explanation": "Cả Monitor (B) và Semaphore (C) đều giải quyết tốt bài toán truy xuất độc quyền trên hệ thống một hoặc nhiều bộ xử lý chia sẻ bộ nhớ chung (trong đề gốc phương án đúng là \"F. Câu b, c là đúng\" bị gộp vào cuối mục E).",
+    "answer": "F",
+    "explanation": "Cả Monitor (B) và Semaphore (C) đều giải quyết tốt bài toán truy xuất độc quyền trên hệ thống một hoặc nhiều bộ xử lý chia sẻ bộ nhớ chung (tức cả B và C đều đúng — phương án F).",
     "corrected": false
   },
   "hdh-262": {
@@ -2832,6 +2827,16 @@
   "int1336-mc-1.296": {
     "answer": "A",
     "explanation": "Để kết nối hai thiết bị khác loại (như card mạng máy tính với Hub hoặc Switch), ta dùng cáp thẳng (straight-through), tức là bấm thứ tự các sợi dây ở hai đầu cáp giống nhau theo cùng một chuẩn (cùng T568A hoặc cùng T568B).",
+    "corrected": false
+  },
+  "hdh-134": {
+    "answer": "C",
+    "explanation": "Lưu ý đề gốc ghi nhầm 'không chính xác' thay vì 'chính xác': phương án C (m-n bit cao là số hiệu trang, n bit thấp là địa chỉ tương đối trong trang) mới là công thức đúng.",
+    "corrected": false
+  },
+  "int1336-mc-1.209": {
+    "answer": "C",
+    "explanation": "Theo đáp án đề gốc là C. Lưu ý về mặt kỹ thuật (RFC 1918), dải địa chỉ riêng lớp B là 172.16.0.0 – 172.31.255.255 nên 172.200.25.55 thực chất là địa chỉ công cộng lớp B (có thể đề gốc gõ nhầm octet thứ 2).",
     "corrected": false
   }
 }

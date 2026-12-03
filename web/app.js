@@ -155,6 +155,8 @@
     mockPercentText: document.getElementById("mockPercentText"),
     mockResultDetail: document.getElementById("mockResultDetail"),
     retakeMockBtn: document.getElementById("retakeMockBtn"),
+    redoSameMockBtn: document.getElementById("redoSameMockBtn"),
+    redoWrongMockBtn: document.getElementById("redoWrongMockBtn"),
     backToPracticeBtn: document.getElementById("backToPracticeBtn"),
     mockReviewList: document.getElementById("mockReviewList"),
 
@@ -588,7 +590,7 @@
 
     // Options
     const optOrder = getOptionOrder(q, shuffleOptions);
-    const labels = ["A", "B", "C", "D", "E"];
+    const labels = ["A", "B", "C", "D", "E", "F"];
     el.optionsList.innerHTML = "";
     optOrder.forEach((origKey, dispIdx) => {
       const btn = document.createElement("button");
@@ -805,9 +807,21 @@
     const minutes = Number(el.mockTimer.value);
     const durationSec = minutes > 0 ? minutes * 60 : 0;
 
+    launchMockSession(bank, pool, optOrders, {
+      durationSec,
+      instantFeedback: el.mockInstantFeedback.checked,
+      shuffleOpt: el.mockShuffleOpt.checked,
+    });
+  });
+
+  function launchMockSession(bank, questions, optOrders, opts) {
+    if (mockSession && mockSession.timerId) {
+      clearInterval(mockSession.timerId);
+    }
+    const durationSec = opts.durationSec || 0;
     mockSession = {
       bankId: bank.id,
-      questions: pool,
+      questions,
       answers: {},
       optionOrders: optOrders,
       currentIdx: 0,
@@ -818,7 +832,8 @@
       submitted: false,
       timerId: null,
       resultFilter: "all",
-      instantFeedback: el.mockInstantFeedback.checked,
+      instantFeedback: !!opts.instantFeedback,
+      shuffleOpt: !!opts.shuffleOpt,
     };
 
     if (durationSec > 0) {
@@ -841,7 +856,15 @@
     }
 
     renderMockView();
-  });
+    window.scrollTo({ top: 0 });
+  }
+
+  function getRedoWrongQuestions(session) {
+    return session.questions.filter((q) => {
+      const key = getEffectiveAnswer(q).key;
+      return key && session.answers[q.id] !== key;
+    });
+  }
 
   function renderMockRunningQuestion() {
     if (!mockSession) return;
@@ -854,7 +877,7 @@
     el.mockTotalCount.textContent = String(qs.length);
 
     const optOrder = mockSession.optionOrders[q.id];
-    const labels = ["A", "B", "C", "D", "E"];
+    const labels = ["A", "B", "C", "D", "E", "F"];
     const selectedKey = mockSession.answers[q.id];
     const eff = getEffectiveAnswer(q);
     const showInstant = !!(mockSession.instantFeedback && selectedKey);
@@ -868,7 +891,7 @@
 
     const optsHtml = optOrder
       .map((origKey, i) => {
-        const dispLabel = el.mockShuffleOpt.checked ? labels[i] || origKey : origKey;
+        const dispLabel = mockSession.shuffleOpt ? labels[i] || origKey : origKey;
         let cls = "option-btn";
         if (showInstant) {
           if (eff.key) {
@@ -1009,6 +1032,10 @@
       qs.length - Object.keys(mockSession.answers).length
     } • Thời gian làm: ${formatDuration(mockSession.elapsedSec)}`;
 
+    const redoWrongCount = getRedoWrongQuestions(mockSession).length;
+    el.redoWrongMockBtn.classList.toggle("hidden", redoWrongCount === 0);
+    el.redoWrongMockBtn.textContent = `Làm lại câu sai (${redoWrongCount})`;
+
     // Filter pills
     document.querySelectorAll(".filter-pill").forEach((pill) => {
       pill.classList.toggle("active", pill.dataset.rfilter === mockSession.resultFilter);
@@ -1096,6 +1123,35 @@
       if (!mockSession) return;
       mockSession.resultFilter = pill.dataset.rfilter;
       renderMockResult();
+    });
+  });
+
+  el.redoSameMockBtn.addEventListener("click", () => {
+    if (!mockSession) return;
+    const prev = mockSession;
+    launchMockSession(getCurrentBank(), prev.questions.slice(), { ...prev.optionOrders }, {
+      durationSec: prev.durationSec,
+      instantFeedback: prev.instantFeedback,
+      shuffleOpt: prev.shuffleOpt,
+    });
+  });
+
+  el.redoWrongMockBtn.addEventListener("click", () => {
+    if (!mockSession) return;
+    const prev = mockSession;
+    const qs = getRedoWrongQuestions(prev);
+    if (qs.length === 0) {
+      alert("Không có câu sai nào để làm lại.");
+      return;
+    }
+    const durationSec =
+      prev.durationSec > 0
+        ? Math.max(60, Math.ceil((prev.durationSec * qs.length) / prev.questions.length / 60) * 60)
+        : 0;
+    launchMockSession(getCurrentBank(), qs, { ...prev.optionOrders }, {
+      durationSec,
+      instantFeedback: prev.instantFeedback,
+      shuffleOpt: prev.shuffleOpt,
     });
   });
 
@@ -1298,8 +1354,8 @@
     if (!q) return;
 
     const keyUpper = e.key.toUpperCase();
-    const numMap = { "1": 0, "2": 1, "3": 2, "4": 3, "5": 4 };
-    const alphaMap = { A: 0, B: 1, C: 2, D: 3, E: 4 };
+    const numMap = { "1": 0, "2": 1, "3": 2, "4": 3, "5": 4, "6": 5 };
+    const alphaMap = { A: 0, B: 1, C: 2, D: 3, E: 4, F: 5 };
 
     if (keyUpper in alphaMap || e.key in numMap) {
       const idx = keyUpper in alphaMap ? alphaMap[keyUpper] : numMap[e.key];
