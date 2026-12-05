@@ -220,6 +220,10 @@
               <span>Chỉ lấy câu đã có đáp án</span>
             </label>
             <label class="toggle-chip">
+              <input type="checkbox" id="mockExcludeSeen" checked />
+              <span>Bỏ qua câu đã thi trước đó</span>
+            </label>
+            <label class="toggle-chip">
               <input type="checkbox" id="mockInstantFeedback" />
               <span>Hiện đáp án ngay sau khi chọn</span>
             </label>
@@ -228,6 +232,7 @@
           <div id="mockPoolWarn" class="warn-banner hidden"></div>
 
           <div class="setup-actions">
+            <button id="resetMockSeenBtn" class="btn btn-secondary hidden" type="button">Đặt lại câu đã thi</button>
             <button id="startMockBtn" class="btn btn-primary btn-lg">Bắt đầu làm bài</button>
           </div>
         </div>

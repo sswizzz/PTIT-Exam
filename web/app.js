@@ -38,6 +38,8 @@
     userKeys: {},
     // essay[qId] = { status: "todo"|"review"|"mastered", note: "..." }
     essay: {},
+    // mockSeenIds[qId] = true (questions answered in submitted mock exams)
+    mockSeenIds: {},
   });
 
   function loadStore() {
@@ -45,7 +47,11 @@
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return defaultStore();
       const parsed = JSON.parse(raw);
-      return { ...defaultStore(), ...parsed };
+      return {
+        ...defaultStore(),
+        ...parsed,
+        mockSeenIds: parsed.mockSeenIds || {},
+      };
     } catch {
       return defaultStore();
     }
@@ -141,8 +147,10 @@
     mockShuffleQ: document.getElementById("mockShuffleQ"),
     mockShuffleOpt: document.getElementById("mockShuffleOpt"),
     mockOnlyWithKey: document.getElementById("mockOnlyWithKey"),
+    mockExcludeSeen: document.getElementById("mockExcludeSeen"),
     mockInstantFeedback: document.getElementById("mockInstantFeedback"),
     mockPoolWarn: document.getElementById("mockPoolWarn"),
+    resetMockSeenBtn: document.getElementById("resetMockSeenBtn"),
     startMockBtn: document.getElementById("startMockBtn"),
     mockRunning: document.getElementById("mockRunning"),
     mockAnsweredCount: document.getElementById("mockAnsweredCount"),
@@ -759,7 +767,6 @@
 
     const pool = getFilteredQuestions(bank);
     const withKeyCount = pool.filter((q) => !!getEffectiveAnswer(q).key).length;
-    el.mockSetupSubtitle.textContent = `Bộ đề: ${bank.title} • Phạm vi hiện tại có ${pool.length} câu (${withKeyCount} câu có đáp án).`;
 
     if (withKeyCount === 0) {
       el.mockOnlyWithKey.checked = false;
@@ -776,8 +783,35 @@
         el.mockPoolWarn.classList.add("hidden");
       }
     }
+
+    const effectivePool = el.mockOnlyWithKey.checked
+      ? pool.filter((q) => !!getEffectiveAnswer(q).key)
+      : pool;
+    const seenCount = effectivePool.filter((q) => !!store.mockSeenIds[q.id]).length;
+    const unseenCount = effectivePool.length - seenCount;
+    el.mockSetupSubtitle.textContent = `Bộ đề: ${bank.title} • Phạm vi hiện tại có ${pool.length} câu (${withKeyCount} câu có đáp án) • Chưa thi: ${unseenCount} • Đã thi: ${seenCount}.`;
+    el.resetMockSeenBtn.classList.toggle("hidden", seenCount === 0);
+    el.resetMockSeenBtn.textContent = `Đặt lại câu đã thi (${seenCount})`;
+
     renderQuestionGrid(pool);
   }
+
+  el.mockOnlyWithKey.addEventListener("change", () => renderMockView());
+
+  el.resetMockSeenBtn.addEventListener("click", () => {
+    const bank = getCurrentBank();
+    const pool = getFilteredQuestions(bank);
+    const seenInScope = pool.filter((q) => !!store.mockSeenIds[q.id]);
+    if (seenInScope.length === 0) return;
+    if (!confirm(`Đặt lại lịch sử ${seenInScope.length} câu đã thi trong phạm vi hiện tại để có thể bốc lại?`)) {
+      return;
+    }
+    for (const q of pool) {
+      delete store.mockSeenIds[q.id];
+    }
+    saveStore();
+    renderMockView();
+  });
 
   el.startMockBtn.addEventListener("click", () => {
     const bank = getCurrentBank();
@@ -790,10 +824,29 @@
       return;
     }
 
+    const countVal = el.mockCount.value;
+    if (countVal !== "all" && el.mockExcludeSeen.checked) {
+      const unseen = pool.filter((q) => !store.mockSeenIds[q.id]);
+      if (unseen.length === 0) {
+        if (
+          !confirm(
+            `Bạn đã thi hết toàn bộ ${pool.length} câu trong phạm vi này.\nBạn có muốn đặt lại lịch sử câu đã thi để bắt đầu vòng mới không?`
+          )
+        ) {
+          return;
+        }
+        for (const q of pool) {
+          delete store.mockSeenIds[q.id];
+        }
+        saveStore();
+      } else {
+        pool = unseen;
+      }
+    }
+
     if (el.mockShuffleQ.checked) {
       pool = shuffleArray(pool);
     }
-    const countVal = el.mockCount.value;
     if (countVal !== "all") {
       pool = pool.slice(0, Math.min(Number(countVal), pool.length));
     }
@@ -991,9 +1044,12 @@
     mockSession.submitted = true;
     mockSession.elapsedSec = Math.round((Date.now() - mockSession.startedAt) / 1000);
 
-    // Record wrong answers into mistakes store
+    // Record answered questions as seen in mock exams & record wrong answers
     for (const q of mockSession.questions) {
       const chosen = mockSession.answers[q.id];
+      if (chosen) {
+        store.mockSeenIds[q.id] = true;
+      }
       const eff = getEffectiveAnswer(q);
       if (chosen && eff.key) {
         const isCorrect = chosen === eff.key;
@@ -1317,6 +1373,7 @@
       delete store.attempts[q.id];
       delete store.wrongIds[q.id];
       delete store.starred[q.id];
+      delete store.mockSeenIds[q.id];
     }
     saveStore();
     currentIndex = 0;
